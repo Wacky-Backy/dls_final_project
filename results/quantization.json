@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "seed": 42,
+  "hardware": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python": "3.10.11",
+    "processor": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+    "cpu_physical": 6,
+    "cpu_logical": 12,
+    "ram_gb": 15.88,
+    "ram_available_gb": 7.7,
+    "torch": "2.12.0.dev20260408+cu128",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "vram_gb": 15.93,
+    "numpy": "2.2.6",
+    "faiss": "1.16.1"
+  },
+  "queries": 1000,
+  "note": "Asymmetric setup: the corpus index stays FP32. Only the query encoder is dynamically quantized to INT8 on CPU.",
+  "fp32_param_bytes": 90861056,
+  "int8_param_bytes": 138580480,
+  "cosine_fp32_vs_int8_mean": 1.0,
+  "cosine_fp32_vs_int8_min": 0.9999997615814209,
+  "cosine_cpu_fp32_vs_stored_mean": 0.9999990463256836,
+  "fp32_batch_s": 16.08511169999838,
+  "int8_batch_s": 16.374354600004153,
+  "fp32_single_ms": {
+    "mean_ms": 10.96522000055605,
+    "p50_ms": 11.563899999600835,
+    "p95_ms": 12.54552497412078,
+    "qps": 91.19744063040137,
+    "n": 30
+  },
+  "int8_single_ms": {
+    "mean_ms": 11.9831099989824,
+    "p50_ms": 11.86464999045711,
+    "p95_ms": 14.213649988232644,
+    "qps": 83.45079032779634,
+    "n": 30
+  },
+  "fp32_metrics": {
+    "quality_recall_10": 0.01418579753579753,
+    "quality_recall_50": 0.0337585581085581,
+    "quality_mrr_10": 0.03397896825396825,
+    "quality_ndcg_10": 0.014392973566163867
+  },
+  "int8_metrics": {
+    "quality_recall_10": 0.01418579753579753,
+    "quality_recall_50": 0.0337585581085581,
+    "quality_mrr_10": 0.03397896825396825,
+    "quality_ndcg_10": 0.014392973566163867
+  },
+  "rss_mb": 2048.7265625
+}
