@@ -102,7 +102,7 @@ def main():
             s = time.perf_counter()
             encode_batch(fp32, [single], 1)
             int8_lat.append(time.perf_counter() - s)
-        # The model is already quantized; reload a fresh FP32 copy for the paired latency.
+        # модель уже INT8, для второй серии заново грузим FP32
         fresh = load_encoder("cpu", fp16=False)
         for _ in range(30):
             s = time.perf_counter()
@@ -113,7 +113,7 @@ def main():
         report.update({
             "status": "ok",
             "queries": len(queries),
-            "note": "Asymmetric setup: the corpus index stays FP32. Only the query encoder is dynamically quantized to INT8 on CPU.",
+            "note": "Квантуется только кодировщик запроса. Корпус и индекс остаются FP32.",
             "fp32_param_bytes": before,
             "int8_param_bytes": after,
             "cosine_fp32_vs_int8_mean": float(cos.mean()),

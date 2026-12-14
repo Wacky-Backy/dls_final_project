@@ -1,3 +1,5 @@
+import json
+import re
 from pathlib import Path
 
 import matplotlib
@@ -6,7 +8,9 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
-from src.paths import FIGURES
+from src.paths import ART, FIGURES
+
+plt.rcParams["font.family"] = "DejaVu Sans"
 
 
 def _save(fig, name):
@@ -18,18 +22,36 @@ def _save(fig, name):
     return path
 
 
-def plot_length_hist(stats):
-    hist = stats.get("description_length_hist_corpus") or []
-    if not hist:
+def _float(row, key):
+    try:
+        value = float(row.get(key) or "")
+    except (TypeError, ValueError):
         return None
-    labels = [f"{item['from']}-{item['to']}" for item in hist]
-    values = [item["count"] for item in hist]
-    fig, ax = plt.subplots(figsize=(8, 4.2))
-    ax.bar(labels, values, color="#8c5a4a")
-    ax.set_title("Description length in the search corpus")
-    ax.set_ylabel("books")
-    ax.tick_params(axis="x", rotation=40)
-    return _save(fig, "description_lengths.png")
+    if np.isnan(value):
+        return None
+    return value
+
+
+def plot_year_share(stats):
+    selection = (stats or {}).get("selection") or {}
+    pool = selection.get("pool_year") or {}
+    corpus = selection.get("corpus_year") or {}
+    order = ["pre-1950", "1950s", "1960s", "1970s", "1980s", "1990s", "2000s", "2010s", "2020s", "unknown"]
+    labels = [name for name in order if name in pool or name in corpus]
+    if len(labels) < 2:
+        return None
+    pool_share = [float((pool.get(name) or {}).get("share") or 0) for name in labels]
+    corpus_share = [float((corpus.get(name) or {}).get("share") or 0) for name in labels]
+    x = np.arange(len(labels))
+    fig, ax = plt.subplots(figsize=(8.2, 4.2))
+    ax.bar(x - 0.18, pool_share, width=0.36, label="пул", color="#6e625c")
+    ax.bar(x + 0.18, corpus_share, width=0.36, label="выборка 520 тыс.", color="#c4a574")
+    ax.set_xticks(x)
+    ax.set_xticklabels(labels, rotation=40)
+    ax.set_ylabel("доля")
+    ax.set_title("Десятилетие: пул и выборка")
+    ax.legend()
+    return _save(fig, "year_share.png")
 
 
 def plot_pair_cosine(analysis):
@@ -38,10 +60,10 @@ def plot_pair_cosine(analysis):
     if not random_vals or not relevant_vals:
         return None
     fig, ax = plt.subplots(figsize=(7.2, 4.2))
-    ax.hist(random_vals, bins=40, alpha=0.75, label="random pairs", color="#6e625c", density=True)
-    ax.hist(relevant_vals, bins=40, alpha=0.75, label="similar_books pairs", color="#c4a574", density=True)
-    ax.set_title("Cosine similarity")
-    ax.set_xlabel("cosine")
+    ax.hist(random_vals, bins=40, alpha=0.75, label="случайные пары", color="#6e625c", density=True)
+    ax.hist(relevant_vals, bins=40, alpha=0.75, label="пары similar_books", color="#c4a574", density=True)
+    ax.set_title("Косинус пар")
+    ax.set_xlabel("косинус")
     ax.legend()
     return _save(fig, "cosine_pairs.png")
 
@@ -54,105 +76,152 @@ def plot_pca(analysis):
     fig, ax = plt.subplots(figsize=(7.2, 4.2))
     ax.plot(xs[: len(curve)], curve, color="#8c5a4a")
     ax.set_ylim(0, 1.02)
-    ax.set_title("PCA cumulative explained variance")
-    ax.set_xlabel("components")
-    ax.set_ylabel("cumulative variance")
+    ax.set_title("PCA, накопленная доля дисперсии")
+    ax.set_xlabel("компоненты")
+    ax.set_ylabel("доля дисперсии")
     return _save(fig, "pca_variance.png")
 
 
-def _rows(records, track=None):
-    out = []
+def _ef_key(row):
+    hyper = (row.get("hyperparameters") or "").strip()
+    match = re.search(r"efSearch=(\d+)", hyper)
+    if match:
+        return int(match.group(1))
+    dim = _float(row, "embedding_dimension")
+    if hyper == "exact" and row.get("index_type") == "IndexFlatIP" and dim == 384:
+        return 0
+    return None
+
+
+def _dev_maps(records):
+    quality = {}
+    latency = {}
     for row in records:
         if row.get("status") not in ("ok", ""):
             continue
-        if track and row.get("track") != track:
+        if row.get("query_split") not in ("dev", ""):
             continue
-        out.append(row)
-    return out
-
-
-def _float(row, key):
-    try:
-        value = float(row.get(key) or "")
-    except ValueError:
-        return None
-    if np.isnan(value):
-        return None
-    return value
+        key = _ef_key(row)
+        if key is None:
+            continue
+        if row.get("track") == "A" and row.get("index_type") in ("HNSW", "IndexFlatIP"):
+            quality[key] = row
+        elif row.get("track") == "latency":
+            latency[key] = row
+    return quality, latency
 
 
 def plot_quality_vs_dim(records):
     points = []
-    for row in _rows(records, "A"):
+    for row in records:
+        if row.get("status") not in ("ok", ""):
+            continue
+        if row.get("track") != "A" or row.get("query_split") != "test":
+            continue
+        if row.get("index_type") != "IndexFlatIP":
+            continue
+        hyper = row.get("hyperparameters") or ""
+        if hyper not in ("exact", "pca128 exact", "pca64 exact"):
+            continue
         dim = _float(row, "embedding_dimension")
         ndcg = _float(row, "quality_ndcg_10")
-        if dim and ndcg is not None and row.get("index_type") == "IndexFlatIP":
-            points.append((dim, ndcg, row.get("experiment_id")))
+        if dim and ndcg is not None:
+            points.append((dim, ndcg))
     if len(points) < 2:
         return None
     fig, ax = plt.subplots(figsize=(6.4, 4.2))
     ax.scatter([p[0] for p in points], [p[1] for p in points], color="#8c5a4a")
-    for dim, ndcg, name in points:
+    for dim, ndcg in points:
         ax.annotate(str(int(dim)), (dim, ndcg))
-    ax.set_title("nDCG@10 against embedding dimension")
-    ax.set_xlabel("dimension")
+    ax.set_title("nDCG@10 и размерность, test")
+    ax.set_xlabel("размерность")
     ax.set_ylabel("nDCG@10")
     return _save(fig, "quality_vs_dim.png")
 
 
 def plot_ann_latency(records):
+    quality, latency = _dev_maps(records)
     points = []
-    for row in _rows(records, "A"):
-        recall = _float(row, "ann_recall_10")
-        lat = _float(row, "latency_p50_ms")
-        if recall is None or lat is None:
+    for key, lat_row in sorted(latency.items()):
+        lat = _float(lat_row, "latency_p50_ms")
+        if lat is None:
             continue
-        points.append((lat, recall, row.get("experiment_id")))
+        if key == 0:
+            recall = 1.0
+            name = "точный"
+        else:
+            q = quality.get(key)
+            if not q:
+                continue
+            recall = _float(q, "ann_recall_10")
+            if recall is None:
+                continue
+            name = f"ef{key}"
+        points.append((lat, recall, name))
     if len(points) < 2:
         return None
     fig, ax = plt.subplots(figsize=(6.8, 4.2))
     ax.scatter([p[0] for p in points], [p[1] for p in points], color="#8c5a4a")
-    ax.set_title("ANN recall@10 against search latency")
-    ax.set_xlabel("p50 search latency, ms")
-    ax.set_ylabel("ANN recall@10")
+    for lat, recall, name in points:
+        ax.annotate(name, (lat, recall), textcoords="offset points", xytext=(6, 4))
+    ax.set_xscale("log")
+    ax.set_title("ANN Recall@10 и задержка поиска, dev")
+    ax.set_xlabel("поиск, медиана, мс")
+    ax.set_ylabel("ANN Recall@10")
     return _save(fig, "ann_recall_latency.png")
 
 
 def plot_ndcg_latency(records):
+    quality, latency = _dev_maps(records)
     points = []
-    for row in records:
-        if row.get("status") not in ("ok", ""):
+    for key, lat_row in latency.items():
+        lat = _float(lat_row, "latency_p50_ms")
+        q = quality.get(key)
+        if lat is None or not q:
             continue
-        ndcg = _float(row, "quality_ndcg_10")
-        lat = _float(row, "latency_p50_ms") or _float(row, "search_mean_ms")
-        if ndcg is None or lat is None:
+        ndcg = _float(q, "quality_ndcg_10")
+        if ndcg is None:
             continue
-        points.append((lat, ndcg))
+        points.append((lat, ndcg, "точный" if key == 0 else f"ef{key}"))
     if len(points) < 2:
         return None
     fig, ax = plt.subplots(figsize=(6.8, 4.2))
-    ax.scatter([p[0] for p in points], [p[1] for p in points], color="#c4a574")
-    ax.set_title("nDCG@10 against latency")
-    ax.set_xlabel("latency, ms")
+    hnsw = [p for p in points if p[2] != "точный"]
+    exact = [p for p in points if p[2] == "точный"]
+    if hnsw:
+        ax.scatter([p[0] for p in hnsw], [p[1] for p in hnsw], color="#c4a574", label="HNSW")
+    if exact:
+        ax.scatter([p[0] for p in exact], [p[1] for p in exact], color="#8c5a4a", label="точный")
+    ax.set_xscale("log")
+    ax.set_ylim(0, 0.02)
+    ax.legend()
+    ax.set_title("nDCG@10 и задержка поиска, dev")
+    ax.set_xlabel("поиск, медиана, мс")
     ax.set_ylabel("nDCG@10")
     return _save(fig, "ndcg_latency.png")
 
 
-def plot_size_vs_dim(records):
-    points = []
-    for row in _rows(records):
-        dim = _float(row, "embedding_dimension")
-        size = _float(row, "index_size_mb")
-        if dim and size:
-            points.append((dim, size))
-    if len(points) < 2:
+def plot_index_files():
+    folder = ART / "indexes"
+    if not folder.exists():
         return None
-    fig, ax = plt.subplots(figsize=(6.4, 4.2))
-    ax.scatter([p[0] for p in points], [p[1] for p in points], color="#6e625c")
-    ax.set_title("Index size against dimension")
-    ax.set_xlabel("dimension")
-    ax.set_ylabel("index size, MB")
-    return _save(fig, "index_size_dim.png")
+    rows = []
+    for path in sorted(folder.glob("*.json")):
+        data = json.loads(path.read_text(encoding="utf-8"))
+        if data.get("dim") and data.get("bytes"):
+            rows.append(data)
+    if len(rows) < 2:
+        return None
+    fig, ax = plt.subplots(figsize=(6.8, 4.2))
+    for data in rows:
+        mb = data["bytes"] / 1e6
+        ax.scatter([data["dim"]], [mb], color="#8c5a4a")
+        label = "HNSW" if data.get("index_type") == "HNSW" else "точный"
+        ax.annotate(f"{label} {int(data['dim'])}", (data["dim"], mb))
+    ax.set_title("Размер файла индекса")
+    ax.set_xlabel("размерность")
+    ax.set_ylabel("МБ")
+    return _save(fig, "index_size.png")
 
 
 def plot_quant_latency(quant):
@@ -162,47 +231,15 @@ def plot_quant_latency(quant):
         return None
     fig, ax = plt.subplots(figsize=(5.4, 4.2))
     ax.bar(["FP32 CPU", "INT8 CPU"], [fp32, int8], color=["#6e625c", "#c4a574"])
-    ax.set_ylabel("mean encode latency, ms")
-    ax.set_title("Query encoder latency")
+    ax.set_ylabel("среднее, мс")
+    ax.set_title("Кодирование одного запроса")
     return _save(fig, "quant_latency.png")
-
-
-def plot_pareto(records):
-    points = []
-    for row in records:
-        if row.get("status") not in ("ok", ""):
-            continue
-        ndcg = _float(row, "quality_ndcg_10")
-        lat = _float(row, "latency_p50_ms") or _float(row, "search_mean_ms")
-        if ndcg is None or lat is None:
-            continue
-        points.append((lat, ndcg, row.get("experiment_id") or ""))
-    if len(points) < 2:
-        return None
-    frontier = []
-    for lat, ndcg, name in points:
-        dominated = False
-        for other_lat, other_ndcg, _ in points:
-            if other_lat <= lat and other_ndcg >= ndcg and (other_lat < lat or other_ndcg > ndcg):
-                dominated = True
-                break
-        if not dominated:
-            frontier.append((lat, ndcg, name))
-    fig, ax = plt.subplots(figsize=(7.2, 4.4))
-    ax.scatter([p[0] for p in points], [p[1] for p in points], color="#6e625c", label="runs")
-    frontier = sorted(frontier)
-    ax.plot([p[0] for p in frontier], [p[1] for p in frontier], color="#c4a574", label="pareto")
-    ax.set_title("Quality against latency")
-    ax.set_xlabel("latency, ms")
-    ax.set_ylabel("nDCG@10")
-    ax.legend()
-    return _save(fig, "pareto.png")
 
 
 def render_all(stats=None, analysis=None, records=None, quant=None):
     made = []
     if stats:
-        made.append(plot_length_hist(stats))
+        made.append(plot_year_share(stats))
     if analysis:
         made.append(plot_pair_cosine(analysis))
         made.append(plot_pca(analysis))
@@ -211,8 +248,7 @@ def render_all(stats=None, analysis=None, records=None, quant=None):
         plot_quality_vs_dim(records),
         plot_ann_latency(records),
         plot_ndcg_latency(records),
-        plot_size_vs_dim(records),
-        plot_pareto(records),
+        plot_index_files(),
     ])
     if quant:
         made.append(plot_quant_latency(quant))
