@@ -1,0 +1,253 @@
+{
+  "seed": 42,
+  "books_file_bytes": 2083197934,
+  "authors_file_bytes": 17988861,
+  "limit_lines": null,
+  "ingest": {
+    "lines": 2360655,
+    "json_errors": 0,
+    "parsed": 2360655,
+    "empty_description": 412238,
+    "empty_language": 1060153,
+    "english_field": 866146,
+    "english_text": 800445,
+    "unknown_language": 259545,
+    "non_english": 434519,
+    "missing_id": 0,
+    "missing_title": 0,
+    "empty_record": 0,
+    "unknown_short": 0,
+    "editions_considered": 1686780,
+    "similar_lists": 1098617,
+    "similar_links": 16809717,
+    "desc_hist": {
+      "0": 412238,
+      "1001-2000": 530245,
+      "51-100": 28269,
+      "501-1000": 832354,
+      "201-500": 395403,
+      "101-200": 82224,
+      "1-50": 17434,
+      "2000+": 62488
+    },
+    "year_hist": {
+      "1980s": 62204,
+      "2000s": 463793,
+      "unknown": 600865,
+      "1970s": 31443,
+      "2010s": 1012641,
+      "1990s": 153383,
+      "pre-1950": 10880,
+      "1960s": 17707,
+      "1950s": 7697,
+      "2020s": 42
+    },
+    "pop_hist": {
+      "1-9": 803500,
+      "10-99": 1043110,
+      "100-999": 409630,
+      "10k+": 11124,
+      "1k-10k": 79895,
+      "0": 13396
+    },
+    "skipped_unknown_short": 227162,
+    "skipped_non_english": 434491,
+    "skipped_empty": 11691,
+    "skipped_missing_id": 524,
+    "skipped_missing_title": 7,
+    "book_ids": 2360131,
+    "work_ids": 1521962,
+    "works_in_edition_table": 1105374
+  },
+  "selection": {
+    "stages": [
+      {
+        "name": "english_desc_ge_80",
+        "count": 988725
+      }
+    ],
+    "eligible": 988725,
+    "rule": "english descriptions of at least 80 characters, one edition per work",
+    "sampled": true,
+    "sample_size": 520000,
+    "sample_target": 520000,
+    "below_minimum": false,
+    "pool_year": {
+      "2010s": {
+        "count": 496986,
+        "share": 0.5027
+      },
+      "2000s": {
+        "count": 217326,
+        "share": 0.2198
+      },
+      "unknown": {
+        "count": 164110,
+        "share": 0.166
+      },
+      "1990s": {
+        "count": 71609,
+        "share": 0.0724
+      },
+      "1980s": {
+        "count": 20085,
+        "share": 0.0203
+      },
+      "1970s": {
+        "count": 8798,
+        "share": 0.0089
+      },
+      "1960s": {
+        "count": 4918,
+        "share": 0.005
+      },
+      "pre-1950": {
+        "count": 2778,
+        "share": 0.0028
+      },
+      "1950s": {
+        "count": 2090,
+        "share": 0.0021
+      },
+      "2020s": {
+        "count": 25,
+        "share": 0.0
+      }
+    },
+    "corpus_year": {
+      "2010s": {
+        "count": 261379,
+        "share": 0.5027
+      },
+      "2000s": {
+        "count": 114299,
+        "share": 0.2198
+      },
+      "unknown": {
+        "count": 86311,
+        "share": 0.166
+      },
+      "1990s": {
+        "count": 37661,
+        "share": 0.0724
+      },
+      "1980s": {
+        "count": 10563,
+        "share": 0.0203
+      },
+      "1970s": {
+        "count": 4627,
+        "share": 0.0089
+      },
+      "1960s": {
+        "count": 2587,
+        "share": 0.005
+      },
+      "pre-1950": {
+        "count": 1461,
+        "share": 0.0028
+      },
+      "1950s": {
+        "count": 1099,
+        "share": 0.0021
+      },
+      "2020s": {
+        "count": 13,
+        "share": 0.0
+      }
+    },
+    "pool_popularity": {
+      "10-99": {
+        "count": 442740,
+        "share": 0.4478
+      },
+      "1-9": {
+        "count": 287943,
+        "share": 0.2912
+      },
+      "100-999": {
+        "count": 206656,
+        "share": 0.209
+      },
+      "1k-10k": {
+        "count": 42626,
+        "share": 0.0431
+      },
+      "10k+": {
+        "count": 4473,
+        "share": 0.0045
+      },
+      "0": {
+        "count": 4287,
+        "share": 0.0043
+      }
+    },
+    "corpus_popularity": {
+      "10-99": {
+        "count": 232849,
+        "share": 0.4478
+      },
+      "1-9": {
+        "count": 151437,
+        "share": 0.2912
+      },
+      "100-999": {
+        "count": 108687,
+        "share": 0.209
+      },
+      "1k-10k": {
+        "count": 22418,
+        "share": 0.0431
+      },
+      "10k+": {
+        "count": 2354,
+        "share": 0.0045
+      },
+      "0": {
+        "count": 2255,
+        "share": 0.0043
+      }
+    },
+    "pool_desc": {
+      "0.0": 80.0,
+      "0.25": 496.0,
+      "0.5": 797.0,
+      "0.75": 1144.0,
+      "0.9": 1576.0,
+      "1.0": 64897.0
+    },
+    "corpus_desc": {
+      "0.0": 80.0,
+      "0.25": 497.0,
+      "0.5": 796.0,
+      "0.75": 1144.0,
+      "0.9": 1576.0,
+      "1.0": 64897.0
+    },
+    "pool_rating": {
+      "0.0": 0.0,
+      "0.25": 3.62,
+      "0.5": 3.93,
+      "0.75": 4.21,
+      "0.9": 4.5,
+      "1.0": 5.0
+    },
+    "corpus_rating": {
+      "0.0": 0.0,
+      "0.25": 3.62,
+      "0.5": 3.93,
+      "0.75": 4.21,
+      "0.9": 4.5,
+      "1.0": 5.0
+    }
+  },
+  "links": {
+    "final_books": 520000,
+    "similar_links_on_final": 2746859,
+    "links_found_in_catalog": 2746848,
+    "links_in_corpus": 1335749,
+    "books_with_a_corpus_neighbour": 176605,
+    "fts": true
+  },
+  "seconds": 743.6
+}

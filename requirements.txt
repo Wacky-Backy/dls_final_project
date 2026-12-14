@@ -1,0 +1,15 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+tqdm
+psutil
+pytest
+streamlit
+onnxruntime
+faiss-cpu==1.16.1
+orjson==3.13.0
+sentence-transformers==6.2.0
+
+# torch is already installed on pc36 as a CUDA build.
+# Do not pip-install a PyPI torch wheel on that machine; it would replace the GPU build.

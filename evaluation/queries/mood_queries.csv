@@ -1,0 +1,29 @@
+query_id,split,category,query
+M01,test,atmosphere,A foggy coastal town where everyone keeps an old secret.
+M02,test,atmosphere,"Gothic fiction with a mysterious mansion and family secrets."
+M03,dev,atmosphere,An atmospheric detective story set in an isolated hotel.
+M04,test,mood,A quiet melancholic novel about grief and winter light.
+M05,dev,mood,A hopeful story about starting over after failure.
+M06,test,mood,Cozy fantasy set in a small magical village.
+M07,test,plot,A heist novel where the plan collapses in the final act.
+M08,dev,plot,A mystery told through letters and found documents.
+M09,test,plot,A journey across a dying empire to deliver a message.
+M10,test,trope,Slow-burn romance with academic rivals.
+M11,dev,trope,Enemies to lovers on opposite sides of a war.
+M12,test,trope,A chosen one who refuses the prophecy.
+M13,test,trope,"Dark academia, secret societies and morally grey characters."
+M14,dev,combination,A tragic love story set during winter.
+M15,test,combination,A psychological thriller with an unreliable narrator.
+M16,test,combination,A cozy mystery in a bookshop with a stubborn amateur detective.
+M17,dev,combination,A space opera about a small crew that becomes a family.
+M18,test,combination,Historical fiction about a woman running a wartime hospital.
+M19,test,theme,A dystopian novel exploring memory and identity.
+M20,dev,theme,A philosophical science fiction novel about consciousness.
+M21,test,theme,A fantasy novel inspired by Slavic mythology.
+M22,test,theme,"Literary fiction about class, money, and a family falling apart."
+M23,dev,theme,A coming-of-age story in a strict boarding school.
+M24,test,theme,Climate fiction about a city slowly disappearing under water.
+M25,test,theme,A spy novel set in Cold War Berlin.
+M26,dev,theme,Humorous fantasy about an incompetent wizard and bureaucracy.
+M27,test,theme,A western about loyalty and revenge in a mining town.
+M28,dev,combination,"A novel about scientific obsession, told through one researcher's life."

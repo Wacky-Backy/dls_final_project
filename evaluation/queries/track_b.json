@@ -1,0 +1,43 @@
+{
+  "note": "Split fixed before any retrieval run. Relevance is left blank for manual labels. Do not fill the grades from a model.",
+  "scale": {
+    "0": "not relevant",
+    "1": "partial match",
+    "2": "good match",
+    "3": "very close match"
+  },
+  "dev": [
+    {"query_id": "B-dev-01", "category": "combination", "query": "Dark academia, secret societies and morally grey characters."},
+    {"query_id": "B-dev-02", "category": "atmosphere", "query": "Cozy fantasy set in a small magical village."},
+    {"query_id": "B-dev-03", "category": "trope", "query": "A psychological thriller with an unreliable narrator."},
+    {"query_id": "B-dev-04", "category": "mood", "query": "A tragic love story set during winter."},
+    {"query_id": "B-dev-05", "category": "plot", "query": "Gothic fiction with a mysterious mansion and family secrets."},
+    {"query_id": "B-dev-06", "category": "theme", "query": "A dystopian novel exploring memory and identity."},
+    {"query_id": "B-dev-07", "category": "trope", "query": "Slow-burn romance with academic rivals."},
+    {"query_id": "B-dev-08", "category": "atmosphere", "query": "An atmospheric detective story set in an isolated hotel."},
+    {"query_id": "B-dev-09", "category": "theme", "query": "A fantasy novel inspired by Slavic mythology."},
+    {"query_id": "B-dev-10", "category": "genre", "query": "A philosophical science fiction novel about consciousness."}
+  ],
+  "test": [
+    {"query_id": "B-test-01", "category": "mood", "query": "A quiet literary novel about grief and a house by the sea."},
+    {"query_id": "B-test-02", "category": "combination", "query": "Found family in a space opera with a small crew."},
+    {"query_id": "B-test-03", "category": "plot", "query": "A heist story with clever women and a city that never sleeps."},
+    {"query_id": "B-test-04", "category": "atmosphere", "query": "Horror in a snowed-in cabin, more dread than gore."},
+    {"query_id": "B-test-05", "category": "plot", "query": "Coming of age in a boarding school with a secret."},
+    {"query_id": "B-test-06", "category": "theme", "query": "A historical novel about a woman who wants a life of her own."},
+    {"query_id": "B-test-07", "category": "trope", "query": "Witty romance between two people who cannot stand each other at first."},
+    {"query_id": "B-test-08", "category": "genre", "query": "A post-apocalyptic journey across a ruined America."},
+    {"query_id": "B-test-09", "category": "plot", "query": "A mystery in a library where the books themselves are dangerous."},
+    {"query_id": "B-test-10", "category": "theme", "query": "An immigrant family saga across two generations."},
+    {"query_id": "B-test-11", "category": "trope", "query": "A fairy-tale retelling that is darker than the original."},
+    {"query_id": "B-test-12", "category": "genre", "query": "Science fiction about first contact and misunderstanding."},
+    {"query_id": "B-test-13", "category": "atmosphere", "query": "A gentle story about baking, friendship, and a small town."},
+    {"query_id": "B-test-14", "category": "plot", "query": "Political intrigue in a crumbling empire."},
+    {"query_id": "B-test-15", "category": "trope", "query": "A ghost story told by someone who may be the ghost."},
+    {"query_id": "B-test-16", "category": "plot", "query": "Adventure on a ship with storms and mutiny."},
+    {"query_id": "B-test-17", "category": "theme", "query": "A novel about artists, ambition, and jealousy."},
+    {"query_id": "B-test-18", "category": "genre", "query": "Climate fiction set in the near future."},
+    {"query_id": "B-test-19", "category": "plot", "query": "A detective who returns to a hometown that has changed."},
+    {"query_id": "B-test-20", "category": "theme", "query": "Mythic fantasy with gods walking among mortals."}
+  ]
+}

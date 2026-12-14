@@ -1,0 +1,12 @@
+SEED = 42
+MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
+EMBED_DIM = 384
+MAX_SEQ_LENGTH = 256
+TEXT_CHARS = 1000
+CORPUS_MIN = 500_000
+CORPUS_MAX = 550_000
+CORPUS_TARGET = 520_000
+BOOKS_GZ_BYTES = 2_083_197_934
+AUTHORS_URL = "https://mcauleylab.ucsd.edu/public_datasets/gdrive/goodreads/goodreads_book_authors.json.gz"
+BOOKS_URL = "https://mcauleylab.ucsd.edu/public_datasets/gdrive/goodreads/goodreads_books.json.gz"
+DATASET_NAME = "ucsd_goodreads_book_graph"

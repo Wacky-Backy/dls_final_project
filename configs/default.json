@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "dimension": 384,
+  "max_length": 256,
+  "representation": "text_a",
+  "query_prefix": "",
+  "passage_prefix": "",
+  "normalize": "l2",
+  "ivf_nlist": 1024,
+  "ivf_nprobe_grid": [8, 16, 32],
+  "track_a_k": [10, 50],
+  "latency_queries": 150,
+  "threads": 6
+}

@@ -221,3 +221,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# BookMood local data and built indexes
+data/raw/
+data/catalog.sqlite
+data/catalog.sqlite-*
+data/interim/
+data/smoke/
+data/corpus/*.sqlite
+data/corpus/doc_ids.csv.gz
+data/corpus/*.sqlite-journal
+data/corpus/*.sqlite-wal
+data/corpus/*.sqlite-shm
+artifacts/
+logs/
+*.npy
+*.npz
+*.faiss
+*.index

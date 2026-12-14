@@ -1,0 +1,1000 @@
+{"query_id": "A-test-0000", "row_id": 80142, "book_id": "726510", "work_id": "712723", "relevant_row_ids": [87057, 284567, 163373, 138433, 514974, 462297], "n_relevant": 6}
+{"query_id": "A-test-0001", "row_id": 145894, "book_id": "23128388", "work_id": "6433135", "relevant_row_ids": [466995, 112582, 14005, 346344, 418346, 322357, 415537], "n_relevant": 7}
+{"query_id": "A-test-0002", "row_id": 181292, "book_id": "24486732", "work_id": "44081183", "relevant_row_ids": [450029, 505661, 162634, 308684, 234772, 135428, 254783, 254661], "n_relevant": 8}
+{"query_id": "A-test-0003", "row_id": 32929, "book_id": "1289495", "work_id": "1278582", "relevant_row_ids": [14724, 484471, 100216, 329131, 136668, 408782, 190027, 409905, 39298, 454834, 184441], "n_relevant": 11}
+{"query_id": "A-test-0004", "row_id": 328223, "book_id": "12360147", "work_id": "17340130", "relevant_row_ids": [207173, 381047, 368669, 135637, 517613, 233025, 60098, 366788, 87390, 511266, 513443], "n_relevant": 11}
+{"query_id": "A-test-0005", "row_id": 2021, "book_id": "15697758", "work_id": "21354962", "relevant_row_ids": [186118, 157845, 251456, 178358, 250232, 444412, 25812], "n_relevant": 7}
+{"query_id": "A-test-0006", "row_id": 65967, "book_id": "529884", "work_id": "120456", "relevant_row_ids": [135527, 482341, 92657, 369590, 328679, 154746], "n_relevant": 6}
+{"query_id": "A-test-0007", "row_id": 40714, "book_id": "17464884", "work_id": "19216898", "relevant_row_ids": [300890, 313948, 409390, 327777, 25877, 118712, 312787, 189416, 434182, 280996, 362051, 401753], "n_relevant": 12}
+{"query_id": "A-test-0008", "row_id": 131388, "book_id": "341554", "work_id": "670788", "relevant_row_ids": [264395, 467212, 417214, 139290, 125829, 297617, 378079, 116155, 312921], "n_relevant": 9}
+{"query_id": "A-test-0009", "row_id": 46608, "book_id": "2197840", "work_id": "41969756", "relevant_row_ids": [125163, 177225, 440711, 371626, 297559, 270189], "n_relevant": 6}
+{"query_id": "A-test-0010", "row_id": 467813, "book_id": "1569140", "work_id": "1561814", "relevant_row_ids": [216088, 11733, 343435, 28057, 169508, 507152, 265268, 39932, 275266], "n_relevant": 9}
+{"query_id": "A-test-0011", "row_id": 415527, "book_id": "670813", "work_id": "656846", "relevant_row_ids": [81944, 358443, 120242, 135060, 310448, 387827, 419611, 20011, 489478, 110741], "n_relevant": 10}
+{"query_id": "A-test-0012", "row_id": 317272, "book_id": "1146744", "work_id": "1134198", "relevant_row_ids": [10795], "n_relevant": 1}
+{"query_id": "A-test-0013", "row_id": 236244, "book_id": "23503346", "work_id": "43107985", "relevant_row_ids": [247835, 68363, 385111, 378637, 180444, 18601, 236175, 56304, 393324], "n_relevant": 9}
+{"query_id": "A-test-0014", "row_id": 8243, "book_id": "13258752", "work_id": "6788394", "relevant_row_ids": [130915, 491794, 417398, 182407], "n_relevant": 4}
+{"query_id": "A-test-0015", "row_id": 464805, "book_id": "17899419", "work_id": "25073473", "relevant_row_ids": [149533, 371562, 56472, 380845, 436249, 261880], "n_relevant": 6}
+{"query_id": "A-test-0016", "row_id": 36183, "book_id": "13650304", "work_id": "19270200", "relevant_row_ids": [3225, 501859, 234467, 208020, 511541, 69317, 343787, 218404, 60574], "n_relevant": 9}
+{"query_id": "A-test-0017", "row_id": 259013, "book_id": "17331449", "work_id": "24034733", "relevant_row_ids": [270767, 35711, 302360, 6911, 262809, 215877, 116184, 508527, 68501], "n_relevant": 9}
+{"query_id": "A-test-0018", "row_id": 253362, "book_id": "6633507", "work_id": "3386279", "relevant_row_ids": [407955, 50071, 17281, 71021, 193221, 466046, 266896, 55528, 262175, 468487], "n_relevant": 10}
+{"query_id": "A-test-0019", "row_id": 69153, "book_id": "1824823", "work_id": "377090", "relevant_row_ids": [139803, 318230, 249323, 76436, 236294, 492320, 436104, 180987, 167053, 305083], "n_relevant": 10}
+{"query_id": "A-test-0020", "row_id": 482383, "book_id": "568870", "work_id": "2971402", "relevant_row_ids": [42952, 279069, 33397, 231308, 155948, 480964, 184440], "n_relevant": 7}
+{"query_id": "A-test-0021", "row_id": 80833, "book_id": "5043059", "work_id": "5109657", "relevant_row_ids": [327939, 44801, 183008, 71296, 415777, 464060], "n_relevant": 6}
+{"query_id": "A-test-0022", "row_id": 11280, "book_id": "26869939", "work_id": "46913453", "relevant_row_ids": [303022, 317841, 133237, 263604, 352110, 369797, 320415, 358404, 292471], "n_relevant": 9}
+{"query_id": "A-test-0023", "row_id": 172974, "book_id": "13102562", "work_id": "18275275", "relevant_row_ids": [129892, 425712, 171756, 298546, 146845, 117822, 281144, 62150, 503623, 62948, 499980], "n_relevant": 11}
+{"query_id": "A-test-0024", "row_id": 356596, "book_id": "1077361", "work_id": "1064077", "relevant_row_ids": [498905], "n_relevant": 1}
+{"query_id": "A-test-0025", "row_id": 111066, "book_id": "18590615", "work_id": "26333715", "relevant_row_ids": [388738, 462682, 392998, 129490, 43490, 229255, 495168, 224609, 418050], "n_relevant": 9}
+{"query_id": "A-test-0026", "row_id": 159293, "book_id": "13034113", "work_id": "18197631", "relevant_row_ids": [186120, 233146, 12493, 225062, 290024, 179222, 500841, 472389, 406565, 361648, 346316], "n_relevant": 11}
+{"query_id": "A-test-0027", "row_id": 429107, "book_id": "1901459", "work_id": "972990", "relevant_row_ids": [472709, 239908, 372399, 45574, 177113, 324186, 509833], "n_relevant": 7}
+{"query_id": "A-test-0028", "row_id": 240739, "book_id": "28075868", "work_id": "48077660", "relevant_row_ids": [425828, 491014, 33696, 156588, 481853, 355248, 121910, 20779, 189068, 255047, 233874], "n_relevant": 11}
+{"query_id": "A-test-0029", "row_id": 127849, "book_id": "203834", "work_id": "197229", "relevant_row_ids": [202706, 213171, 265050, 122742, 103109, 240365], "n_relevant": 6}
+{"query_id": "A-test-0030", "row_id": 28083, "book_id": "7905092", "work_id": "9585796", "relevant_row_ids": [32249, 64095, 267689, 278524], "n_relevant": 4}
+{"query_id": "A-test-0031", "row_id": 210249, "book_id": "1062184", "work_id": "1286785", "relevant_row_ids": [456413, 263848, 148520, 14825, 165563, 28646, 413597, 476034, 112306], "n_relevant": 9}
+{"query_id": "A-test-0032", "row_id": 242429, "book_id": "11082349", "work_id": "16003996", "relevant_row_ids": [49587, 503955, 19624, 423423], "n_relevant": 4}
+{"query_id": "A-test-0033", "row_id": 221492, "book_id": "7355137", "work_id": "9128025", "relevant_row_ids": [26509, 200033, 450642, 451394, 231209], "n_relevant": 5}
+{"query_id": "A-test-0034", "row_id": 402968, "book_id": "12125769", "work_id": "17095241", "relevant_row_ids": [260376, 177188, 262500, 248631, 372559, 114930, 128568, 1583, 118051], "n_relevant": 9}
+{"query_id": "A-test-0035", "row_id": 437722, "book_id": "969459", "work_id": "954356", "relevant_row_ids": [228469, 197579, 226195], "n_relevant": 3}
+{"query_id": "A-test-0036", "row_id": 172752, "book_id": "15736197", "work_id": "21419480", "relevant_row_ids": [270229, 193213, 509952, 239201, 320408, 506110, 359837, 164541, 47374, 102990], "n_relevant": 10}
+{"query_id": "A-test-0037", "row_id": 433554, "book_id": "631177", "work_id": "3234294", "relevant_row_ids": [317016, 186549, 98941], "n_relevant": 3}
+{"query_id": "A-test-0038", "row_id": 467996, "book_id": "17792239", "work_id": "24885897", "relevant_row_ids": [517279, 165252, 79489, 255700, 342008, 14432, 498038, 313419, 172232, 359424], "n_relevant": 10}
+{"query_id": "A-test-0039", "row_id": 103293, "book_id": "51908", "work_id": "50647", "relevant_row_ids": [468133, 155053, 459496, 178927, 239680, 114284, 65322], "n_relevant": 7}
+{"query_id": "A-test-0040", "row_id": 427072, "book_id": "11361213", "work_id": "16291298", "relevant_row_ids": [427748, 342954, 406229, 328604, 273569, 115032, 275021, 396493, 354428, 33408, 418077, 300747], "n_relevant": 12}
+{"query_id": "A-test-0041", "row_id": 159563, "book_id": "200906", "work_id": "194384", "relevant_row_ids": [327695, 155303, 277465, 206325, 202724], "n_relevant": 5}
+{"query_id": "A-test-0042", "row_id": 352937, "book_id": "21965590", "work_id": "41276100", "relevant_row_ids": [274340, 256113, 73761, 188201, 317168], "n_relevant": 5}
+{"query_id": "A-test-0043", "row_id": 163972, "book_id": "15726687", "work_id": "21403970", "relevant_row_ids": [374203, 22704, 489382, 112491, 512200, 225837], "n_relevant": 6}
+{"query_id": "A-test-0044", "row_id": 373903, "book_id": "12983731", "work_id": "14600379", "relevant_row_ids": [401849], "n_relevant": 1}
+{"query_id": "A-test-0045", "row_id": 257465, "book_id": "17286860", "work_id": "23906930", "relevant_row_ids": [96239, 416203, 319528, 444565, 230057, 7026, 423940, 413920], "n_relevant": 8}
+{"query_id": "A-test-0046", "row_id": 219646, "book_id": "461398", "work_id": "449851", "relevant_row_ids": [490936, 11157], "n_relevant": 2}
+{"query_id": "A-test-0047", "row_id": 63193, "book_id": "60264", "work_id": "589507", "relevant_row_ids": [275896, 115222], "n_relevant": 2}
+{"query_id": "A-test-0048", "row_id": 187130, "book_id": "592672", "work_id": "579411", "relevant_row_ids": [25713, 87838, 138489, 134603, 54928, 453864, 385825], "n_relevant": 7}
+{"query_id": "A-test-0049", "row_id": 93448, "book_id": "518604", "work_id": "1378595", "relevant_row_ids": [221005, 356277, 307727, 245630, 341150, 26184, 341303, 259802], "n_relevant": 8}
+{"query_id": "A-test-0050", "row_id": 414464, "book_id": "21064389", "work_id": "24815720", "relevant_row_ids": [466413, 254560, 386430, 493876, 505536, 321145, 111560, 350594, 447815, 8342, 351013], "n_relevant": 11}
+{"query_id": "A-test-0051", "row_id": 175120, "book_id": "983991", "work_id": "969486", "relevant_row_ids": [6353, 110213, 173308, 21658, 212896, 139437, 68103, 333082, 162665, 170550], "n_relevant": 10}
+{"query_id": "A-test-0052", "row_id": 493449, "book_id": "13308264", "work_id": "3130451", "relevant_row_ids": [302886, 143923, 86356, 282856, 503016, 506132, 270479, 170230, 104462], "n_relevant": 9}
+{"query_id": "A-test-0053", "row_id": 187291, "book_id": "2135691", "work_id": "2015341", "relevant_row_ids": [247414, 484730, 355789, 304366, 123647, 484155, 497859, 441786, 183507, 304371], "n_relevant": 10}
+{"query_id": "A-test-0054", "row_id": 383445, "book_id": "29979571", "work_id": "48576663", "relevant_row_ids": [350410, 276538, 430284, 507603, 93245, 346409], "n_relevant": 6}
+{"query_id": "A-test-0055", "row_id": 266744, "book_id": "96122", "work_id": "92644", "relevant_row_ids": [52038, 244490, 22381, 297811, 332777, 102545, 337257, 492757, 174125, 323005], "n_relevant": 10}
+{"query_id": "A-test-0056", "row_id": 453131, "book_id": "29457741", "work_id": "48024186", "relevant_row_ids": [484199, 487092, 490038, 424617, 403465, 352862, 418647, 79301, 418602, 484108, 304306, 92096], "n_relevant": 12}
+{"query_id": "A-test-0057", "row_id": 268607, "book_id": "18756550", "work_id": "26648795", "relevant_row_ids": [19870, 143289, 189444, 66123, 466375, 39253, 87129, 220002, 338867], "n_relevant": 9}
+{"query_id": "A-test-0058", "row_id": 230693, "book_id": "8646063", "work_id": "13517164", "relevant_row_ids": [121525, 136808, 360854, 309597, 379825], "n_relevant": 5}
+{"query_id": "A-test-0059", "row_id": 429520, "book_id": "18319637", "work_id": "14652169", "relevant_row_ids": [236294, 477503, 198448, 143315, 398521, 410762, 427056, 446085, 34350, 380625, 72723], "n_relevant": 11}
+{"query_id": "A-test-0060", "row_id": 127266, "book_id": "24380829", "work_id": "43963760", "relevant_row_ids": [395139, 175043, 257725, 272252, 510793], "n_relevant": 5}
+{"query_id": "A-test-0061", "row_id": 100378, "book_id": "25952047", "work_id": "44561257", "relevant_row_ids": [276737, 67818, 332082, 3094, 358148, 315500, 307824, 477547, 417898], "n_relevant": 9}
+{"query_id": "A-test-0062", "row_id": 287228, "book_id": "29076211", "work_id": "45395580", "relevant_row_ids": [31440, 301283, 366419, 466779, 363174, 384497, 23118, 55543], "n_relevant": 8}
+{"query_id": "A-test-0063", "row_id": 254104, "book_id": "23344482", "work_id": "42903484", "relevant_row_ids": [205385, 1646, 338582, 27642, 40031], "n_relevant": 5}
+{"query_id": "A-test-0064", "row_id": 230030, "book_id": "16169981", "work_id": "22016725", "relevant_row_ids": [389444, 312850, 508041, 166554, 33429, 40505, 180895, 159441], "n_relevant": 8}
+{"query_id": "A-test-0065", "row_id": 248369, "book_id": "36317", "work_id": "36222", "relevant_row_ids": [443164, 275086, 464327, 443173, 133237, 270037, 414363, 484648, 352178, 450687, 138872, 165018], "n_relevant": 12}
+{"query_id": "A-test-0066", "row_id": 488429, "book_id": "23296955", "work_id": "42853414", "relevant_row_ids": [256338, 187379, 229279, 488789, 428077, 296612, 419767, 242028, 518470, 128689], "n_relevant": 10}
+{"query_id": "A-test-0067", "row_id": 135502, "book_id": "2531391", "work_id": "2538904", "relevant_row_ids": [186413, 470256, 241786, 452566, 183078, 439943, 466257, 201581, 451299, 26736], "n_relevant": 10}
+{"query_id": "A-test-0068", "row_id": 305155, "book_id": "2413423", "work_id": "2420600", "relevant_row_ids": [331431, 511108, 127462, 17989, 97374, 186438, 380572, 501936, 311328, 83898, 175060, 43109, 254544], "n_relevant": 13}
+{"query_id": "A-test-0069", "row_id": 204900, "book_id": "17450511", "work_id": "21846081", "relevant_row_ids": [241922, 9072, 513381, 336578, 26752, 270356, 2811], "n_relevant": 7}
+{"query_id": "A-test-0070", "row_id": 381369, "book_id": "6680441", "work_id": "6875653", "relevant_row_ids": [244433, 216919, 224475, 403696, 342321, 243891, 363123], "n_relevant": 7}
+{"query_id": "A-test-0071", "row_id": 316190, "book_id": "10259523", "work_id": "21860125", "relevant_row_ids": [445119, 80931, 43448, 383761, 431544, 336247, 91647, 494503, 491649, 99117], "n_relevant": 10}
+{"query_id": "A-test-0072", "row_id": 2440, "book_id": "16147254", "work_id": "25257245", "relevant_row_ids": [185656, 344323, 414426, 193509, 375940, 465817, 69697, 155960, 228123, 135539], "n_relevant": 10}
+{"query_id": "A-test-0073", "row_id": 105956, "book_id": "18890665", "work_id": "26125449", "relevant_row_ids": [64475, 56627, 64992, 281609, 53499, 64783, 358497], "n_relevant": 7}
+{"query_id": "A-test-0074", "row_id": 329578, "book_id": "18885796", "work_id": "26889126", "relevant_row_ids": [236221, 398264, 434157, 104133, 20676, 380960, 279722, 499223, 361124], "n_relevant": 9}
+{"query_id": "A-test-0075", "row_id": 360041, "book_id": "477272", "work_id": "1202943", "relevant_row_ids": [452662, 41894, 184029, 365575, 227914, 152160], "n_relevant": 6}
+{"query_id": "A-test-0076", "row_id": 261051, "book_id": "6723491", "work_id": "6919648", "relevant_row_ids": [471770, 22139, 289994, 413003, 458006], "n_relevant": 5}
+{"query_id": "A-test-0077", "row_id": 61593, "book_id": "262201", "work_id": "254154", "relevant_row_ids": [396151, 90712, 196413, 354105, 343552, 58295, 431300, 385083], "n_relevant": 8}
+{"query_id": "A-test-0078", "row_id": 242325, "book_id": "13514804", "work_id": "17947089", "relevant_row_ids": [357796, 399296, 430822, 298748, 381167, 319349, 250384, 334939, 422724, 114683], "n_relevant": 10}
+{"query_id": "A-test-0079", "row_id": 148745, "book_id": "21248301", "work_id": "26883210", "relevant_row_ids": [187229, 40476, 78039, 146838, 424415, 331487], "n_relevant": 6}
+{"query_id": "A-test-0080", "row_id": 377271, "book_id": "25650577", "work_id": "45470459", "relevant_row_ids": [2130, 141492, 616, 460367, 294827, 350058], "n_relevant": 6}
+{"query_id": "A-test-0081", "row_id": 231153, "book_id": "17853661", "work_id": "326386", "relevant_row_ids": [295292, 270517, 372862, 509925, 241928, 518501], "n_relevant": 6}
+{"query_id": "A-test-0082", "row_id": 429409, "book_id": "191549", "work_id": "185195", "relevant_row_ids": [200010, 284986, 381583, 237656], "n_relevant": 4}
+{"query_id": "A-test-0083", "row_id": 82633, "book_id": "27219595", "work_id": "47262702", "relevant_row_ids": [96560, 458046], "n_relevant": 2}
+{"query_id": "A-test-0084", "row_id": 32536, "book_id": "11868932", "work_id": "16826200", "relevant_row_ids": [222973, 83051, 454127, 5651, 295965, 371838, 7317, 86789, 141613], "n_relevant": 9}
+{"query_id": "A-test-0085", "row_id": 487686, "book_id": "28386779", "work_id": "48079305", "relevant_row_ids": [115470, 68092, 447398, 244576, 16828, 200013, 471400, 213863, 272402, 218867], "n_relevant": 10}
+{"query_id": "A-test-0086", "row_id": 324844, "book_id": "20615506", "work_id": "1044477", "relevant_row_ids": [272441, 300461, 450773], "n_relevant": 3}
+{"query_id": "A-test-0087", "row_id": 186252, "book_id": "639374", "work_id": "1172781", "relevant_row_ids": [212256, 318969, 181110, 61754, 257958, 510297, 392229, 252598], "n_relevant": 8}
+{"query_id": "A-test-0088", "row_id": 234391, "book_id": "1123745", "work_id": "1110839", "relevant_row_ids": [365628, 3032, 114772, 301855, 110898, 162142, 202866, 146695, 364147], "n_relevant": 9}
+{"query_id": "A-test-0089", "row_id": 513046, "book_id": "17934457", "work_id": "25142319", "relevant_row_ids": [26822, 43829, 339252, 97624, 467441, 317678, 466089, 214613, 98518], "n_relevant": 9}
+{"query_id": "A-test-0090", "row_id": 126281, "book_id": "13350", "work_id": "836044", "relevant_row_ids": [212962, 448557, 210051, 426175, 128087], "n_relevant": 5}
+{"query_id": "A-test-0091", "row_id": 58814, "book_id": "22493706", "work_id": "41435423", "relevant_row_ids": [505431, 232441, 510018, 223616, 393317, 319426], "n_relevant": 6}
+{"query_id": "A-test-0092", "row_id": 407324, "book_id": "1047370", "work_id": "1033803", "relevant_row_ids": [254973, 175855, 186094, 295538, 206329], "n_relevant": 5}
+{"query_id": "A-test-0093", "row_id": 367956, "book_id": "26823488", "work_id": "46852934", "relevant_row_ids": [444167, 262002, 397109, 203466, 46715, 129801, 343877, 231157, 254429], "n_relevant": 9}
+{"query_id": "A-test-0094", "row_id": 394121, "book_id": "13707579", "work_id": "19340161", "relevant_row_ids": [435001, 212320, 157241, 384705, 257047, 104682, 278332, 225813, 296583, 230149], "n_relevant": 10}
+{"query_id": "A-test-0095", "row_id": 437098, "book_id": "1410014", "work_id": "1400316", "relevant_row_ids": [448178, 4695, 459765, 386908, 442752, 444120], "n_relevant": 6}
+{"query_id": "A-test-0096", "row_id": 421437, "book_id": "25998296", "work_id": "16329728", "relevant_row_ids": [446759, 253975, 457912], "n_relevant": 3}
+{"query_id": "A-test-0097", "row_id": 186558, "book_id": "17568270", "work_id": "24505308", "relevant_row_ids": [517021, 191028, 394521, 341359, 52156, 295642, 363078, 152045, 2566], "n_relevant": 9}
+{"query_id": "A-test-0098", "row_id": 297864, "book_id": "627205", "work_id": "1076338", "relevant_row_ids": [444089, 4041, 87759, 385311, 367297, 8548, 219499, 15996, 252978, 438242, 434535], "n_relevant": 11}
+{"query_id": "A-test-0099", "row_id": 388774, "book_id": "18223628", "work_id": "25657371", "relevant_row_ids": [254502, 159910, 256176, 423923, 516337, 23615, 202773, 268381], "n_relevant": 8}
+{"query_id": "A-test-0100", "row_id": 377176, "book_id": "18918853", "work_id": "270088", "relevant_row_ids": [134714], "n_relevant": 1}
+{"query_id": "A-test-0101", "row_id": 73880, "book_id": "11739129", "work_id": "16688384", "relevant_row_ids": [30615, 18009, 39175, 216282, 292791, 90371], "n_relevant": 6}
+{"query_id": "A-test-0102", "row_id": 297834, "book_id": "21825517", "work_id": "24322657", "relevant_row_ids": [356780, 196364, 320144, 181689, 153445, 261452, 216522, 96346, 481613, 479819], "n_relevant": 10}
+{"query_id": "A-test-0103", "row_id": 347122, "book_id": "17452200", "work_id": "24339969", "relevant_row_ids": [146317, 241326, 388796, 229107, 336953, 365696, 221497, 259726], "n_relevant": 8}
+{"query_id": "A-test-0104", "row_id": 213375, "book_id": "1111899", "work_id": "1098875", "relevant_row_ids": [77909, 297242], "n_relevant": 2}
+{"query_id": "A-test-0105", "row_id": 322412, "book_id": "3952944", "work_id": "240825", "relevant_row_ids": [331363, 195015, 2986, 3770, 15413, 376677, 107431], "n_relevant": 7}
+{"query_id": "A-test-0106", "row_id": 189599, "book_id": "14625041", "work_id": "20269534", "relevant_row_ids": [62581, 243444, 172432, 351934, 246689, 59933], "n_relevant": 6}
+{"query_id": "A-test-0107", "row_id": 314004, "book_id": "579562", "work_id": "48556856", "relevant_row_ids": [120328, 344648, 366457, 470319, 406952, 249731, 514823, 163734, 94694], "n_relevant": 9}
+{"query_id": "A-test-0108", "row_id": 372706, "book_id": "12830", "work_id": "15086", "relevant_row_ids": [294572, 256258, 462197, 445131, 507618, 472145, 198425, 390736], "n_relevant": 8}
+{"query_id": "A-test-0109", "row_id": 62639, "book_id": "6303855", "work_id": "6488468", "relevant_row_ids": [124859, 455893, 447096, 163942, 87368, 255522], "n_relevant": 6}
+{"query_id": "A-test-0110", "row_id": 277932, "book_id": "9747433", "work_id": "14636613", "relevant_row_ids": [72272, 450836, 337485, 351154, 455839, 323576, 366583, 15351, 277008, 466937, 124733], "n_relevant": 11}
+{"query_id": "A-test-0111", "row_id": 214097, "book_id": "149509", "work_id": "144296", "relevant_row_ids": [113737, 393999, 20998, 266626, 178231], "n_relevant": 5}
+{"query_id": "A-test-0112", "row_id": 323249, "book_id": "7011293", "work_id": "6458793", "relevant_row_ids": [63033], "n_relevant": 1}
+{"query_id": "A-test-0113", "row_id": 171387, "book_id": "11302031", "work_id": "16229770", "relevant_row_ids": [437544, 472100, 453247, 212114, 109334, 264138, 504998, 406369, 38033, 326608, 185020], "n_relevant": 11}
+{"query_id": "A-test-0114", "row_id": 449328, "book_id": "1717142", "work_id": "296631", "relevant_row_ids": [204515, 90150, 224430, 189283, 111888, 101080, 350369, 234035, 257901, 431544], "n_relevant": 10}
+{"query_id": "A-test-0115", "row_id": 504214, "book_id": "24493035", "work_id": "44088495", "relevant_row_ids": [281587, 40441, 311114, 268552, 480197, 334605, 497245, 475007], "n_relevant": 8}
+{"query_id": "A-test-0116", "row_id": 203073, "book_id": "6718920", "work_id": "830878", "relevant_row_ids": [305187, 118558, 401936], "n_relevant": 3}
+{"query_id": "A-test-0117", "row_id": 121572, "book_id": "9036790", "work_id": "8203701", "relevant_row_ids": [192724, 464963, 210353], "n_relevant": 3}
+{"query_id": "A-test-0118", "row_id": 106819, "book_id": "7726326", "work_id": "10490669", "relevant_row_ids": [238736, 519553, 305526, 180592, 292818, 243236, 211523], "n_relevant": 7}
+{"query_id": "A-test-0119", "row_id": 234104, "book_id": "527796", "work_id": "39989", "relevant_row_ids": [232557, 181801, 91343, 192068, 13430, 220175, 408353, 429635, 66422, 28509, 403263, 478364, 350480], "n_relevant": 13}
+{"query_id": "A-test-0120", "row_id": 6030, "book_id": "13453954", "work_id": "18980793", "relevant_row_ids": [257547, 266801, 483111, 36046, 31684, 71462, 127839, 5075, 348642], "n_relevant": 9}
+{"query_id": "A-test-0121", "row_id": 406708, "book_id": "20344658", "work_id": "28349146", "relevant_row_ids": [114290, 442879, 500208, 446757, 109680, 447132, 127556, 211254, 220054, 33735], "n_relevant": 10}
+{"query_id": "A-test-0122", "row_id": 386122, "book_id": "124705", "work_id": "3259861", "relevant_row_ids": [1704, 214009], "n_relevant": 2}
+{"query_id": "A-test-0123", "row_id": 91346, "book_id": "5190962", "work_id": "5258071", "relevant_row_ids": [482296, 149258, 500006, 198550, 222747, 34206, 31004], "n_relevant": 7}
+{"query_id": "A-test-0124", "row_id": 445844, "book_id": "20486122", "work_id": "27374679", "relevant_row_ids": [68848, 220107, 107358, 191798, 373844, 433228, 222612, 492282, 26717, 230756], "n_relevant": 10}
+{"query_id": "A-test-0125", "row_id": 436647, "book_id": "6333003", "work_id": "6518737", "relevant_row_ids": [159388], "n_relevant": 1}
+{"query_id": "A-test-0126", "row_id": 32955, "book_id": "10151730", "work_id": "15050101", "relevant_row_ids": [304394, 81127, 260333, 299629, 506025, 146768, 102239, 177671], "n_relevant": 8}
+{"query_id": "A-test-0127", "row_id": 285939, "book_id": "11343555", "work_id": "16272778", "relevant_row_ids": [227133, 424015, 296288, 7271, 486907, 471675, 475238, 131341, 99170, 141075], "n_relevant": 10}
+{"query_id": "A-test-0128", "row_id": 1646, "book_id": "15982578", "work_id": "21735831", "relevant_row_ids": [48264, 279209, 309253, 10492], "n_relevant": 4}
+{"query_id": "A-test-0129", "row_id": 126350, "book_id": "15887158", "work_id": "21637780", "relevant_row_ids": [46687, 415776, 274448, 126880, 167717, 404790, 156220, 229384], "n_relevant": 8}
+{"query_id": "A-test-0130", "row_id": 355033, "book_id": "27800919", "work_id": "3267884", "relevant_row_ids": [206456, 128084, 370717, 441318, 229610, 178559, 140449, 252521], "n_relevant": 8}
+{"query_id": "A-test-0131", "row_id": 276224, "book_id": "393726", "work_id": "383285", "relevant_row_ids": [478000, 474614, 249988, 170915, 110711, 244365, 355499, 499028, 144423, 480761, 86190], "n_relevant": 11}
+{"query_id": "A-test-0132", "row_id": 177458, "book_id": "8703630", "work_id": "2049227", "relevant_row_ids": [505919, 145112, 51747, 497213, 375241, 70243, 472742], "n_relevant": 7}
+{"query_id": "A-test-0133", "row_id": 301202, "book_id": "18406736", "work_id": "26041849", "relevant_row_ids": [262261, 227768, 503614, 73890], "n_relevant": 4}
+{"query_id": "A-test-0134", "row_id": 320537, "book_id": "26194339", "work_id": "46168147", "relevant_row_ids": [8353, 180035, 45171, 63729, 477768, 379157, 193055], "n_relevant": 7}
+{"query_id": "A-test-0135", "row_id": 435640, "book_id": "16248047", "work_id": "21914340", "relevant_row_ids": [96078, 233201, 225742, 329521, 10389, 184001], "n_relevant": 6}
+{"query_id": "A-test-0136", "row_id": 103863, "book_id": "25246348", "work_id": "44966221", "relevant_row_ids": [509618, 437761, 87379, 267558, 372363, 264003, 232687, 288495, 142236], "n_relevant": 9}
+{"query_id": "A-test-0137", "row_id": 451749, "book_id": "13372961", "work_id": "47788410", "relevant_row_ids": [55020, 139447, 324431, 270677, 45259, 372438, 253925, 123578, 483276], "n_relevant": 9}
+{"query_id": "A-test-0138", "row_id": 460193, "book_id": "17315134", "work_id": "23982352", "relevant_row_ids": [237168, 358095, 398637, 375766, 31227, 254958, 507874, 368157, 441354, 62956, 99867, 423918, 449965], "n_relevant": 13}
+{"query_id": "A-test-0139", "row_id": 367270, "book_id": "30320177", "work_id": "50811030", "relevant_row_ids": [82610, 313308, 288469, 262424, 277175, 480195], "n_relevant": 6}
+{"query_id": "A-test-0140", "row_id": 318960, "book_id": "886000", "work_id": "871263", "relevant_row_ids": [12820, 168393, 194775, 138962, 474347, 504817, 164581, 171945, 24496], "n_relevant": 9}
+{"query_id": "A-test-0141", "row_id": 4460, "book_id": "9521859", "work_id": "14407828", "relevant_row_ids": [28791, 436242, 308875, 499809, 134111, 243625, 480622, 3656, 482520, 339879, 110375, 326094], "n_relevant": 12}
+{"query_id": "A-test-0142", "row_id": 188270, "book_id": "25494769", "work_id": "44817709", "relevant_row_ids": [4990, 53688, 394807, 161585, 258125, 33846, 41096, 240095, 45343, 241288, 432264, 278742], "n_relevant": 12}
+{"query_id": "A-test-0143", "row_id": 114417, "book_id": "7527523", "work_id": "9763433", "relevant_row_ids": [45050, 445901, 100676, 220647, 68133, 252777, 205931, 417669], "n_relevant": 8}
+{"query_id": "A-test-0144", "row_id": 466592, "book_id": "11428", "work_id": "13885", "relevant_row_ids": [213899], "n_relevant": 1}
+{"query_id": "A-test-0145", "row_id": 359008, "book_id": "350500", "work_id": "3281708", "relevant_row_ids": [502461, 13871, 382485, 181211], "n_relevant": 4}
+{"query_id": "A-test-0146", "row_id": 54764, "book_id": "7767743", "work_id": "10650559", "relevant_row_ids": [151176, 228465, 151048, 412216, 447723, 489488, 276191, 495393, 323027, 337392], "n_relevant": 10}
+{"query_id": "A-test-0147", "row_id": 232842, "book_id": "16138031", "work_id": "4568405", "relevant_row_ids": [18369, 72437, 504187, 82933, 220358], "n_relevant": 5}
+{"query_id": "A-test-0148", "row_id": 209778, "book_id": "17986989", "work_id": "21998974", "relevant_row_ids": [422879, 101395, 339281, 359995, 194046, 8249, 495888, 88480, 312386], "n_relevant": 9}
+{"query_id": "A-test-0149", "row_id": 250893, "book_id": "755689", "work_id": "741807", "relevant_row_ids": [427141, 82221, 426225, 440629, 402105, 603, 346564, 238336, 319836], "n_relevant": 9}
+{"query_id": "A-test-0150", "row_id": 353884, "book_id": "26544487", "work_id": "43974005", "relevant_row_ids": [72410, 411272, 200159, 252187, 172348, 60, 39978, 268352, 371876], "n_relevant": 9}
+{"query_id": "A-test-0151", "row_id": 103708, "book_id": "472169", "work_id": "1281154", "relevant_row_ids": [423103, 198067, 484042, 48800, 333783, 29844, 27192, 317158, 310778], "n_relevant": 9}
+{"query_id": "A-test-0152", "row_id": 362990, "book_id": "1274818", "work_id": "4455156", "relevant_row_ids": [150124, 403612, 266274, 367028, 469477, 268441], "n_relevant": 6}
+{"query_id": "A-test-0153", "row_id": 490186, "book_id": "13448995", "work_id": "18969626", "relevant_row_ids": [113373, 142082, 439809, 403533, 158652, 197356, 285249, 218222, 106099, 361076], "n_relevant": 10}
+{"query_id": "A-test-0154", "row_id": 301906, "book_id": "20736579", "work_id": "40066718", "relevant_row_ids": [481699, 375605, 217249, 239612, 446174, 375450, 80168, 336341], "n_relevant": 8}
+{"query_id": "A-test-0155", "row_id": 183822, "book_id": "523959", "work_id": "511827", "relevant_row_ids": [475399, 101777, 126877, 56909, 129515, 417453, 506300, 230142], "n_relevant": 8}
+{"query_id": "A-test-0156", "row_id": 216798, "book_id": "1404087", "work_id": "1394311", "relevant_row_ids": [450696, 155569, 196050, 183448, 161007, 376582, 352688, 272947, 254063, 131396, 18662], "n_relevant": 11}
+{"query_id": "A-test-0157", "row_id": 306012, "book_id": "171923", "work_id": "166020", "relevant_row_ids": [192570, 24241, 61089, 92806, 391437, 322423, 384078, 256313, 322825], "n_relevant": 9}
+{"query_id": "A-test-0158", "row_id": 370694, "book_id": "13514253", "work_id": "19069696", "relevant_row_ids": [200839, 52755, 244833, 31923, 427487, 63909, 113451, 52722, 389869], "n_relevant": 9}
+{"query_id": "A-test-0159", "row_id": 39935, "book_id": "18050097", "work_id": "25332877", "relevant_row_ids": [209313, 353345, 202402], "n_relevant": 3}
+{"query_id": "A-test-0160", "row_id": 88554, "book_id": "762734", "work_id": "2089466", "relevant_row_ids": [170915, 508182, 114327, 318696, 8628], "n_relevant": 5}
+{"query_id": "A-test-0161", "row_id": 293411, "book_id": "157384", "work_id": "151882", "relevant_row_ids": [232687, 59638, 205275, 67221, 386775, 336367, 204455, 282253, 267118, 189872, 172222, 437394], "n_relevant": 12}
+{"query_id": "A-test-0162", "row_id": 376666, "book_id": "11100683", "work_id": "16843950", "relevant_row_ids": [117719, 318655, 137265, 247215, 178589, 514123, 253138, 491215, 513344, 458825], "n_relevant": 10}
+{"query_id": "A-test-0163", "row_id": 452332, "book_id": "23596037", "work_id": "43198473", "relevant_row_ids": [435419, 250157, 445309, 118288, 63969, 192, 440026, 432940, 424110], "n_relevant": 9}
+{"query_id": "A-test-0164", "row_id": 251558, "book_id": "18107044", "work_id": "25428079", "relevant_row_ids": [504175, 254438, 303841, 381337, 25188, 98950, 294700, 479772], "n_relevant": 8}
+{"query_id": "A-test-0165", "row_id": 373141, "book_id": "518768", "work_id": "506693", "relevant_row_ids": [109007, 513314, 142422, 172221, 474212, 344741, 137961, 422328, 111496], "n_relevant": 9}
+{"query_id": "A-test-0166", "row_id": 444905, "book_id": "25923081", "work_id": "45813568", "relevant_row_ids": [316689, 196314, 36215, 194686, 160726, 174909, 404291], "n_relevant": 7}
+{"query_id": "A-test-0167", "row_id": 130846, "book_id": "317935", "work_id": "308725", "relevant_row_ids": [377823, 27956, 53857, 174542, 314462], "n_relevant": 5}
+{"query_id": "A-test-0168", "row_id": 440687, "book_id": "6949490", "work_id": "7183769", "relevant_row_ids": [390253, 37294, 497697, 330071, 165066], "n_relevant": 5}
+{"query_id": "A-test-0169", "row_id": 238522, "book_id": "835591", "work_id": "358024", "relevant_row_ids": [87235, 185078, 116311, 336691, 488877, 72524, 269264, 101435, 481914, 297185, 117469], "n_relevant": 11}
+{"query_id": "A-test-0170", "row_id": 46764, "book_id": "16343100", "work_id": "22485420", "relevant_row_ids": [238440, 306886, 388757, 49001, 183623, 339031, 391701, 246850, 123204, 469245, 21774], "n_relevant": 11}
+{"query_id": "A-test-0171", "row_id": 467127, "book_id": "7653880", "work_id": "10220656", "relevant_row_ids": [46651, 374412, 230352, 56956, 379635, 73710, 155701], "n_relevant": 7}
+{"query_id": "A-test-0172", "row_id": 341813, "book_id": "834879", "work_id": "1052836", "relevant_row_ids": [292026, 356018, 308573, 250878], "n_relevant": 4}
+{"query_id": "A-test-0173", "row_id": 478910, "book_id": "16108611", "work_id": "21922392", "relevant_row_ids": [85000, 104559, 463368, 188486, 13729, 438392, 310062, 105651], "n_relevant": 8}
+{"query_id": "A-test-0174", "row_id": 420981, "book_id": "5118978", "work_id": "1088049", "relevant_row_ids": [78952, 421837, 486642, 10690, 277762, 246863], "n_relevant": 6}
+{"query_id": "A-test-0175", "row_id": 327128, "book_id": "27065532", "work_id": "46012893", "relevant_row_ids": [493862, 444921, 454547, 53500, 370433, 210723, 236922, 153226, 334459, 321170, 43512], "n_relevant": 11}
+{"query_id": "A-test-0176", "row_id": 474540, "book_id": "17906372", "work_id": "22575152", "relevant_row_ids": [364446, 178627, 289085, 201669, 312479, 709, 492059, 496404, 75963, 264739], "n_relevant": 10}
+{"query_id": "A-test-0177", "row_id": 223054, "book_id": "17195057", "work_id": "23667854", "relevant_row_ids": [457370, 85443, 178328, 125805, 383876, 195462, 189302, 250981, 28756, 471598, 248173, 158727, 77453], "n_relevant": 13}
+{"query_id": "A-test-0178", "row_id": 401980, "book_id": "548941", "work_id": "536189", "relevant_row_ids": [39031, 38877, 297488, 428271, 190525, 309787, 414898, 136492], "n_relevant": 8}
+{"query_id": "A-test-0179", "row_id": 439464, "book_id": "17670231", "work_id": "24667767", "relevant_row_ids": [115955, 219437, 230748, 146665, 115182, 269891, 482574, 36778, 266064], "n_relevant": 9}
+{"query_id": "A-test-0180", "row_id": 464712, "book_id": "16099212", "work_id": "15468480", "relevant_row_ids": [84122, 178561, 466729, 216712], "n_relevant": 4}
+{"query_id": "A-test-0181", "row_id": 269853, "book_id": "17653085", "work_id": "24629581", "relevant_row_ids": [511483, 46470, 19163, 384389, 473074, 498552, 87797, 214526, 240716, 471401], "n_relevant": 10}
+{"query_id": "A-test-0182", "row_id": 281734, "book_id": "8520", "work_id": "1370370", "relevant_row_ids": [411997, 26332, 244600, 8828, 25104, 216781, 515031, 180290, 351496, 104320, 515062], "n_relevant": 11}
+{"query_id": "A-test-0183", "row_id": 194612, "book_id": "28115104", "work_id": "47232370", "relevant_row_ids": [131454, 397333, 210905, 474803, 505917, 203879, 402550], "n_relevant": 7}
+{"query_id": "A-test-0184", "row_id": 173323, "book_id": "18185491", "work_id": "25566970", "relevant_row_ids": [294083, 5502, 505434, 343836], "n_relevant": 4}
+{"query_id": "A-test-0185", "row_id": 502195, "book_id": "12707299", "work_id": "2285601", "relevant_row_ids": [275248, 254307, 296382], "n_relevant": 3}
+{"query_id": "A-test-0186", "row_id": 1749, "book_id": "18489311", "work_id": "26172109", "relevant_row_ids": [477699, 435747, 436355, 231398, 390133, 495106, 134405, 447637, 45963], "n_relevant": 9}
+{"query_id": "A-test-0187", "row_id": 104511, "book_id": "25881586", "work_id": "45623009", "relevant_row_ids": [199924, 200571, 292781, 411005, 380696, 415322, 7996, 198132], "n_relevant": 8}
+{"query_id": "A-test-0188", "row_id": 153089, "book_id": "10676662", "work_id": "15586346", "relevant_row_ids": [181846, 328794, 88719, 146969, 426838, 245713, 480253, 370426, 377831, 320357, 305186], "n_relevant": 11}
+{"query_id": "A-test-0189", "row_id": 8438, "book_id": "5997734", "work_id": "6172222", "relevant_row_ids": [477997, 360088, 413071, 265706, 373041], "n_relevant": 5}
+{"query_id": "A-test-0190", "row_id": 82890, "book_id": "3212619", "work_id": "3246304", "relevant_row_ids": [402981, 404362, 357149, 4930, 433330, 130889, 79136, 106414, 348959], "n_relevant": 9}
+{"query_id": "A-test-0191", "row_id": 160038, "book_id": "1840747", "work_id": "1840963", "relevant_row_ids": [128931, 104459, 69616, 322907], "n_relevant": 4}
+{"query_id": "A-test-0192", "row_id": 434404, "book_id": "22747463", "work_id": "42478067", "relevant_row_ids": [436394, 120241, 189380, 159867], "n_relevant": 4}
+{"query_id": "A-test-0193", "row_id": 347300, "book_id": "13225874", "work_id": "18417363", "relevant_row_ids": [334398, 171070, 204445, 393146, 316054, 503549, 427429, 300369, 40211, 302562, 34900], "n_relevant": 11}
+{"query_id": "A-test-0194", "row_id": 267075, "book_id": "20523720", "work_id": "36791807", "relevant_row_ids": [196794, 66944, 236696, 290211, 99413, 339965, 108374, 491962], "n_relevant": 8}
+{"query_id": "A-test-0195", "row_id": 250734, "book_id": "20698563", "work_id": "39616316", "relevant_row_ids": [426865, 262052, 501339, 276616, 376626, 247735, 300669, 3024, 476260], "n_relevant": 9}
+{"query_id": "A-test-0196", "row_id": 459524, "book_id": "765384", "work_id": "751456", "relevant_row_ids": [227602, 432052, 514590, 435281, 395406, 118045, 313706, 226693], "n_relevant": 8}
+{"query_id": "A-test-0197", "row_id": 135727, "book_id": "7947636", "work_id": "9505275", "relevant_row_ids": [23775, 470410, 422809, 151406, 90567, 64407], "n_relevant": 6}
+{"query_id": "A-test-0198", "row_id": 288411, "book_id": "23157156", "work_id": "42704192", "relevant_row_ids": [420520, 162400, 502942, 180168, 366952, 209339, 249585, 404981], "n_relevant": 8}
+{"query_id": "A-test-0199", "row_id": 81358, "book_id": "6058249", "work_id": "6234364", "relevant_row_ids": [268164, 377796, 260939, 227868, 219509, 100945], "n_relevant": 6}
+{"query_id": "A-test-0200", "row_id": 261730, "book_id": "33811", "work_id": "720602", "relevant_row_ids": [383297, 83291, 221365, 210068, 501984, 263464], "n_relevant": 6}
+{"query_id": "A-test-0201", "row_id": 180126, "book_id": "967710", "work_id": "952607", "relevant_row_ids": [129000, 263259, 42816, 432620, 188189, 473223, 220189, 176098, 501152, 41058, 100491, 453169, 151979], "n_relevant": 13}
+{"query_id": "A-test-0202", "row_id": 331729, "book_id": "9873970", "work_id": "14765672", "relevant_row_ids": [381799, 316988, 428940, 22900, 382638], "n_relevant": 5}
+{"query_id": "A-test-0203", "row_id": 311977, "book_id": "24945220", "work_id": "43937908", "relevant_row_ids": [134519, 507710, 20942, 439310, 173537, 115362, 332798, 150956], "n_relevant": 8}
+{"query_id": "A-test-0204", "row_id": 59103, "book_id": "23365164", "work_id": "42917314", "relevant_row_ids": [452513, 466556, 313717, 439350, 387243, 200581, 314014, 409300, 361202, 138797, 151837, 178989], "n_relevant": 12}
+{"query_id": "A-test-0205", "row_id": 278266, "book_id": "16074552", "work_id": "3083898", "relevant_row_ids": [397601, 412667, 320857, 33846, 152345, 90378, 420473, 379063, 456454, 434478, 473001], "n_relevant": 11}
+{"query_id": "A-test-0206", "row_id": 264147, "book_id": "2527817", "work_id": "2535326", "relevant_row_ids": [486845, 488362, 23596, 371128, 355053, 487501, 428546, 291809], "n_relevant": 8}
+{"query_id": "A-test-0207", "row_id": 195649, "book_id": "7619178", "work_id": "10090567", "relevant_row_ids": [255576, 147260, 179565, 1867, 381132, 431877, 385643, 485250, 372736, 447675, 177153], "n_relevant": 11}
+{"query_id": "A-test-0208", "row_id": 418083, "book_id": "1350746", "work_id": "1340425", "relevant_row_ids": [329424, 358682, 485376, 186522, 471397, 335142, 322518, 140186], "n_relevant": 8}
+{"query_id": "A-test-0209", "row_id": 201266, "book_id": "19265477", "work_id": "25337201", "relevant_row_ids": [320299, 231700, 108373, 202609, 313880, 137227, 69347, 49117], "n_relevant": 8}
+{"query_id": "A-test-0210", "row_id": 202747, "book_id": "20938655", "work_id": "24594654", "relevant_row_ids": [346347, 90063, 60076, 119848, 239140, 427699, 388766, 307941], "n_relevant": 8}
+{"query_id": "A-test-0211", "row_id": 29372, "book_id": "17290786", "work_id": "23913040", "relevant_row_ids": [338201, 203682, 461716, 412639, 260580, 227756, 261534, 483885, 28640, 4591, 434021], "n_relevant": 11}
+{"query_id": "A-test-0212", "row_id": 125339, "book_id": "25937189", "work_id": "45834478", "relevant_row_ids": [100537, 109386, 389210, 453278, 374476, 55580, 76881, 485407], "n_relevant": 8}
+{"query_id": "A-test-0213", "row_id": 88497, "book_id": "6561177", "work_id": "6753958", "relevant_row_ids": [204251, 27965, 484083, 13542, 318570, 359997], "n_relevant": 6}
+{"query_id": "A-test-0214", "row_id": 84249, "book_id": "3003338", "work_id": "3033834", "relevant_row_ids": [473167, 60950, 177724, 85785, 144230], "n_relevant": 5}
+{"query_id": "A-test-0215", "row_id": 295697, "book_id": "26091678", "work_id": "45948990", "relevant_row_ids": [430233, 94483, 263747, 165416, 136900, 394843, 86100], "n_relevant": 7}
+{"query_id": "A-test-0216", "row_id": 395000, "book_id": "18586906", "work_id": "26326596", "relevant_row_ids": [129609, 519933, 411778, 341973, 408675, 510976, 107225], "n_relevant": 7}
+{"query_id": "A-test-0217", "row_id": 219304, "book_id": "28147458", "work_id": "48160456", "relevant_row_ids": [436127, 340653, 74573, 372279, 187721, 393011, 90522], "n_relevant": 7}
+{"query_id": "A-test-0218", "row_id": 342881, "book_id": "18334644", "work_id": "25882971", "relevant_row_ids": [118738, 347736, 153223, 255818, 25054, 188842, 110339], "n_relevant": 7}
+{"query_id": "A-test-0219", "row_id": 278705, "book_id": "18136126", "work_id": "25477204", "relevant_row_ids": [85221, 500142, 416710, 339312, 65469, 58257, 222184, 485085, 167977], "n_relevant": 9}
+{"query_id": "A-test-0220", "row_id": 456034, "book_id": "17303197", "work_id": "21564987", "relevant_row_ids": [69976, 133168, 150252, 323737, 103967], "n_relevant": 5}
+{"query_id": "A-test-0221", "row_id": 185730, "book_id": "800152", "work_id": "786117", "relevant_row_ids": [439901, 31882, 276795, 437505, 473570, 8118, 502836, 339649], "n_relevant": 8}
+{"query_id": "A-test-0222", "row_id": 343763, "book_id": "537404", "work_id": "619099", "relevant_row_ids": [361698, 345279, 233202, 132398, 426114, 177234, 390496, 240801, 320249], "n_relevant": 9}
+{"query_id": "A-test-0223", "row_id": 348010, "book_id": "17345299", "work_id": "24084499", "relevant_row_ids": [388996, 470787, 310730, 32097, 434497], "n_relevant": 5}
+{"query_id": "A-test-0224", "row_id": 305206, "book_id": "4254973", "work_id": "1372848", "relevant_row_ids": [183654, 222597, 345430, 42330], "n_relevant": 4}
+{"query_id": "A-test-0225", "row_id": 438955, "book_id": "23824902", "work_id": "43239937", "relevant_row_ids": [494055, 450472, 27028, 287458, 326513, 35527, 110751, 265406], "n_relevant": 8}
+{"query_id": "A-test-0226", "row_id": 217699, "book_id": "273179", "work_id": "264872", "relevant_row_ids": [480271, 410416, 463073, 473636, 162443], "n_relevant": 5}
+{"query_id": "A-test-0227", "row_id": 229930, "book_id": "17158739", "work_id": "23582303", "relevant_row_ids": [495928, 7721, 354015, 49906, 308692, 79079, 291992, 348451, 510283, 221190], "n_relevant": 10}
+{"query_id": "A-test-0228", "row_id": 82157, "book_id": "15715643", "work_id": "21385179", "relevant_row_ids": [157016, 132499, 290788, 104008, 329449, 411226, 38181, 503228, 32137, 150444], "n_relevant": 10}
+{"query_id": "A-test-0229", "row_id": 268065, "book_id": "18398608", "work_id": "26027247", "relevant_row_ids": [176200, 396145, 310553, 283605, 211269, 128377, 496560, 29006, 295409], "n_relevant": 9}
+{"query_id": "A-test-0230", "row_id": 463687, "book_id": "16054441", "work_id": "21839485", "relevant_row_ids": [9047, 258352, 61635, 220572, 229668, 114470, 65679, 441139, 493299], "n_relevant": 9}
+{"query_id": "A-test-0231", "row_id": 444331, "book_id": "6067824", "work_id": "6244176", "relevant_row_ids": [454064, 128689, 264461, 411869, 417, 317003, 241054, 478086, 506053, 505132], "n_relevant": 10}
+{"query_id": "A-test-0232", "row_id": 81549, "book_id": "13288049", "work_id": "18492843", "relevant_row_ids": [313299, 137411, 352289, 503286, 373545, 369991, 168946, 117340, 272558, 382640, 483963], "n_relevant": 11}
+{"query_id": "A-test-0233", "row_id": 226381, "book_id": "20438828", "work_id": "30833767", "relevant_row_ids": [107824, 464256, 261510, 78720, 182898, 345356, 431864, 11630, 495984], "n_relevant": 9}
+{"query_id": "A-test-0234", "row_id": 212476, "book_id": "16130496", "work_id": "21955811", "relevant_row_ids": [9303, 218667, 294640, 275864, 341022, 106045, 496801], "n_relevant": 7}
+{"query_id": "A-test-0235", "row_id": 395256, "book_id": "26864719", "work_id": "46860683", "relevant_row_ids": [67386, 377948, 26974, 361128, 415649, 20972, 391813, 168156, 483001], "n_relevant": 9}
+{"query_id": "A-test-0236", "row_id": 288077, "book_id": "7878810", "work_id": "24733921", "relevant_row_ids": [306820, 421372, 59859, 318601, 504098, 301552, 91745], "n_relevant": 7}
+{"query_id": "A-test-0237", "row_id": 55063, "book_id": "247095", "work_id": "239392", "relevant_row_ids": [219647, 222734, 409361, 210217, 315766], "n_relevant": 5}
+{"query_id": "A-test-0238", "row_id": 445067, "book_id": "12683841", "work_id": "17812556", "relevant_row_ids": [265620, 435448, 160024, 435228, 274999], "n_relevant": 5}
+{"query_id": "A-test-0239", "row_id": 160182, "book_id": "2918044", "work_id": "2945271", "relevant_row_ids": [200060, 386756, 422270, 372353, 8387, 277287, 37518, 232318, 57229], "n_relevant": 9}
+{"query_id": "A-test-0240", "row_id": 15316, "book_id": "16006587", "work_id": "21771636", "relevant_row_ids": [409176], "n_relevant": 1}
+{"query_id": "A-test-0241", "row_id": 439114, "book_id": "30745504", "work_id": "50670303", "relevant_row_ids": [463741, 108103, 437729, 36842, 258443, 441707, 400646, 110162, 198489, 341428], "n_relevant": 10}
+{"query_id": "A-test-0242", "row_id": 134391, "book_id": "21556028", "work_id": "40889330", "relevant_row_ids": [294133, 475687, 27492, 414501, 405046, 12973, 99243, 445916, 175056, 59314], "n_relevant": 10}
+{"query_id": "A-test-0243", "row_id": 398707, "book_id": "11424566", "work_id": "16357837", "relevant_row_ids": [381209, 263501, 113226, 6782, 383748, 443509, 322624, 341021, 379769], "n_relevant": 9}
+{"query_id": "A-test-0244", "row_id": 77230, "book_id": "26114118", "work_id": "46061062", "relevant_row_ids": [127915, 388937, 283100, 138775, 481657, 153708, 360043, 402280], "n_relevant": 8}
+{"query_id": "A-test-0245", "row_id": 444942, "book_id": "15828228", "work_id": "21561462", "relevant_row_ids": [253505, 304862, 86483, 146096, 467891], "n_relevant": 5}
+{"query_id": "A-test-0246", "row_id": 503350, "book_id": "12837634", "work_id": "16697423", "relevant_row_ids": [430208, 356087, 482693, 164996], "n_relevant": 4}
+{"query_id": "A-test-0247", "row_id": 382538, "book_id": "835141", "work_id": "820755", "relevant_row_ids": [446137, 321330, 115093, 136393, 378403, 3967, 65801, 351443, 335570, 262126, 67318], "n_relevant": 11}
+{"query_id": "A-test-0248", "row_id": 284635, "book_id": "22109862", "work_id": "41454722", "relevant_row_ids": [219572, 110906, 241053, 10522], "n_relevant": 4}
+{"query_id": "A-test-0249", "row_id": 262435, "book_id": "17984418", "work_id": "1637223", "relevant_row_ids": [24707, 369181, 70529, 258725, 347435, 159662, 118967, 291002], "n_relevant": 8}
+{"query_id": "A-test-0250", "row_id": 160697, "book_id": "681547", "work_id": "667940", "relevant_row_ids": [260895, 53917, 518751, 414120, 298758, 352548, 24601], "n_relevant": 7}
+{"query_id": "A-test-0251", "row_id": 288914, "book_id": "15826612", "work_id": "18321492", "relevant_row_ids": [467941, 151406, 65241, 479071, 60358, 187013, 484909, 90719, 231139], "n_relevant": 9}
+{"query_id": "A-test-0252", "row_id": 394149, "book_id": "21936845", "work_id": "41240463", "relevant_row_ids": [36812, 451412, 56346, 170324, 114261, 82753, 409826, 67508, 333769, 88578, 102112, 266010], "n_relevant": 12}
+{"query_id": "A-test-0253", "row_id": 184440, "book_id": "7231867", "work_id": "15828774", "relevant_row_ids": [155948, 302137, 505617, 222204, 185820, 492466, 466799, 408832, 140908], "n_relevant": 9}
+{"query_id": "A-test-0254", "row_id": 316641, "book_id": "3722544", "work_id": "3083876", "relevant_row_ids": [140584, 290003, 162999, 130572, 122594, 400895, 145816], "n_relevant": 7}
+{"query_id": "A-test-0255", "row_id": 489064, "book_id": "4950018", "work_id": "5015759", "relevant_row_ids": [61693, 99112, 160846, 399861, 446404], "n_relevant": 5}
+{"query_id": "A-test-0256", "row_id": 473676, "book_id": "10788665", "work_id": "15700900", "relevant_row_ids": [283642, 67440, 62080, 128389, 432801, 441562], "n_relevant": 6}
+{"query_id": "A-test-0257", "row_id": 167978, "book_id": "945683", "work_id": "930616", "relevant_row_ids": [419192, 220868, 38610, 38138, 45122, 187316, 14030, 190503, 46897, 144390], "n_relevant": 10}
+{"query_id": "A-test-0258", "row_id": 234907, "book_id": "617375", "work_id": "50831859", "relevant_row_ids": [343359, 33720, 455457, 228088, 145982, 307386, 283163, 478684], "n_relevant": 8}
+{"query_id": "A-test-0259", "row_id": 468031, "book_id": "16043633", "work_id": "21820892", "relevant_row_ids": [471763, 306145, 404527, 472694, 467768, 166971, 458712, 380019, 249967, 257933, 314422], "n_relevant": 11}
+{"query_id": "A-test-0260", "row_id": 488701, "book_id": "13541376", "work_id": "19104972", "relevant_row_ids": [159170, 277514, 357047, 319536, 24571, 298172, 479358, 412356], "n_relevant": 8}
+{"query_id": "A-test-0261", "row_id": 404989, "book_id": "25698308", "work_id": "45529677", "relevant_row_ids": [235216, 6536, 40503, 268871, 253502, 13083], "n_relevant": 6}
+{"query_id": "A-test-0262", "row_id": 54056, "book_id": "25182034", "work_id": "44889493", "relevant_row_ids": [363269, 152900, 59555, 235085, 2118, 219560, 463695, 342277, 194542, 319435], "n_relevant": 10}
+{"query_id": "A-test-0263", "row_id": 215445, "book_id": "81856", "work_id": "79032", "relevant_row_ids": [396771, 245997, 424597], "n_relevant": 3}
+{"query_id": "A-test-0264", "row_id": 311424, "book_id": "6579612", "work_id": "6773042", "relevant_row_ids": [506588, 289196, 55347, 518573, 245671, 67091], "n_relevant": 6}
+{"query_id": "A-test-0265", "row_id": 504862, "book_id": "178831", "work_id": "2501302", "relevant_row_ids": [370925, 31822, 43732, 364433, 372742, 333531, 213595], "n_relevant": 7}
+{"query_id": "A-test-0266", "row_id": 160549, "book_id": "21119675", "work_id": "40474236", "relevant_row_ids": [165288, 248296, 28918, 64173, 479302, 154628, 139949, 276158, 516956], "n_relevant": 9}
+{"query_id": "A-test-0267", "row_id": 390080, "book_id": "874964", "work_id": "137723", "relevant_row_ids": [422838, 99253, 139624, 293338, 216521, 486360, 411252], "n_relevant": 7}
+{"query_id": "A-test-0268", "row_id": 197453, "book_id": "21848017", "work_id": "35879388", "relevant_row_ids": [37373, 367930, 16195, 137793, 4445, 145591, 228204, 271132], "n_relevant": 8}
+{"query_id": "A-test-0269", "row_id": 106287, "book_id": "25484118", "work_id": "24153966", "relevant_row_ids": [107779, 511582, 193023, 447829, 475971, 470601, 337420, 18909, 430476], "n_relevant": 9}
+{"query_id": "A-test-0270", "row_id": 114176, "book_id": "4427843", "work_id": "4476010", "relevant_row_ids": [240188, 77763, 183446, 467130, 442066, 517368, 243093], "n_relevant": 7}
+{"query_id": "A-test-0271", "row_id": 303371, "book_id": "27040104", "work_id": "47080727", "relevant_row_ids": [11715, 168089, 33652, 231258, 108809, 231895, 81895, 375250], "n_relevant": 8}
+{"query_id": "A-test-0272", "row_id": 288438, "book_id": "6319326", "work_id": "6504647", "relevant_row_ids": [162896, 215576, 62111, 283332, 324848, 382989], "n_relevant": 6}
+{"query_id": "A-test-0273", "row_id": 445328, "book_id": "1483411", "work_id": "569821", "relevant_row_ids": [95548, 364444, 283437, 414548], "n_relevant": 4}
+{"query_id": "A-test-0274", "row_id": 313215, "book_id": "22826403", "work_id": "42381029", "relevant_row_ids": [392570, 80195, 498213, 223812, 329905, 88665], "n_relevant": 6}
+{"query_id": "A-test-0275", "row_id": 202544, "book_id": "29065887", "work_id": "48272569", "relevant_row_ids": [368929, 464937, 337327, 67286, 505544, 341377, 377056, 405877, 273045, 412277], "n_relevant": 10}
+{"query_id": "A-test-0276", "row_id": 353015, "book_id": "8136630", "work_id": "21562519", "relevant_row_ids": [18053, 9456, 190950, 377420, 496713, 128925, 256288], "n_relevant": 7}
+{"query_id": "A-test-0277", "row_id": 480495, "book_id": "15826934", "work_id": "21559254", "relevant_row_ids": [298261, 21239, 512587, 345944, 141719, 261462, 218631, 81276, 411086, 222272, 41922], "n_relevant": 11}
+{"query_id": "A-test-0278", "row_id": 259588, "book_id": "20803553", "work_id": "27024953", "relevant_row_ids": [312124, 241387, 272960, 21763], "n_relevant": 4}
+{"query_id": "A-test-0279", "row_id": 331346, "book_id": "7785796", "work_id": "10724346", "relevant_row_ids": [41583, 291341, 97667, 358087, 440870, 382591, 331248, 197186, 220081, 287914], "n_relevant": 10}
+{"query_id": "A-test-0280", "row_id": 368799, "book_id": "10728232", "work_id": "15639046", "relevant_row_ids": [303389, 382329, 33445, 82156, 316035], "n_relevant": 5}
+{"query_id": "A-test-0281", "row_id": 326349, "book_id": "6937258", "work_id": "7169500", "relevant_row_ids": [163165, 413946, 40468, 415939, 408639, 515291, 447549, 264847, 505888, 485808, 95023, 414472], "n_relevant": 12}
+{"query_id": "A-test-0282", "row_id": 355401, "book_id": "591355", "work_id": "578103", "relevant_row_ids": [359743, 36987, 169795, 235557], "n_relevant": 4}
+{"query_id": "A-test-0283", "row_id": 488859, "book_id": "18293425", "work_id": "25775141", "relevant_row_ids": [208477, 81856, 284861, 390993, 439778, 97453, 406152, 95868], "n_relevant": 8}
+{"query_id": "A-test-0284", "row_id": 30612, "book_id": "98521", "work_id": "94974", "relevant_row_ids": [452213, 405419, 102653, 105843, 337053, 241486, 181878, 374383, 74991, 133811, 374498], "n_relevant": 11}
+{"query_id": "A-test-0285", "row_id": 416507, "book_id": "23263604", "work_id": "24750171", "relevant_row_ids": [200674, 363223, 96094, 199656, 228344, 444041, 356609, 35709], "n_relevant": 8}
+{"query_id": "A-test-0286", "row_id": 245596, "book_id": "7872793", "work_id": "11052446", "relevant_row_ids": [492755, 56415, 461367, 35025, 281547, 191091, 148351, 105369, 339365, 129673], "n_relevant": 10}
+{"query_id": "A-test-0287", "row_id": 460161, "book_id": "16098514", "work_id": "21907584", "relevant_row_ids": [224879, 462893, 365471, 498818, 155424, 245883, 421383, 31872], "n_relevant": 8}
+{"query_id": "A-test-0288", "row_id": 271526, "book_id": "8827794", "work_id": "13702159", "relevant_row_ids": [187013, 193647, 518208, 79472, 493200, 397341], "n_relevant": 6}
+{"query_id": "A-test-0289", "row_id": 215128, "book_id": "19389996", "work_id": "147703", "relevant_row_ids": [325402, 191105, 23358, 114198, 192316, 173480, 148745, 478003, 404369], "n_relevant": 9}
+{"query_id": "A-test-0290", "row_id": 245410, "book_id": "777882", "work_id": "715589", "relevant_row_ids": [205613, 462660, 879, 175247, 210792, 201353, 58545, 71832], "n_relevant": 8}
+{"query_id": "A-test-0291", "row_id": 214366, "book_id": "908671", "work_id": "893809", "relevant_row_ids": [511334, 107497, 213442, 393506, 448387, 503802, 242344, 219163, 156627, 239480], "n_relevant": 10}
+{"query_id": "A-test-0292", "row_id": 379179, "book_id": "17261738", "work_id": "23858367", "relevant_row_ids": [175744, 276757, 258074, 286664, 321016, 462926, 359954], "n_relevant": 7}
+{"query_id": "A-test-0293", "row_id": 329318, "book_id": "25937844", "work_id": "45835146", "relevant_row_ids": [501791, 357103, 331158, 22926, 77480, 55506], "n_relevant": 6}
+{"query_id": "A-test-0294", "row_id": 490897, "book_id": "508098", "work_id": "1849963", "relevant_row_ids": [199738, 94646, 382474, 154426, 272285, 218227, 357157, 402678], "n_relevant": 8}
+{"query_id": "A-test-0295", "row_id": 209212, "book_id": "1302735", "work_id": "1291931", "relevant_row_ids": [477966, 122485], "n_relevant": 2}
+{"query_id": "A-test-0296", "row_id": 469659, "book_id": "15708814", "work_id": "18202062", "relevant_row_ids": [500227, 268917, 151841, 411975, 100532, 455738, 288284, 107530, 199269, 171040], "n_relevant": 10}
+{"query_id": "A-test-0297", "row_id": 178255, "book_id": "23997338", "work_id": "43538538", "relevant_row_ids": [299955, 365770, 506145, 342186, 86890, 225624, 356815, 391494, 273045, 98455, 331856, 123345, 422904, 337463], "n_relevant": 14}
+{"query_id": "A-test-0298", "row_id": 62815, "book_id": "20697891", "work_id": "16218230", "relevant_row_ids": [184594, 435217, 413015, 333565, 87824, 165066, 361509], "n_relevant": 7}
+{"query_id": "A-test-0299", "row_id": 32815, "book_id": "3576953", "work_id": "3619199", "relevant_row_ids": [81848, 296037, 23768, 204896, 408267, 443851, 477670, 371101, 458124, 310285, 242135, 363969, 295286, 411157, 45912], "n_relevant": 15}
+{"query_id": "A-test-0300", "row_id": 32603, "book_id": "676654", "work_id": "662655", "relevant_row_ids": [258713, 79876, 501552, 140942, 311726, 108869, 323267, 748, 215, 177475], "n_relevant": 10}
+{"query_id": "A-test-0301", "row_id": 417397, "book_id": "23166978", "work_id": "42712418", "relevant_row_ids": [171030, 341593, 371476, 307437, 383265, 241029, 9265, 461129, 356366, 186686, 13362, 240065, 238271, 26377, 15501], "n_relevant": 15}
+{"query_id": "A-test-0302", "row_id": 450896, "book_id": "21954705", "work_id": "41261748", "relevant_row_ids": [439684, 396606, 285956], "n_relevant": 3}
+{"query_id": "A-test-0303", "row_id": 455384, "book_id": "26028873", "work_id": "45954303", "relevant_row_ids": [95505, 485482, 406459], "n_relevant": 3}
+{"query_id": "A-test-0304", "row_id": 333134, "book_id": "13164955", "work_id": "18344119", "relevant_row_ids": [208295, 503686, 276718, 501650, 200430, 47364, 323602, 164302, 121500], "n_relevant": 9}
+{"query_id": "A-test-0305", "row_id": 71212, "book_id": "12305648", "work_id": "17282949", "relevant_row_ids": [516376, 15104, 410008, 310050, 431803, 218097, 312178, 49436, 234501, 515203], "n_relevant": 10}
+{"query_id": "A-test-0306", "row_id": 238556, "book_id": "4956739", "work_id": "1566104", "relevant_row_ids": [248806, 136223, 485159, 483665, 337167, 176215, 497078, 420753, 366464, 123141], "n_relevant": 10}
+{"query_id": "A-test-0307", "row_id": 427187, "book_id": "97924", "work_id": "971404", "relevant_row_ids": [464912, 188072, 114378, 10073, 119835, 32888, 385036], "n_relevant": 7}
+{"query_id": "A-test-0308", "row_id": 499807, "book_id": "17290601", "work_id": "23912802", "relevant_row_ids": [471563, 127131, 267960, 172181, 486340], "n_relevant": 5}
+{"query_id": "A-test-0309", "row_id": 97421, "book_id": "26067699", "work_id": "43146429", "relevant_row_ids": [100054, 24842, 32487, 450421], "n_relevant": 4}
+{"query_id": "A-test-0310", "row_id": 2378, "book_id": "82007", "work_id": "79179", "relevant_row_ids": [40151, 81306, 413360, 61347, 274067, 139314], "n_relevant": 6}
+{"query_id": "A-test-0311", "row_id": 186262, "book_id": "9408706", "work_id": "14179879", "relevant_row_ids": [29715, 162611, 134603, 308837, 294447, 220678, 135243, 407876, 193714, 471056], "n_relevant": 10}
+{"query_id": "A-test-0312", "row_id": 155472, "book_id": "8143725", "work_id": "13277227", "relevant_row_ids": [495235, 90902, 265706, 207025, 179296, 96144, 209944, 78564], "n_relevant": 8}
+{"query_id": "A-test-0313", "row_id": 280239, "book_id": "28686664", "work_id": "45445667", "relevant_row_ids": [125490, 290388, 383819, 121612, 90914, 481052, 256337, 468789, 15833, 2616, 220360], "n_relevant": 11}
+{"query_id": "A-test-0314", "row_id": 450668, "book_id": "830474", "work_id": "1703456", "relevant_row_ids": [41141, 235909, 252782, 81900, 143961, 91865, 449558, 357149], "n_relevant": 8}
+{"query_id": "A-test-0315", "row_id": 360280, "book_id": "10359696", "work_id": "13481187", "relevant_row_ids": [151885, 147534, 291989], "n_relevant": 3}
+{"query_id": "A-test-0316", "row_id": 256151, "book_id": "25711821", "work_id": "45544444", "relevant_row_ids": [335378, 479735, 338332, 165072, 208815, 438433], "n_relevant": 6}
+{"query_id": "A-test-0317", "row_id": 292919, "book_id": "19300364", "work_id": "19180004", "relevant_row_ids": [332859, 375989, 511327, 331659, 47381, 326903, 158322], "n_relevant": 7}
+{"query_id": "A-test-0318", "row_id": 508595, "book_id": "27376767", "work_id": "47421660", "relevant_row_ids": [143962, 326250, 463817, 259230, 299522, 386929], "n_relevant": 6}
+{"query_id": "A-test-0319", "row_id": 282400, "book_id": "13366241", "work_id": "18595131", "relevant_row_ids": [265661, 265915, 256991, 324732, 68995, 77021, 121749, 81532, 156333, 158544, 477548], "n_relevant": 11}
+{"query_id": "A-test-0320", "row_id": 348397, "book_id": "1240726", "work_id": "1229398", "relevant_row_ids": [9046], "n_relevant": 1}
+{"query_id": "A-test-0321", "row_id": 78623, "book_id": "29726970", "work_id": "43376772", "relevant_row_ids": [143200, 440015, 384661, 294738, 277505, 58960, 325760, 201246], "n_relevant": 8}
+{"query_id": "A-test-0322", "row_id": 320464, "book_id": "5959661", "work_id": "1383018", "relevant_row_ids": [347546, 58527, 506408], "n_relevant": 3}
+{"query_id": "A-test-0323", "row_id": 466085, "book_id": "270762", "work_id": "262488", "relevant_row_ids": [351717, 45436, 89061, 334156, 79701, 363024], "n_relevant": 6}
+{"query_id": "A-test-0324", "row_id": 61976, "book_id": "771879", "work_id": "167341", "relevant_row_ids": [437125, 35550, 284480, 488395, 221638, 510654, 300825, 75451, 399742, 362571, 292855], "n_relevant": 11}
+{"query_id": "A-test-0325", "row_id": 286880, "book_id": "1126413", "work_id": "1113577", "relevant_row_ids": [162535, 486059, 416186], "n_relevant": 3}
+{"query_id": "A-test-0326", "row_id": 69403, "book_id": "579563", "work_id": "2769365", "relevant_row_ids": [497715, 8080, 189900, 408223, 396524, 463706], "n_relevant": 6}
+{"query_id": "A-test-0327", "row_id": 341799, "book_id": "7943328", "work_id": "949594", "relevant_row_ids": [60683, 254383, 252263, 309834, 164952, 244638, 329277], "n_relevant": 7}
+{"query_id": "A-test-0328", "row_id": 44409, "book_id": "220940", "work_id": "213938", "relevant_row_ids": [423749, 96137, 110706], "n_relevant": 3}
+{"query_id": "A-test-0329", "row_id": 256938, "book_id": "2502768", "work_id": "2510135", "relevant_row_ids": [457854, 88817, 176513, 479934, 335160, 461331, 492024, 256977], "n_relevant": 8}
+{"query_id": "A-test-0330", "row_id": 280750, "book_id": "6658568", "work_id": "6853224", "relevant_row_ids": [285559, 442871, 365418, 70528, 169715, 337409, 330345, 28670, 200338], "n_relevant": 9}
+{"query_id": "A-test-0331", "row_id": 304269, "book_id": "104755", "work_id": "101004", "relevant_row_ids": [168970, 161845, 192046, 346546, 292222, 260682], "n_relevant": 6}
+{"query_id": "A-test-0332", "row_id": 87368, "book_id": "6735791", "work_id": "6932083", "relevant_row_ids": [231832, 353888, 158752, 318279, 252952, 397866, 52245, 50163], "n_relevant": 8}
+{"query_id": "A-test-0333", "row_id": 328759, "book_id": "407212", "work_id": "396536", "relevant_row_ids": [505764, 353757, 221636, 361871], "n_relevant": 4}
+{"query_id": "A-test-0334", "row_id": 142534, "book_id": "25756660", "work_id": "46192839", "relevant_row_ids": [236221, 21727, 198896, 361124, 486297, 499223, 58939, 333788, 19000], "n_relevant": 9}
+{"query_id": "A-test-0335", "row_id": 262570, "book_id": "21922314", "work_id": "41221595", "relevant_row_ids": [373992, 298827, 444552, 460904, 304134, 515295, 499675, 271741, 344302], "n_relevant": 9}
+{"query_id": "A-test-0336", "row_id": 439619, "book_id": "12137313", "work_id": "17107222", "relevant_row_ids": [44906, 9233, 327671, 315731, 389097, 486122, 457451, 381039, 215250, 121555, 421130], "n_relevant": 11}
+{"query_id": "A-test-0337", "row_id": 124818, "book_id": "28555716", "work_id": "48256112", "relevant_row_ids": [490137, 114145, 226171, 491306, 166658, 112056, 392205], "n_relevant": 7}
+{"query_id": "A-test-0338", "row_id": 103995, "book_id": "20901170", "work_id": "40198776", "relevant_row_ids": [230490, 212297, 253258, 311618, 332116, 91823, 355743, 336630, 126942, 72294, 106050], "n_relevant": 11}
+{"query_id": "A-test-0339", "row_id": 420752, "book_id": "171731", "work_id": "165834", "relevant_row_ids": [30199, 148399, 133687, 335167, 248575, 386378, 114704, 503470], "n_relevant": 8}
+{"query_id": "A-test-0340", "row_id": 366052, "book_id": "1699393", "work_id": "1696406", "relevant_row_ids": [417982, 97096, 199488, 4672, 5727, 111924], "n_relevant": 6}
+{"query_id": "A-test-0341", "row_id": 332030, "book_id": "1426454", "work_id": "1416935", "relevant_row_ids": [73380, 75344, 45790, 146379, 345339], "n_relevant": 5}
+{"query_id": "A-test-0342", "row_id": 223485, "book_id": "372367", "work_id": "1375697", "relevant_row_ids": [89116, 340162, 457456, 328787, 242255, 408392, 374168], "n_relevant": 7}
+{"query_id": "A-test-0343", "row_id": 68120, "book_id": "17903595", "work_id": "25081968", "relevant_row_ids": [403677, 458894, 374348, 25713, 402269, 288967, 485417, 304145], "n_relevant": 8}
+{"query_id": "A-test-0344", "row_id": 211048, "book_id": "25494257", "work_id": "45269332", "relevant_row_ids": [498655, 199268, 462782], "n_relevant": 3}
+{"query_id": "A-test-0345", "row_id": 323727, "book_id": "534289", "work_id": "521797", "relevant_row_ids": [281240, 32846, 39370, 124920, 132172, 206176], "n_relevant": 6}
+{"query_id": "A-test-0346", "row_id": 416609, "book_id": "4535383", "work_id": "4584626", "relevant_row_ids": [51123, 462615, 29470, 477670, 366726, 67160, 438072, 415689], "n_relevant": 8}
+{"query_id": "A-test-0347", "row_id": 508858, "book_id": "25279240", "work_id": "45005262", "relevant_row_ids": [180903, 131443, 4445, 340630, 156464, 367930, 271132, 316021], "n_relevant": 8}
+{"query_id": "A-test-0348", "row_id": 165427, "book_id": "15821491", "work_id": "21550840", "relevant_row_ids": [337155, 159673, 148439, 474375, 56131, 245659], "n_relevant": 6}
+{"query_id": "A-test-0349", "row_id": 257753, "book_id": "11100750", "work_id": "16022860", "relevant_row_ids": [458231, 310358, 400296, 81848], "n_relevant": 4}
+{"query_id": "A-test-0350", "row_id": 242202, "book_id": "24000781", "work_id": "43600881", "relevant_row_ids": [507052, 226059, 152926, 234586, 273045, 441382, 365770, 296295, 393997], "n_relevant": 9}
+{"query_id": "A-test-0351", "row_id": 312288, "book_id": "24578965", "work_id": "44184596", "relevant_row_ids": [411666, 326509, 423735, 105747], "n_relevant": 4}
+{"query_id": "A-test-0352", "row_id": 320961, "book_id": "19305363", "work_id": "27354929", "relevant_row_ids": [357870, 469563, 278157, 306285, 432599, 510587, 491779], "n_relevant": 7}
+{"query_id": "A-test-0353", "row_id": 440886, "book_id": "25714955", "work_id": "45438170", "relevant_row_ids": [164778, 201734, 115947], "n_relevant": 3}
+{"query_id": "A-test-0354", "row_id": 178612, "book_id": "7984625", "work_id": "1717071", "relevant_row_ids": [235342, 35428, 251944, 261388, 133629, 328818, 471036, 441193, 369530], "n_relevant": 9}
+{"query_id": "A-test-0355", "row_id": 38415, "book_id": "129790", "work_id": "1366618", "relevant_row_ids": [100102, 140694, 489420, 34964], "n_relevant": 4}
+{"query_id": "A-test-0356", "row_id": 277258, "book_id": "15858522", "work_id": "21608126", "relevant_row_ids": [424628, 405591, 338507, 290059, 469911], "n_relevant": 5}
+{"query_id": "A-test-0357", "row_id": 144918, "book_id": "569627", "work_id": "23550", "relevant_row_ids": [7892, 260566, 32699, 226820, 380667, 445559, 211578, 265921, 56450], "n_relevant": 9}
+{"query_id": "A-test-0358", "row_id": 512396, "book_id": "31227076", "work_id": "45514375", "relevant_row_ids": [382322, 61374, 318700, 390449, 309832, 292052], "n_relevant": 6}
+{"query_id": "A-test-0359", "row_id": 429068, "book_id": "18875195", "work_id": "151600", "relevant_row_ids": [385680, 198555, 407621, 463131, 484004, 325348, 41040, 379995, 322632, 178763, 330760], "n_relevant": 11}
+{"query_id": "A-test-0360", "row_id": 19596, "book_id": "487871", "work_id": "2733", "relevant_row_ids": [423346, 82046, 148327, 30559, 347644, 496582], "n_relevant": 6}
+{"query_id": "A-test-0361", "row_id": 13542, "book_id": "7622594", "work_id": "10100984", "relevant_row_ids": [336427, 160931, 206863, 431336], "n_relevant": 4}
+{"query_id": "A-test-0362", "row_id": 221144, "book_id": "29438639", "work_id": "647113", "relevant_row_ids": [472264, 225198, 298091, 113116, 89522, 447460, 310120, 405925, 458075, 474347], "n_relevant": 10}
+{"query_id": "A-test-0363", "row_id": 464318, "book_id": "6694805", "work_id": "6890362", "relevant_row_ids": [248394, 78725, 236294, 29764, 76169, 241190], "n_relevant": 6}
+{"query_id": "A-test-0364", "row_id": 279870, "book_id": "2666772", "work_id": "2953130", "relevant_row_ids": [1218, 457693, 312097, 375331, 124683, 311534, 266920, 174532, 507506, 495110, 395472], "n_relevant": 11}
+{"query_id": "A-test-0365", "row_id": 457967, "book_id": "5839034", "work_id": "2953318", "relevant_row_ids": [310636, 465042, 5651, 330611, 341615, 434096, 173021, 269477, 278534, 122598], "n_relevant": 10}
+{"query_id": "A-test-0366", "row_id": 479622, "book_id": "15835075", "work_id": "21572298", "relevant_row_ids": [165855, 23724, 2251, 153862, 210166, 85013, 62375, 274140, 231941, 288365, 286402, 449071], "n_relevant": 12}
+{"query_id": "A-test-0367", "row_id": 443506, "book_id": "508176", "work_id": "496199", "relevant_row_ids": [31375, 221799, 493561, 99708, 224359, 161841], "n_relevant": 6}
+{"query_id": "A-test-0368", "row_id": 343808, "book_id": "5955849", "work_id": "6128504", "relevant_row_ids": [511300, 276789, 255879, 470745, 292530, 273602], "n_relevant": 6}
+{"query_id": "A-test-0369", "row_id": 190572, "book_id": "959260", "work_id": "685527", "relevant_row_ids": [213605, 411231, 380754, 38134, 269893], "n_relevant": 5}
+{"query_id": "A-test-0370", "row_id": 167502, "book_id": "8704351", "work_id": "13577155", "relevant_row_ids": [163461, 246413, 420243, 76386], "n_relevant": 4}
+{"query_id": "A-test-0371", "row_id": 121943, "book_id": "6561600", "work_id": "6754413", "relevant_row_ids": [416602, 489109, 218640, 344099], "n_relevant": 4}
+{"query_id": "A-test-0372", "row_id": 202119, "book_id": "6910780", "work_id": "2980749", "relevant_row_ids": [4878, 304999, 318536, 288416, 292898, 293209, 117991, 283627], "n_relevant": 8}
+{"query_id": "A-test-0373", "row_id": 478343, "book_id": "7476906", "work_id": "9579368", "relevant_row_ids": [61278, 61008, 110785, 132638, 110410, 482185, 30176, 362090, 139371, 268044, 48097, 383501], "n_relevant": 12}
+{"query_id": "A-test-0374", "row_id": 172169, "book_id": "1564659", "work_id": "428702", "relevant_row_ids": [310218, 13158, 207293, 382550, 322044, 70304, 517715, 516516], "n_relevant": 8}
+{"query_id": "A-test-0375", "row_id": 194053, "book_id": "18869313", "work_id": "26172467", "relevant_row_ids": [442283, 238960, 40194, 167394, 87286, 216605, 323378, 84392], "n_relevant": 8}
+{"query_id": "A-test-0376", "row_id": 360117, "book_id": "7323143", "work_id": "2450606", "relevant_row_ids": [84748, 2306, 111693], "n_relevant": 3}
+{"query_id": "A-test-0377", "row_id": 455927, "book_id": "106489", "work_id": "102646", "relevant_row_ids": [67809, 370802, 33810, 193078, 471520, 186518, 368605], "n_relevant": 7}
+{"query_id": "A-test-0378", "row_id": 86424, "book_id": "12987108", "work_id": "18146817", "relevant_row_ids": [185541, 436249, 463788, 285546, 263055, 418286], "n_relevant": 6}
+{"query_id": "A-test-0379", "row_id": 270836, "book_id": "11034192", "work_id": "15954201", "relevant_row_ids": [96601, 381797, 25604, 33298], "n_relevant": 4}
+{"query_id": "A-test-0380", "row_id": 343301, "book_id": "84151", "work_id": "2980277", "relevant_row_ids": [324339, 471223, 472820, 146408], "n_relevant": 4}
+{"query_id": "A-test-0381", "row_id": 317433, "book_id": "412095", "work_id": "6358960", "relevant_row_ids": [197906, 302040, 463662, 179461, 273394, 240590, 41642, 165460], "n_relevant": 8}
+{"query_id": "A-test-0382", "row_id": 238677, "book_id": "182662", "work_id": "176534", "relevant_row_ids": [392989, 428040, 332652, 372616, 281793, 148177, 150456, 328119, 335362, 482853, 26018], "n_relevant": 11}
+{"query_id": "A-test-0383", "row_id": 224057, "book_id": "22855313", "work_id": "42420966", "relevant_row_ids": [67709, 463476, 319565, 172253, 88190, 291003, 195494, 222253, 298391], "n_relevant": 9}
+{"query_id": "A-test-0384", "row_id": 20652, "book_id": "842906", "work_id": "828442", "relevant_row_ids": [247825, 151003, 352727, 426476, 499939, 141325, 325512, 93527], "n_relevant": 8}
+{"query_id": "A-test-0385", "row_id": 306390, "book_id": "10789122", "work_id": "41215021", "relevant_row_ids": [332798, 65640, 102936, 368070, 46034, 365837, 42298, 317775, 155701, 431534, 126305], "n_relevant": 11}
+{"query_id": "A-test-0386", "row_id": 136720, "book_id": "13587105", "work_id": "19174457", "relevant_row_ids": [426445, 401986, 24336, 294822, 3607, 304145], "n_relevant": 6}
+{"query_id": "A-test-0387", "row_id": 77839, "book_id": "16000578", "work_id": "21761883", "relevant_row_ids": [431984, 369541, 286822, 294364], "n_relevant": 4}
+{"query_id": "A-test-0388", "row_id": 474514, "book_id": "17878139", "work_id": "25035299", "relevant_row_ids": [127693, 255552, 439345, 321343, 457384, 42222], "n_relevant": 6}
+{"query_id": "A-test-0389", "row_id": 396310, "book_id": "18881159", "work_id": "26883681", "relevant_row_ids": [285580, 368348, 427691, 492827, 13542, 399965], "n_relevant": 6}
+{"query_id": "A-test-0390", "row_id": 371774, "book_id": "22238405", "work_id": "41612348", "relevant_row_ids": [40775, 79778, 289147, 384361, 111824, 365565, 283347, 369218], "n_relevant": 8}
+{"query_id": "A-test-0391", "row_id": 420785, "book_id": "7847833", "work_id": "10156830", "relevant_row_ids": [90075, 288420, 191281, 310570, 211266, 187021, 74124, 266671, 377287], "n_relevant": 9}
+{"query_id": "A-test-0392", "row_id": 340356, "book_id": "23167474", "work_id": "42566075", "relevant_row_ids": [439086, 121957, 247402, 299153, 514438, 199656, 502271, 112377, 379144, 334794], "n_relevant": 10}
+{"query_id": "A-test-0393", "row_id": 98747, "book_id": "1096587", "work_id": "1245376", "relevant_row_ids": [220358, 14109, 29206, 382163, 391556, 162935, 183983], "n_relevant": 7}
+{"query_id": "A-test-0394", "row_id": 84928, "book_id": "15845378", "work_id": "21588735", "relevant_row_ids": [272252, 440771, 330076, 347404, 514148, 217308], "n_relevant": 6}
+{"query_id": "A-test-0395", "row_id": 330901, "book_id": "23246955", "work_id": "42789976", "relevant_row_ids": [279832, 482620, 8175, 348543, 97021, 324559, 346508], "n_relevant": 7}
+{"query_id": "A-test-0396", "row_id": 325517, "book_id": "22672509", "work_id": "26323742", "relevant_row_ids": [468848, 469468, 235542, 175566, 51808, 128047], "n_relevant": 6}
+{"query_id": "A-test-0397", "row_id": 247094, "book_id": "92936", "work_id": "89610", "relevant_row_ids": [233202, 515611, 345279, 426114, 471734, 343763, 132398, 320249, 282834], "n_relevant": 9}
+{"query_id": "A-test-0398", "row_id": 458772, "book_id": "24408924", "work_id": "43995254", "relevant_row_ids": [116040, 272252, 340925, 257725, 48841, 9549, 191151], "n_relevant": 7}
+{"query_id": "A-test-0399", "row_id": 233464, "book_id": "168571", "work_id": "162784", "relevant_row_ids": [425862, 331034, 472095, 265862, 488496], "n_relevant": 5}
+{"query_id": "A-test-0400", "row_id": 460735, "book_id": "25747053", "work_id": "44111622", "relevant_row_ids": [200620, 228982, 5744, 359262, 443672, 306782, 171383], "n_relevant": 7}
+{"query_id": "A-test-0401", "row_id": 334280, "book_id": "13206900", "work_id": "18390887", "relevant_row_ids": [480891, 454632, 157988, 516286, 460244, 428037, 327109, 194980, 12093, 285980], "n_relevant": 10}
+{"query_id": "A-test-0402", "row_id": 336421, "book_id": "9396560", "work_id": "1081695", "relevant_row_ids": [421549, 354606, 413126, 262544], "n_relevant": 4}
+{"query_id": "A-test-0403", "row_id": 390921, "book_id": "805453", "work_id": "791405", "relevant_row_ids": [27258, 16133, 391269, 290520, 80908, 304498, 290448], "n_relevant": 7}
+{"query_id": "A-test-0404", "row_id": 322478, "book_id": "1358564", "work_id": "2201023", "relevant_row_ids": [444836, 456909], "n_relevant": 2}
+{"query_id": "A-test-0405", "row_id": 268422, "book_id": "6424184", "work_id": "6613427", "relevant_row_ids": [511977, 401579, 353374, 235398, 65264, 157279, 91692, 171374, 108556], "n_relevant": 9}
+{"query_id": "A-test-0406", "row_id": 205149, "book_id": "7079985", "work_id": "7334735", "relevant_row_ids": [423633, 361579, 511999, 511842], "n_relevant": 4}
+{"query_id": "A-test-0407", "row_id": 249893, "book_id": "240052", "work_id": "1526679", "relevant_row_ids": [473001, 80175, 93980, 193520, 45912, 368145, 515044], "n_relevant": 7}
+{"query_id": "A-test-0408", "row_id": 315837, "book_id": "933582", "work_id": "239162", "relevant_row_ids": [434115, 28099, 230893, 75125, 357351, 28269, 71786, 477882], "n_relevant": 8}
+{"query_id": "A-test-0409", "row_id": 258791, "book_id": "27191302", "work_id": "47233495", "relevant_row_ids": [474267, 4013, 90228, 72707, 501096], "n_relevant": 5}
+{"query_id": "A-test-0410", "row_id": 258175, "book_id": "27064709", "work_id": "47105166", "relevant_row_ids": [258906, 418913, 308124, 518750, 114026, 108521, 118529, 446404, 130539], "n_relevant": 9}
+{"query_id": "A-test-0411", "row_id": 250137, "book_id": "20033820", "work_id": "25387040", "relevant_row_ids": [92625, 314273, 314999, 217036, 123324, 287038, 362045, 350930, 58857, 365900, 274120, 94193], "n_relevant": 12}
+{"query_id": "A-test-0412", "row_id": 129267, "book_id": "420779", "work_id": "1958732", "relevant_row_ids": [230077, 251861, 371784, 296499, 101787, 212916, 510163, 376121, 380144, 409076], "n_relevant": 10}
+{"query_id": "A-test-0413", "row_id": 138201, "book_id": "27390864", "work_id": "47283156", "relevant_row_ids": [319039, 85527, 498180, 262913, 52169, 392539, 89115], "n_relevant": 7}
+{"query_id": "A-test-0414", "row_id": 321914, "book_id": "1938739", "work_id": "2789925", "relevant_row_ids": [405213, 235416, 322950, 381197, 313007], "n_relevant": 5}
+{"query_id": "A-test-0415", "row_id": 80208, "book_id": "7646717", "work_id": "10193693", "relevant_row_ids": [199716, 325696, 137603, 288832, 292991, 71295, 339208], "n_relevant": 7}
+{"query_id": "A-test-0416", "row_id": 223762, "book_id": "2619209", "work_id": "2643867", "relevant_row_ids": [280117, 400735, 462656, 385848, 419071, 174916, 216641], "n_relevant": 7}
+{"query_id": "A-test-0417", "row_id": 6029, "book_id": "10379497", "work_id": "2919398", "relevant_row_ids": [255019, 45055, 198578, 91205, 304388], "n_relevant": 5}
+{"query_id": "A-test-0418", "row_id": 34280, "book_id": "19242115", "work_id": "27464", "relevant_row_ids": [425289, 410335, 464588, 470154, 299891, 438392, 319585, 290180, 16992, 45762, 184383], "n_relevant": 11}
+{"query_id": "A-test-0419", "row_id": 4318, "book_id": "18625884", "work_id": "24582021", "relevant_row_ids": [117211, 202689, 259908, 302707, 192343, 479655, 321459, 138038, 263440], "n_relevant": 9}
+{"query_id": "A-test-0420", "row_id": 44282, "book_id": "2498030", "work_id": "2505350", "relevant_row_ids": [207348, 241307, 325826, 447486, 215423, 364513, 441409, 405382], "n_relevant": 8}
+{"query_id": "A-test-0421", "row_id": 113837, "book_id": "31435455", "work_id": "44063117", "relevant_row_ids": [45391, 184731, 42547, 177351, 518966, 88497, 413797], "n_relevant": 7}
+{"query_id": "A-test-0422", "row_id": 220235, "book_id": "10142554", "work_id": "15040735", "relevant_row_ids": [154905, 90349, 402398, 166036, 33086, 197258, 365487], "n_relevant": 7}
+{"query_id": "A-test-0423", "row_id": 457861, "book_id": "21865097", "work_id": "41056308", "relevant_row_ids": [137975, 32334, 155544, 209993, 404245, 337865, 401159, 321499, 458317], "n_relevant": 9}
+{"query_id": "A-test-0424", "row_id": 261233, "book_id": "12770657", "work_id": "2443430", "relevant_row_ids": [307985, 183843, 98060, 75069, 431328, 35710, 444597], "n_relevant": 7}
+{"query_id": "A-test-0425", "row_id": 94763, "book_id": "12401763", "work_id": "17383162", "relevant_row_ids": [40384, 252855, 235756, 35846, 518538, 475551, 444412, 135091, 187963, 441535, 127778], "n_relevant": 11}
+{"query_id": "A-test-0426", "row_id": 143795, "book_id": "6558784", "work_id": "6751468", "relevant_row_ids": [395950, 268510, 93777, 474251, 245596, 191787, 338651], "n_relevant": 7}
+{"query_id": "A-test-0427", "row_id": 474031, "book_id": "20257178", "work_id": "28068997", "relevant_row_ids": [313069, 386704, 227255, 201247, 171749], "n_relevant": 5}
+{"query_id": "A-test-0428", "row_id": 295618, "book_id": "588807", "work_id": "575601", "relevant_row_ids": [276108, 256073, 494216, 397671, 477946], "n_relevant": 5}
+{"query_id": "A-test-0429", "row_id": 30402, "book_id": "23607900", "work_id": "43209656", "relevant_row_ids": [92085, 95814, 257876, 235752, 121477, 294559, 507024, 447089, 185749], "n_relevant": 9}
+{"query_id": "A-test-0430", "row_id": 135545, "book_id": "19002123", "work_id": "26530860", "relevant_row_ids": [47887, 253826, 94331, 335060, 6814, 184637, 83773], "n_relevant": 7}
+{"query_id": "A-test-0431", "row_id": 391195, "book_id": "22716967", "work_id": "42244410", "relevant_row_ids": [171025, 85482, 37248, 344724, 267339, 191462, 354449, 114265, 35465], "n_relevant": 9}
+{"query_id": "A-test-0432", "row_id": 157185, "book_id": "22837373", "work_id": "42378999", "relevant_row_ids": [418208, 383180, 407317, 57843, 315868, 189586, 231628, 411122, 409624], "n_relevant": 9}
+{"query_id": "A-test-0433", "row_id": 412038, "book_id": "20611943", "work_id": "39890684", "relevant_row_ids": [202494, 266302, 420919, 245414, 422252], "n_relevant": 5}
+{"query_id": "A-test-0434", "row_id": 376206, "book_id": "6329547", "work_id": "6515186", "relevant_row_ids": [422931, 168528, 154828], "n_relevant": 3}
+{"query_id": "A-test-0435", "row_id": 293316, "book_id": "17279274", "work_id": "23893586", "relevant_row_ids": [219043, 426047, 47440, 357215, 461652, 437830, 47346, 83646], "n_relevant": 8}
+{"query_id": "A-test-0436", "row_id": 344126, "book_id": "6507760", "work_id": "6699372", "relevant_row_ids": [28156], "n_relevant": 1}
+{"query_id": "A-test-0437", "row_id": 325871, "book_id": "7306325", "work_id": "8745850", "relevant_row_ids": [428433, 89910, 492883, 286352, 306366, 127169, 167733], "n_relevant": 7}
+{"query_id": "A-test-0438", "row_id": 303654, "book_id": "12692266", "work_id": "17821853", "relevant_row_ids": [97126, 328037, 346038, 158455, 110851], "n_relevant": 5}
+{"query_id": "A-test-0439", "row_id": 420524, "book_id": "20814360", "work_id": "40159805", "relevant_row_ids": [282994, 63748, 9664, 55329, 17964, 105152, 439733, 235626, 457450], "n_relevant": 9}
+{"query_id": "A-test-0440", "row_id": 151002, "book_id": "22223314", "work_id": "41561811", "relevant_row_ids": [422953, 308198, 519229, 80529, 256463, 508831, 287185], "n_relevant": 7}
+{"query_id": "A-test-0441", "row_id": 182093, "book_id": "906873", "work_id": "77890", "relevant_row_ids": [31973, 454007, 277319, 366483, 234293, 318116], "n_relevant": 6}
+{"query_id": "A-test-0442", "row_id": 447298, "book_id": "15722490", "work_id": "21396582", "relevant_row_ids": [66538, 13587, 174512, 27187, 503937, 326848, 93168, 229126, 195279, 378057], "n_relevant": 10}
+{"query_id": "A-test-0443", "row_id": 262496, "book_id": "7158340", "work_id": "7455234", "relevant_row_ids": [437184, 414302, 277762, 367264, 81182, 398171, 39018], "n_relevant": 7}
+{"query_id": "A-test-0444", "row_id": 338415, "book_id": "7175304", "work_id": "3478338", "relevant_row_ids": [133444, 178203], "n_relevant": 2}
+{"query_id": "A-test-0445", "row_id": 113456, "book_id": "669726", "work_id": "655763", "relevant_row_ids": [121436, 113958, 436821, 249113, 499263, 259562, 145641, 422764, 453935, 474614, 179919], "n_relevant": 11}
+{"query_id": "A-test-0446", "row_id": 193745, "book_id": "30524455", "work_id": "48300368", "relevant_row_ids": [310070, 256478, 151499, 13111, 111616, 442648], "n_relevant": 6}
+{"query_id": "A-test-0447", "row_id": 184313, "book_id": "10323250", "work_id": "6325920", "relevant_row_ids": [324061, 406014, 184517, 248301, 391228, 133136], "n_relevant": 6}
+{"query_id": "A-test-0448", "row_id": 231192, "book_id": "22663227", "work_id": "24573286", "relevant_row_ids": [300222, 255433, 23484, 291761, 405484, 83893, 218977, 496546, 434431, 421516, 486299, 138945], "n_relevant": 12}
+{"query_id": "A-test-0449", "row_id": 356864, "book_id": "1593519", "work_id": "1586590", "relevant_row_ids": [52394, 106366, 180567, 438397, 69599], "n_relevant": 5}
+{"query_id": "A-test-0450", "row_id": 343317, "book_id": "16279783", "work_id": "2672374", "relevant_row_ids": [61302, 7012, 317812, 441412, 122518, 299942, 351765, 91849, 23564, 52078], "n_relevant": 10}
+{"query_id": "A-test-0451", "row_id": 380081, "book_id": "18072987", "work_id": "25374301", "relevant_row_ids": [475551, 98296, 190866, 451538, 101529, 275227, 94507, 308996], "n_relevant": 8}
+{"query_id": "A-test-0452", "row_id": 300768, "book_id": "7080465", "work_id": "14618017", "relevant_row_ids": [518109, 304208, 209376, 493421, 493121, 266409, 94465, 119134], "n_relevant": 8}
+{"query_id": "A-test-0453", "row_id": 31449, "book_id": "1232932", "work_id": "1221535", "relevant_row_ids": [202707, 181131, 411866, 220693, 311751, 398534], "n_relevant": 6}
+{"query_id": "A-test-0454", "row_id": 323174, "book_id": "23125627", "work_id": "6129195", "relevant_row_ids": [307763, 48283, 132582, 304965, 518500, 183556, 4269, 431371, 467163], "n_relevant": 9}
+{"query_id": "A-test-0455", "row_id": 386067, "book_id": "298252", "work_id": "254946", "relevant_row_ids": [392401, 332169, 109144, 470017, 114431, 183445, 198531, 299482, 78250, 480422], "n_relevant": 10}
+{"query_id": "A-test-0456", "row_id": 36366, "book_id": "26077479", "work_id": "46015107", "relevant_row_ids": [59004, 126328, 324917, 43346, 464373, 197583, 491430, 131585, 305813, 74112], "n_relevant": 10}
+{"query_id": "A-test-0457", "row_id": 231469, "book_id": "15733523", "work_id": "21415013", "relevant_row_ids": [244809, 204841, 106811, 446076, 124019, 487835, 18825, 392101, 153316], "n_relevant": 9}
+{"query_id": "A-test-0458", "row_id": 102177, "book_id": "11192576", "work_id": "16117422", "relevant_row_ids": [469501, 121034, 306835, 484042, 141104, 356554, 379880, 31062], "n_relevant": 8}
+{"query_id": "A-test-0459", "row_id": 195695, "book_id": "22889793", "work_id": "42459946", "relevant_row_ids": [293240, 386174, 64734, 425151, 400754], "n_relevant": 5}
+{"query_id": "A-test-0460", "row_id": 83093, "book_id": "6699035", "work_id": "6894741", "relevant_row_ids": [246496, 374718, 443522, 286975, 445089, 217955, 29453, 145461, 275247, 420555, 396309, 124284, 308902, 139356], "n_relevant": 14}
+{"query_id": "A-test-0461", "row_id": 163018, "book_id": "1403416", "work_id": "1393635", "relevant_row_ids": [495579, 146665, 501982, 203348, 429709], "n_relevant": 5}
+{"query_id": "A-test-0462", "row_id": 223338, "book_id": "3303559", "work_id": "3340389", "relevant_row_ids": [16030, 31499, 428884, 143241, 99792, 482688, 136551, 60591, 191654], "n_relevant": 9}
+{"query_id": "A-test-0463", "row_id": 249337, "book_id": "58561", "work_id": "57030", "relevant_row_ids": [363482, 85029, 83236, 446239, 201204], "n_relevant": 5}
+{"query_id": "A-test-0464", "row_id": 144191, "book_id": "20650692", "work_id": "39945260", "relevant_row_ids": [243745, 508106, 467219, 206095, 385212, 248007, 21611, 517560, 14849], "n_relevant": 9}
+{"query_id": "A-test-0465", "row_id": 466782, "book_id": "25646570", "work_id": "45465297", "relevant_row_ids": [71902, 226305, 27273, 213081, 456590, 480692, 279886], "n_relevant": 7}
+{"query_id": "A-test-0466", "row_id": 370335, "book_id": "18777879", "work_id": "26684976", "relevant_row_ids": [138159, 254194, 363510, 145291, 471659, 24786, 33009, 72761, 249011], "n_relevant": 9}
+{"query_id": "A-test-0467", "row_id": 458412, "book_id": "18364781", "work_id": "23766213", "relevant_row_ids": [421922, 203117, 61000, 204269, 427620, 253747, 15809, 196260, 39640, 119560], "n_relevant": 10}
+{"query_id": "A-test-0468", "row_id": 430471, "book_id": "9874453", "work_id": "14766158", "relevant_row_ids": [451330, 59391, 228815, 137421, 221409], "n_relevant": 5}
+{"query_id": "A-test-0469", "row_id": 161986, "book_id": "18366676", "work_id": "25972668", "relevant_row_ids": [391666, 431853, 222488, 93289, 221315, 202108, 216106, 225662, 275917], "n_relevant": 9}
+{"query_id": "A-test-0470", "row_id": 195234, "book_id": "16177596", "work_id": "22028338", "relevant_row_ids": [111632, 474440, 441386, 248947, 181472], "n_relevant": 5}
+{"query_id": "A-test-0471", "row_id": 281279, "book_id": "22351611", "work_id": "41557262", "relevant_row_ids": [112875, 50300, 273097, 71913, 166985], "n_relevant": 5}
+{"query_id": "A-test-0472", "row_id": 137387, "book_id": "22219680", "work_id": "2002301", "relevant_row_ids": [444480, 135403, 136667, 76527, 127124, 295340, 66995], "n_relevant": 7}
+{"query_id": "A-test-0473", "row_id": 215187, "book_id": "99930", "work_id": "96343", "relevant_row_ids": [327556, 342758, 89582, 409453, 491698, 24953, 315532, 332186], "n_relevant": 8}
+{"query_id": "A-test-0474", "row_id": 139178, "book_id": "23281950", "work_id": "42462676", "relevant_row_ids": [110548, 355476, 153784, 519054, 461869, 57775, 28186, 282935, 16350, 159822, 124345], "n_relevant": 11}
+{"query_id": "A-test-0475", "row_id": 487166, "book_id": "1294828", "work_id": "1091168", "relevant_row_ids": [211358, 478290, 217274, 159669, 101231], "n_relevant": 5}
+{"query_id": "A-test-0476", "row_id": 81984, "book_id": "18395383", "work_id": "26020559", "relevant_row_ids": [466389, 139485, 452099, 486043, 508030, 485694, 186910, 39924, 416012], "n_relevant": 9}
+{"query_id": "A-test-0477", "row_id": 239449, "book_id": "18879049", "work_id": "26880959", "relevant_row_ids": [473737, 310445, 422264, 158182], "n_relevant": 4}
+{"query_id": "A-test-0478", "row_id": 297586, "book_id": "18516708", "work_id": "26214338", "relevant_row_ids": [460641, 503555, 420091, 108377, 457415, 249256, 29349, 421516, 255434, 275917], "n_relevant": 10}
+{"query_id": "A-test-0479", "row_id": 427903, "book_id": "26092159", "work_id": "46033604", "relevant_row_ids": [342192, 289598, 478095, 111253, 238172, 418534, 437887, 69296, 95187, 78634], "n_relevant": 10}
+{"query_id": "A-test-0480", "row_id": 496284, "book_id": "2832673", "work_id": "2858779", "relevant_row_ids": [404763, 9662, 37678, 431474, 215513, 402269], "n_relevant": 6}
+{"query_id": "A-test-0481", "row_id": 275180, "book_id": "394150", "work_id": "1508175", "relevant_row_ids": [406743, 72644, 147382, 229958, 491945, 182303, 95326, 200268, 285499], "n_relevant": 9}
+{"query_id": "A-test-0482", "row_id": 474112, "book_id": "292091", "work_id": "283404", "relevant_row_ids": [439752, 164656, 13398, 362602, 497421, 261236, 11704, 512260, 48914, 318941], "n_relevant": 10}
+{"query_id": "A-test-0483", "row_id": 456300, "book_id": "25334969", "work_id": "45071289", "relevant_row_ids": [388570, 254809, 133117, 315329, 484745, 2904], "n_relevant": 6}
+{"query_id": "A-test-0484", "row_id": 296742, "book_id": "154380", "work_id": "149002", "relevant_row_ids": [296979, 500315, 135140], "n_relevant": 3}
+{"query_id": "A-test-0485", "row_id": 71246, "book_id": "73081", "work_id": "70731", "relevant_row_ids": [21489, 5883, 47678, 494751, 70784, 174439], "n_relevant": 6}
+{"query_id": "A-test-0486", "row_id": 228450, "book_id": "358017", "work_id": "316106", "relevant_row_ids": [406717, 161766, 278476, 123943, 429912, 440849, 484845, 411069, 110086, 236864, 267060], "n_relevant": 11}
+{"query_id": "A-test-0487", "row_id": 507536, "book_id": "260007", "work_id": "252012", "relevant_row_ids": [275396, 28186, 451209, 115140, 203726, 140287, 211961, 303581, 116652], "n_relevant": 9}
+{"query_id": "A-test-0488", "row_id": 33292, "book_id": "30048397", "work_id": "50456802", "relevant_row_ids": [204610, 363912, 219858, 53652, 515019, 31505, 110552, 147971, 169973], "n_relevant": 9}
+{"query_id": "A-test-0489", "row_id": 131234, "book_id": "13589101", "work_id": "20688675", "relevant_row_ids": [371981, 404747, 504019, 401763, 75881, 59003, 456564, 471090], "n_relevant": 8}
+{"query_id": "A-test-0490", "row_id": 446773, "book_id": "13232887", "work_id": "18428097", "relevant_row_ids": [2321, 72568, 128084, 228656, 170167, 239080, 90274, 73527, 244196, 342684, 119680, 301898], "n_relevant": 12}
+{"query_id": "A-test-0491", "row_id": 145796, "book_id": "18516940", "work_id": "26214695", "relevant_row_ids": [477348, 331499, 338421, 268571, 228959, 157483, 509543, 512736, 9640, 360796, 400130, 270528, 376141], "n_relevant": 13}
+{"query_id": "A-test-0492", "row_id": 165713, "book_id": "27963916", "work_id": "47967348", "relevant_row_ids": [294665, 418355, 379906], "n_relevant": 3}
+{"query_id": "A-test-0493", "row_id": 63492, "book_id": "3779937", "work_id": "3824025", "relevant_row_ids": [211836, 290429, 135650], "n_relevant": 3}
+{"query_id": "A-test-0494", "row_id": 420585, "book_id": "3332849", "work_id": "2240054", "relevant_row_ids": [359586, 341720, 456279, 95112, 336808, 313703, 136231, 101611, 209569, 363232, 266371], "n_relevant": 11}
+{"query_id": "A-test-0495", "row_id": 297141, "book_id": "236664", "work_id": "229226", "relevant_row_ids": [99908, 89035, 2986, 231079, 58276, 17731], "n_relevant": 6}
+{"query_id": "A-test-0496", "row_id": 304556, "book_id": "2789768", "work_id": "1996083", "relevant_row_ids": [22010, 517768, 161532, 166931, 118684, 106262, 61947, 290498, 225181], "n_relevant": 9}
+{"query_id": "A-test-0497", "row_id": 272177, "book_id": "456082", "work_id": "15612", "relevant_row_ids": [46301, 161093, 136029, 442109, 99111, 424155, 471775, 47389, 446839, 158576], "n_relevant": 10}
+{"query_id": "A-test-0498", "row_id": 109859, "book_id": "25019235", "work_id": "44692396", "relevant_row_ids": [370984, 202948, 321437, 401916, 472452, 408432, 374061, 246047], "n_relevant": 8}
+{"query_id": "A-test-0499", "row_id": 502213, "book_id": "16126586", "work_id": "21950327", "relevant_row_ids": [512639, 462578, 244196, 309592, 345497, 112374, 165628], "n_relevant": 7}
+{"query_id": "A-test-0500", "row_id": 64647, "book_id": "4230569", "work_id": "783296", "relevant_row_ids": [66248, 496899, 73065, 501153, 519727, 515008, 178504, 432441, 59235], "n_relevant": 9}
+{"query_id": "A-test-0501", "row_id": 271098, "book_id": "128881", "work_id": "124128", "relevant_row_ids": [110416, 352982, 139240, 392864, 5415, 494426, 437725, 32867], "n_relevant": 8}
+{"query_id": "A-test-0502", "row_id": 332498, "book_id": "122211", "work_id": "939528", "relevant_row_ids": [182703, 156137, 446215, 235072, 17326], "n_relevant": 5}
+{"query_id": "A-test-0503", "row_id": 81465, "book_id": "29223695", "work_id": "49460875", "relevant_row_ids": [426870, 138814, 381616, 120155, 318102, 464994], "n_relevant": 6}
+{"query_id": "A-test-0504", "row_id": 468325, "book_id": "24130387", "work_id": "951953", "relevant_row_ids": [63920, 429297, 414758, 482561, 313069], "n_relevant": 5}
+{"query_id": "A-test-0505", "row_id": 296310, "book_id": "22521933", "work_id": "41969108", "relevant_row_ids": [93881, 34628, 249405, 151172, 416465, 27595, 473805, 381771], "n_relevant": 8}
+{"query_id": "A-test-0506", "row_id": 413306, "book_id": "488240", "work_id": "196622", "relevant_row_ids": [283728, 494426, 248611, 427173, 34207, 453160], "n_relevant": 6}
+{"query_id": "A-test-0507", "row_id": 140551, "book_id": "282346", "work_id": "273899", "relevant_row_ids": [426813, 129760], "n_relevant": 2}
+{"query_id": "A-test-0508", "row_id": 172952, "book_id": "10650039", "work_id": "15326345", "relevant_row_ids": [239123, 485183, 487220, 373041, 486377, 372918, 359540, 481299, 405454], "n_relevant": 9}
+{"query_id": "A-test-0509", "row_id": 12788, "book_id": "20527019", "work_id": "31831891", "relevant_row_ids": [344342, 288114, 262436, 450620, 238122, 467006, 304051], "n_relevant": 7}
+{"query_id": "A-test-0510", "row_id": 209924, "book_id": "129863", "work_id": "1239248", "relevant_row_ids": [445530, 184107, 212551, 285584, 461590, 214690, 104173, 514641, 192612, 289993, 470405], "n_relevant": 11}
+{"query_id": "A-test-0511", "row_id": 14548, "book_id": "23951795", "work_id": "43555791", "relevant_row_ids": [336740, 346395, 439064], "n_relevant": 3}
+{"query_id": "A-test-0512", "row_id": 37560, "book_id": "176143", "work_id": "170177", "relevant_row_ids": [313333, 140928, 80820, 260459, 361056, 225576, 406258, 124549, 321270, 405269], "n_relevant": 10}
+{"query_id": "A-test-0513", "row_id": 87002, "book_id": "12613036", "work_id": "17628569", "relevant_row_ids": [439170, 482361, 273882, 233158, 308680, 236648, 455178], "n_relevant": 7}
+{"query_id": "A-test-0514", "row_id": 3501, "book_id": "221460", "work_id": "214452", "relevant_row_ids": [20856, 5402, 9665, 30923, 449885, 379984, 226781, 338221, 93378, 11426], "n_relevant": 10}
+{"query_id": "A-test-0515", "row_id": 415907, "book_id": "17878923", "work_id": "25037034", "relevant_row_ids": [140558, 77, 133441, 496384, 335399, 107885, 499409, 458120], "n_relevant": 8}
+{"query_id": "A-test-0516", "row_id": 78356, "book_id": "7235065", "work_id": "8128453", "relevant_row_ids": [143436, 16303, 471783, 119411], "n_relevant": 4}
+{"query_id": "A-test-0517", "row_id": 351921, "book_id": "13178306", "work_id": "16181266", "relevant_row_ids": [319133, 13725], "n_relevant": 2}
+{"query_id": "A-test-0518", "row_id": 384972, "book_id": "7352725", "work_id": "9119121", "relevant_row_ids": [417214, 63545, 263171, 263395, 417739, 294282, 458918, 26822, 231674, 115093], "n_relevant": 10}
+{"query_id": "A-test-0519", "row_id": 235306, "book_id": "19057516", "work_id": "27082900", "relevant_row_ids": [408469, 276636, 509190], "n_relevant": 3}
+{"query_id": "A-test-0520", "row_id": 9971, "book_id": "752594", "work_id": "738726", "relevant_row_ids": [499317, 373559, 444144], "n_relevant": 3}
+{"query_id": "A-test-0521", "row_id": 101728, "book_id": "16006132", "work_id": "21770941", "relevant_row_ids": [159673, 67611, 178352, 432296, 111519, 403998, 352720, 385323, 384894, 491141, 362736], "n_relevant": 11}
+{"query_id": "A-test-0522", "row_id": 408876, "book_id": "439870", "work_id": "595338", "relevant_row_ids": [450003, 59681, 72994], "n_relevant": 3}
+{"query_id": "A-test-0523", "row_id": 456438, "book_id": "15768848", "work_id": "21475275", "relevant_row_ids": [362239, 437823, 111599, 208295, 65065, 280105, 508474, 362536], "n_relevant": 8}
+{"query_id": "A-test-0524", "row_id": 106961, "book_id": "286580", "work_id": "278035", "relevant_row_ids": [87258, 262265, 459282, 323082, 57485, 51223, 207324], "n_relevant": 7}
+{"query_id": "A-test-0525", "row_id": 260921, "book_id": "26035127", "work_id": "43196491", "relevant_row_ids": [26301, 32836, 452129, 201952, 103849, 242574], "n_relevant": 6}
+{"query_id": "A-test-0526", "row_id": 394567, "book_id": "18191036", "work_id": "25594229", "relevant_row_ids": [70645, 108221, 45741, 37222, 14266, 55347, 284018, 49362, 259658, 490950, 275045, 65891, 270578], "n_relevant": 13}
+{"query_id": "A-test-0527", "row_id": 260089, "book_id": "10579099", "work_id": "15486222", "relevant_row_ids": [133991, 346266, 454725, 2386, 221097, 122083, 393191, 216608], "n_relevant": 8}
+{"query_id": "A-test-0528", "row_id": 216145, "book_id": "860727", "work_id": "846166", "relevant_row_ids": [14656, 186247, 140119, 224841], "n_relevant": 4}
+{"query_id": "A-test-0529", "row_id": 345495, "book_id": "20646938", "work_id": "39940203", "relevant_row_ids": [157626, 172699, 395385, 62483, 51916, 7451, 110681, 404927, 295018, 485415], "n_relevant": 10}
+{"query_id": "A-test-0530", "row_id": 35461, "book_id": "17414451", "work_id": "196024", "relevant_row_ids": [473281, 69384, 45975, 204455, 454735, 437938, 373364, 343128, 431322, 165431, 188839], "n_relevant": 11}
+{"query_id": "A-test-0531", "row_id": 455667, "book_id": "25913867", "work_id": "45801870", "relevant_row_ids": [3393, 55531, 22757, 103798, 253309, 274706, 266655, 10419, 101737, 68322, 202672, 192162, 24727], "n_relevant": 13}
+{"query_id": "A-test-0532", "row_id": 505535, "book_id": "19743668", "work_id": "402908", "relevant_row_ids": [21249, 136447, 167911, 216655, 110994, 505288, 273815, 353910, 482809], "n_relevant": 9}
+{"query_id": "A-test-0533", "row_id": 434898, "book_id": "17974858", "work_id": "25199935", "relevant_row_ids": [44503, 94096, 220245, 517859, 357366], "n_relevant": 5}
+{"query_id": "A-test-0534", "row_id": 298218, "book_id": "25208846", "work_id": "43217805", "relevant_row_ids": [516469, 147703, 332914, 351151, 234778, 143162, 227768, 430649, 406353, 111620, 290557], "n_relevant": 11}
+{"query_id": "A-test-0535", "row_id": 61884, "book_id": "18142997", "work_id": "25490064", "relevant_row_ids": [225906, 348025, 331088, 29548, 103045, 501496, 406267], "n_relevant": 7}
+{"query_id": "A-test-0536", "row_id": 89626, "book_id": "18128123", "work_id": "25462302", "relevant_row_ids": [184507, 303575, 10064, 112963, 327075, 441772, 438442, 200870, 57102], "n_relevant": 9}
+{"query_id": "A-test-0537", "row_id": 233451, "book_id": "8677275", "work_id": "251371", "relevant_row_ids": [119247, 331606, 62168, 355321, 167083, 483203, 228435, 206829, 138651, 318540, 3201], "n_relevant": 11}
+{"query_id": "A-test-0538", "row_id": 60402, "book_id": "1507510", "work_id": "1499057", "relevant_row_ids": [238672, 262658, 326550, 360579, 212794, 285785, 321499], "n_relevant": 7}
+{"query_id": "A-test-0539", "row_id": 164018, "book_id": "7123831", "work_id": "6227502", "relevant_row_ids": [467039, 363432, 278842, 306543, 372845, 366937, 60950], "n_relevant": 7}
+{"query_id": "A-test-0540", "row_id": 329645, "book_id": "126352", "work_id": "1294490", "relevant_row_ids": [442634, 472245, 275104, 61615, 496766, 409443], "n_relevant": 6}
+{"query_id": "A-test-0541", "row_id": 69277, "book_id": "1117788", "work_id": "1298297", "relevant_row_ids": [362567, 283216, 184912, 344598, 166463, 361624], "n_relevant": 6}
+{"query_id": "A-test-0542", "row_id": 87835, "book_id": "6477653", "work_id": "6668865", "relevant_row_ids": [29128, 208831, 319715, 290714, 121844, 209122], "n_relevant": 6}
+{"query_id": "A-test-0543", "row_id": 190217, "book_id": "2722092", "work_id": "1802786", "relevant_row_ids": [8484, 345097, 375039, 244015], "n_relevant": 4}
+{"query_id": "A-test-0544", "row_id": 146266, "book_id": "20506920", "work_id": "35090048", "relevant_row_ids": [256862, 158727, 201136, 457366, 70291, 451534, 506606, 316021, 413670], "n_relevant": 9}
+{"query_id": "A-test-0545", "row_id": 247251, "book_id": "9495092", "work_id": "43081653", "relevant_row_ids": [150258, 97098, 113079, 137947], "n_relevant": 4}
+{"query_id": "A-test-0546", "row_id": 179078, "book_id": "6307485", "work_id": "6492379", "relevant_row_ids": [166223, 74991, 346792, 452213, 241486, 61876, 374383, 70615], "n_relevant": 8}
+{"query_id": "A-test-0547", "row_id": 196724, "book_id": "20829671", "work_id": "423036", "relevant_row_ids": [8924, 197347, 219389, 163845, 108580], "n_relevant": 5}
+{"query_id": "A-test-0548", "row_id": 106789, "book_id": "17920516", "work_id": "25115113", "relevant_row_ids": [157436, 461855, 62728, 221365, 126370, 341022, 319320], "n_relevant": 7}
+{"query_id": "A-test-0549", "row_id": 120322, "book_id": "21461970", "work_id": "909578", "relevant_row_ids": [442634, 472245, 73055, 296379, 483600, 132735], "n_relevant": 6}
+{"query_id": "A-test-0550", "row_id": 128008, "book_id": "9580375", "work_id": "14467284", "relevant_row_ids": [340646, 172666, 223274, 355807], "n_relevant": 4}
+{"query_id": "A-test-0551", "row_id": 482568, "book_id": "18637153", "work_id": "26434435", "relevant_row_ids": [132683, 122083, 258452, 99789, 425600, 192685, 517125, 430931, 495696], "n_relevant": 9}
+{"query_id": "A-test-0552", "row_id": 490265, "book_id": "6334390", "work_id": "6520206", "relevant_row_ids": [256557, 291570, 66554, 178004, 457745, 76903, 289313, 474571, 280245, 364198, 192808], "n_relevant": 11}
+{"query_id": "A-test-0553", "row_id": 479005, "book_id": "108824", "work_id": "1203789", "relevant_row_ids": [471773, 106947, 442081, 400502, 449041, 368526, 97955], "n_relevant": 7}
+{"query_id": "A-test-0554", "row_id": 216132, "book_id": "27425190", "work_id": "47476534", "relevant_row_ids": [35798, 209628, 395789, 137465], "n_relevant": 4}
+{"query_id": "A-test-0555", "row_id": 385534, "book_id": "705016", "work_id": "691301", "relevant_row_ids": [216289, 296639, 439140, 257352, 268225, 214620], "n_relevant": 6}
+{"query_id": "A-test-0556", "row_id": 312628, "book_id": "771437", "work_id": "757493", "relevant_row_ids": [385663, 106653, 138460, 340507, 287291, 142277, 197343, 196907], "n_relevant": 8}
+{"query_id": "A-test-0557", "row_id": 355842, "book_id": "16059335", "work_id": "21846089", "relevant_row_ids": [497839, 76236, 80199, 320413, 20894, 400387, 347499, 151939, 503073], "n_relevant": 9}
+{"query_id": "A-test-0558", "row_id": 88626, "book_id": "2098341", "work_id": "44340042", "relevant_row_ids": [43265, 452921, 61062, 63050, 296499, 282369, 390121, 212916], "n_relevant": 8}
+{"query_id": "A-test-0559", "row_id": 245578, "book_id": "17333436", "work_id": "24064764", "relevant_row_ids": [189623, 307311, 397276, 438686, 487438, 505769, 207752, 46033, 197455, 283471], "n_relevant": 10}
+{"query_id": "A-test-0560", "row_id": 400431, "book_id": "334759", "work_id": "325239", "relevant_row_ids": [274428, 292701, 365456, 327091, 397078, 389269, 181482], "n_relevant": 7}
+{"query_id": "A-test-0561", "row_id": 245874, "book_id": "3052598", "work_id": "3083490", "relevant_row_ids": [23800, 103489, 294322, 152298], "n_relevant": 4}
+{"query_id": "A-test-0562", "row_id": 185019, "book_id": "11796317", "work_id": "16748839", "relevant_row_ids": [375000, 447081, 223869, 35657, 518538, 260185, 29420], "n_relevant": 7}
+{"query_id": "A-test-0563", "row_id": 396879, "book_id": "20826593", "work_id": "40148130", "relevant_row_ids": [335645, 301862, 349621, 415253, 334824, 34465, 247402, 217446, 45059], "n_relevant": 9}
+{"query_id": "A-test-0564", "row_id": 409198, "book_id": "357602", "work_id": "347754", "relevant_row_ids": [498523, 269206, 307050, 46633, 332360, 40274], "n_relevant": 6}
+{"query_id": "A-test-0565", "row_id": 54596, "book_id": "7821892", "work_id": "10862046", "relevant_row_ids": [171374, 294216, 461656, 250467, 259084, 273042, 219820, 331615], "n_relevant": 8}
+{"query_id": "A-test-0566", "row_id": 122904, "book_id": "18050383", "work_id": "25333292", "relevant_row_ids": [177782, 297521, 321343, 458172, 95727, 130594, 284880, 47449], "n_relevant": 8}
+{"query_id": "A-test-0567", "row_id": 435587, "book_id": "22784403", "work_id": "201980", "relevant_row_ids": [136534, 40169, 151626, 475222, 159929], "n_relevant": 5}
+{"query_id": "A-test-0568", "row_id": 30644, "book_id": "8459895", "work_id": "7365519", "relevant_row_ids": [301584, 311506, 458878, 267204, 120328, 453129, 166925, 189079], "n_relevant": 8}
+{"query_id": "A-test-0569", "row_id": 385144, "book_id": "1954779", "work_id": "158880", "relevant_row_ids": [317779, 60073, 414032, 374671, 334503, 160722, 435255, 507698, 68152], "n_relevant": 9}
+{"query_id": "A-test-0570", "row_id": 349577, "book_id": "15843093", "work_id": "6481626", "relevant_row_ids": [64414, 437567, 332854, 227274, 517203, 156225, 486439, 288167, 171564, 352923, 268799], "n_relevant": 11}
+{"query_id": "A-test-0571", "row_id": 387244, "book_id": "25611901", "work_id": "42873891", "relevant_row_ids": [519251, 484417, 488233, 149025, 29049, 33951, 151097, 55206, 467194], "n_relevant": 9}
+{"query_id": "A-test-0572", "row_id": 198518, "book_id": "18397569", "work_id": "26024979", "relevant_row_ids": [7236, 278273, 476499, 512242, 491200, 389740, 129258], "n_relevant": 7}
+{"query_id": "A-test-0573", "row_id": 433774, "book_id": "679497", "work_id": "665899", "relevant_row_ids": [460455, 496888, 313853, 418788, 71591, 277287, 377206, 507089, 56938, 304537, 224825, 463575], "n_relevant": 12}
+{"query_id": "A-test-0574", "row_id": 233871, "book_id": "25937667", "work_id": "45835029", "relevant_row_ids": [117826, 261235, 266504, 475362, 273992, 72305, 254194, 435199, 348084, 508060, 389332, 81185, 487963], "n_relevant": 13}
+{"query_id": "A-test-0575", "row_id": 246489, "book_id": "24530129", "work_id": "44130567", "relevant_row_ids": [162343, 52434, 201734, 355017, 425989, 294494, 407451, 89713, 332261], "n_relevant": 9}
+{"query_id": "A-test-0576", "row_id": 434705, "book_id": "13575333", "work_id": "19157353", "relevant_row_ids": [357800, 479067, 177876, 184304, 423992, 461161, 411272, 240275], "n_relevant": 8}
+{"query_id": "A-test-0577", "row_id": 512020, "book_id": "17553637", "work_id": "24466352", "relevant_row_ids": [477699, 436355, 234116, 435747, 231398, 390133, 447637], "n_relevant": 7}
+{"query_id": "A-test-0578", "row_id": 77347, "book_id": "18101132", "work_id": "25417242", "relevant_row_ids": [396510, 235216, 119182, 389330, 116161, 459304, 114606, 366076, 321064, 45060], "n_relevant": 10}
+{"query_id": "A-test-0579", "row_id": 156280, "book_id": "18514767", "work_id": "26210603", "relevant_row_ids": [301610, 421561, 392200, 75803, 331018, 434138], "n_relevant": 6}
+{"query_id": "A-test-0580", "row_id": 246689, "book_id": "13244184", "work_id": "18444499", "relevant_row_ids": [339452, 485759, 172432, 331497, 210693, 639, 275273, 314739], "n_relevant": 8}
+{"query_id": "A-test-0581", "row_id": 15179, "book_id": "25269375", "work_id": "44994571", "relevant_row_ids": [46975, 429572, 384394, 259825, 124560, 442141], "n_relevant": 6}
+{"query_id": "A-test-0582", "row_id": 406593, "book_id": "13257661", "work_id": "18459151", "relevant_row_ids": [374453, 484536, 514500, 203348, 86268, 89548], "n_relevant": 6}
+{"query_id": "A-test-0583", "row_id": 301461, "book_id": "11509159", "work_id": "16445096", "relevant_row_ids": [479065, 493365, 515044, 45912, 123893], "n_relevant": 5}
+{"query_id": "A-test-0584", "row_id": 293336, "book_id": "10823507", "work_id": "15737277", "relevant_row_ids": [123558, 30380, 367671, 210353], "n_relevant": 4}
+{"query_id": "A-test-0585", "row_id": 50567, "book_id": "6583243", "work_id": "6776722", "relevant_row_ids": [482715, 95023, 64603, 278178, 132724, 18539, 67649, 237229], "n_relevant": 8}
+{"query_id": "A-test-0586", "row_id": 192152, "book_id": "17860720", "work_id": "25004566", "relevant_row_ids": [297524, 370273, 226158, 271851, 137955, 20151, 217308, 30093, 394126], "n_relevant": 9}
+{"query_id": "A-test-0587", "row_id": 242992, "book_id": "1822576", "work_id": "4884", "relevant_row_ids": [344030, 280567, 113341, 338946, 237080, 29985], "n_relevant": 6}
+{"query_id": "A-test-0588", "row_id": 182550, "book_id": "25496179", "work_id": "45046710", "relevant_row_ids": [313706, 403348, 392314, 247541, 72700, 183351, 150195, 127260, 12928, 458048, 199992], "n_relevant": 11}
+{"query_id": "A-test-0589", "row_id": 222761, "book_id": "14740454", "work_id": "19056758", "relevant_row_ids": [262243, 198077, 432598, 255793, 200216], "n_relevant": 5}
+{"query_id": "A-test-0590", "row_id": 111157, "book_id": "312743", "work_id": "303646", "relevant_row_ids": [454275, 312812, 366923, 242948, 109915], "n_relevant": 5}
+{"query_id": "A-test-0591", "row_id": 189098, "book_id": "15765307", "work_id": "21468917", "relevant_row_ids": [366800, 24664, 3933, 421387, 455541, 16713, 488295, 511951, 135929, 445135, 281968], "n_relevant": 11}
+{"query_id": "A-test-0592", "row_id": 62241, "book_id": "9710670", "work_id": "14599173", "relevant_row_ids": [142469, 419344, 357764, 255195, 110292, 175900, 155669, 385201], "n_relevant": 8}
+{"query_id": "A-test-0593", "row_id": 474815, "book_id": "1807636", "work_id": "1806931", "relevant_row_ids": [201216, 445401, 206516, 104437, 313760, 466967], "n_relevant": 6}
+{"query_id": "A-test-0594", "row_id": 418236, "book_id": "2895370", "work_id": "172909", "relevant_row_ids": [19021, 445869, 303555, 459972, 220704, 471332, 304784, 519148, 130181, 480027], "n_relevant": 10}
+{"query_id": "A-test-0595", "row_id": 452810, "book_id": "362207", "work_id": "352302", "relevant_row_ids": [173119, 405489, 73634, 264543, 307405, 462704, 303167], "n_relevant": 7}
+{"query_id": "A-test-0596", "row_id": 186333, "book_id": "17450967", "work_id": "24337294", "relevant_row_ids": [19753, 117765, 370717, 321210, 467985, 64783, 402482, 436992, 212036], "n_relevant": 9}
+{"query_id": "A-test-0597", "row_id": 127416, "book_id": "7293595", "work_id": "8598086", "relevant_row_ids": [9058, 21539, 511566, 333632, 328535, 593, 58108, 137634, 239895], "n_relevant": 9}
+{"query_id": "A-test-0598", "row_id": 183560, "book_id": "13547861", "work_id": "19113020", "relevant_row_ids": [193272, 435353, 51400, 210139, 223578, 151967], "n_relevant": 6}
+{"query_id": "A-test-0599", "row_id": 218822, "book_id": "19501656", "work_id": "27615282", "relevant_row_ids": [230947, 341759, 352941, 103108, 167046, 490581, 157301], "n_relevant": 7}
+{"query_id": "A-test-0600", "row_id": 317152, "book_id": "27887617", "work_id": "47893879", "relevant_row_ids": [83452, 10688, 62167, 67506, 169034, 371321, 246476], "n_relevant": 7}
+{"query_id": "A-test-0601", "row_id": 78609, "book_id": "24662502", "work_id": "44276669", "relevant_row_ids": [423429, 512136, 216465], "n_relevant": 3}
+{"query_id": "A-test-0602", "row_id": 55919, "book_id": "16230", "work_id": "17988", "relevant_row_ids": [213903, 421966, 259821, 292080, 347701, 210224, 64697, 208150], "n_relevant": 8}
+{"query_id": "A-test-0603", "row_id": 247834, "book_id": "15709161", "work_id": "21374616", "relevant_row_ids": [153905, 31621, 499263, 234308, 17074, 154537], "n_relevant": 6}
+{"query_id": "A-test-0604", "row_id": 63750, "book_id": "24779107", "work_id": "44411469", "relevant_row_ids": [350460, 489783, 68078, 107126, 487180, 312890, 389299, 479302, 315642, 30712], "n_relevant": 10}
+{"query_id": "A-test-0605", "row_id": 36872, "book_id": "1395969", "work_id": "1386136", "relevant_row_ids": [498689, 71432, 320758, 198085], "n_relevant": 4}
+{"query_id": "A-test-0606", "row_id": 411029, "book_id": "24612107", "work_id": "44825395", "relevant_row_ids": [435374, 514127, 174263, 155460, 419606], "n_relevant": 5}
+{"query_id": "A-test-0607", "row_id": 436378, "book_id": "17206973", "work_id": "23686116", "relevant_row_ids": [171999, 398234, 309635, 256346], "n_relevant": 4}
+{"query_id": "A-test-0608", "row_id": 430020, "book_id": "29616454", "work_id": "49960277", "relevant_row_ids": [232499, 337309, 387435, 437113, 198828, 395696], "n_relevant": 6}
+{"query_id": "A-test-0609", "row_id": 37920, "book_id": "26889745", "work_id": "46938142", "relevant_row_ids": [60733, 94152, 450832, 143572, 399623, 491020, 401421, 284851, 286093, 364558, 355004], "n_relevant": 11}
+{"query_id": "A-test-0610", "row_id": 62894, "book_id": "18684081", "work_id": "26524110", "relevant_row_ids": [508757, 497899, 7821, 160222, 49117, 337465, 479979, 286363, 400248], "n_relevant": 9}
+{"query_id": "A-test-0611", "row_id": 106988, "book_id": "27445", "work_id": "28072", "relevant_row_ids": [147012, 157493, 324588, 248681], "n_relevant": 4}
+{"query_id": "A-test-0612", "row_id": 389930, "book_id": "25394432", "work_id": "1287225", "relevant_row_ids": [372232, 440533, 91935, 154025, 221112, 358125, 485640, 215936, 286806], "n_relevant": 9}
+{"query_id": "A-test-0613", "row_id": 184411, "book_id": "1775165", "work_id": "1773500", "relevant_row_ids": [263115, 185062, 226675, 237908, 118266, 447087, 17033, 369836, 210393, 494426, 208662], "n_relevant": 11}
+{"query_id": "A-test-0614", "row_id": 23691, "book_id": "17910153", "work_id": "24946154", "relevant_row_ids": [457248, 83768, 201218, 386329, 115731, 342258, 79475, 314442], "n_relevant": 8}
+{"query_id": "A-test-0615", "row_id": 93600, "book_id": "10778669", "work_id": "904891", "relevant_row_ids": [13848, 324431, 484936, 26403, 59361, 31911, 220135], "n_relevant": 7}
+{"query_id": "A-test-0616", "row_id": 94013, "book_id": "274051", "work_id": "265764", "relevant_row_ids": [366732, 261109, 199506, 302272, 113271, 261469, 107907, 240829, 386055, 274924], "n_relevant": 10}
+{"query_id": "A-test-0617", "row_id": 382648, "book_id": "17617199", "work_id": "22718019", "relevant_row_ids": [138306, 390287, 338391, 517889, 172370, 475535, 22129, 492166, 319680, 16914, 301669, 496091], "n_relevant": 12}
+{"query_id": "A-test-0618", "row_id": 44872, "book_id": "14287511", "work_id": "19033852", "relevant_row_ids": [171756, 236356, 286960, 288365, 143948, 492074, 96304, 112949, 238106, 495425, 425712, 463990, 135730], "n_relevant": 13}
+{"query_id": "A-test-0619", "row_id": 89389, "book_id": "728285", "work_id": "714487", "relevant_row_ids": [215739, 195873, 454127, 377280, 425052, 418406, 96297, 399823], "n_relevant": 8}
+{"query_id": "A-test-0620", "row_id": 248800, "book_id": "828330", "work_id": "1003260", "relevant_row_ids": [62997, 421353, 56801], "n_relevant": 3}
+{"query_id": "A-test-0621", "row_id": 439353, "book_id": "23362643", "work_id": "42918093", "relevant_row_ids": [195392, 48225, 439127, 504800], "n_relevant": 4}
+{"query_id": "A-test-0622", "row_id": 366666, "book_id": "27178552", "work_id": "47216327", "relevant_row_ids": [106653, 206959, 138460, 165792, 477404, 364844, 51207, 342891, 361687, 159437, 298473], "n_relevant": 11}
+{"query_id": "A-test-0623", "row_id": 85262, "book_id": "18163971", "work_id": "25527074", "relevant_row_ids": [247100, 41762, 412711, 414693, 338834, 445973, 233052, 427954, 110103, 480685, 318878, 380062, 271012], "n_relevant": 13}
+{"query_id": "A-test-0624", "row_id": 51504, "book_id": "22594495", "work_id": "42076360", "relevant_row_ids": [157086, 284115, 163947, 383825, 419703, 95651, 131449, 82783], "n_relevant": 8}
+{"query_id": "A-test-0625", "row_id": 52468, "book_id": "18584206", "work_id": "26321044", "relevant_row_ids": [213578, 183607, 273073, 232334, 511700, 57243, 129076, 135548, 480252], "n_relevant": 9}
+{"query_id": "A-test-0626", "row_id": 159443, "book_id": "31733599", "work_id": "49459783", "relevant_row_ids": [121304, 339262, 140655, 300014, 47964, 494682, 369109, 175200, 282686, 423196], "n_relevant": 10}
+{"query_id": "A-test-0627", "row_id": 48638, "book_id": "23278309", "work_id": "41582169", "relevant_row_ids": [391140, 369375, 207266, 410622, 66922, 218068, 490567, 351334, 286234, 208748], "n_relevant": 10}
+{"query_id": "A-test-0628", "row_id": 35949, "book_id": "272077", "work_id": "263788", "relevant_row_ids": [216884, 413387, 123409, 149610, 180432, 24359, 472813], "n_relevant": 7}
+{"query_id": "A-test-0629", "row_id": 136134, "book_id": "1878865", "work_id": "1879868", "relevant_row_ids": [361765, 228878, 162634, 381050, 389864, 502207, 267248, 43946], "n_relevant": 8}
+{"query_id": "A-test-0630", "row_id": 317537, "book_id": "114033", "work_id": "1040161", "relevant_row_ids": [215200, 181675, 386658, 139770], "n_relevant": 4}
+{"query_id": "A-test-0631", "row_id": 399019, "book_id": "15798312", "work_id": "21521238", "relevant_row_ids": [515536, 380165, 461039, 346983, 245247, 274670, 429905, 159891, 230251, 448064, 416171, 14379, 266017, 464138], "n_relevant": 14}
+{"query_id": "A-test-0632", "row_id": 344409, "book_id": "17685908", "work_id": "24707315", "relevant_row_ids": [6481, 17866, 467802, 138194, 81827], "n_relevant": 5}
+{"query_id": "A-test-0633", "row_id": 186713, "book_id": "3211400", "work_id": "229357", "relevant_row_ids": [379995, 405053, 89909, 53776, 446290, 263751], "n_relevant": 6}
+{"query_id": "A-test-0634", "row_id": 341780, "book_id": "22894482", "work_id": "42422314", "relevant_row_ids": [178523, 81045, 355141, 128296, 424274, 478800, 334495], "n_relevant": 7}
+{"query_id": "A-test-0635", "row_id": 423805, "book_id": "2855069", "work_id": "157508", "relevant_row_ids": [266145, 135067, 311063, 481916, 498456, 109765, 393422, 49894, 316385, 519683], "n_relevant": 10}
+{"query_id": "A-test-0636", "row_id": 263162, "book_id": "18534350", "work_id": "26255951", "relevant_row_ids": [375986, 296876, 250209, 508148, 287859, 312688, 367970, 317001, 306509, 220446, 25301], "n_relevant": 11}
+{"query_id": "A-test-0637", "row_id": 423634, "book_id": "6569693", "work_id": "6762719", "relevant_row_ids": [397662, 312406, 171361, 302534, 376138], "n_relevant": 5}
+{"query_id": "A-test-0638", "row_id": 232731, "book_id": "660936", "work_id": "647010", "relevant_row_ids": [267893, 327257, 234676, 88134, 433108, 388582, 94623, 268164, 496239], "n_relevant": 9}
+{"query_id": "A-test-0639", "row_id": 11364, "book_id": "18073148", "work_id": "25374766", "relevant_row_ids": [175302, 137608, 419894, 464343, 302550, 333379, 106728, 299101], "n_relevant": 8}
+{"query_id": "A-test-0640", "row_id": 88013, "book_id": "25668553", "work_id": "45492095", "relevant_row_ids": [112917, 43072, 438863, 475393, 382091, 191789, 309025, 494863, 154889, 497283], "n_relevant": 10}
+{"query_id": "A-test-0641", "row_id": 334911, "book_id": "672844", "work_id": "658871", "relevant_row_ids": [199547, 349218, 448470, 519817, 470256, 451611, 59859], "n_relevant": 7}
+{"query_id": "A-test-0642", "row_id": 232994, "book_id": "2191527", "work_id": "585276", "relevant_row_ids": [362099, 201599, 29100, 384534, 374139, 159671, 129574, 264322, 206131, 455780], "n_relevant": 10}
+{"query_id": "A-test-0643", "row_id": 247811, "book_id": "70271", "work_id": "864936", "relevant_row_ids": [77357, 516712, 264644, 223989, 264236, 265144, 213488, 308284], "n_relevant": 8}
+{"query_id": "A-test-0644", "row_id": 188994, "book_id": "776728", "work_id": "762761", "relevant_row_ids": [492098, 285971, 411362, 74373, 193806, 401401, 418084, 392221], "n_relevant": 8}
+{"query_id": "A-test-0645", "row_id": 477275, "book_id": "23627080", "work_id": "24580211", "relevant_row_ids": [11600, 257500, 205576, 19808, 95387, 294405, 457194, 347191, 514805], "n_relevant": 9}
+{"query_id": "A-test-0646", "row_id": 125521, "book_id": "26114717", "work_id": "46061503", "relevant_row_ids": [320406, 83316, 266407, 463566, 210488, 377356, 192794], "n_relevant": 7}
+{"query_id": "A-test-0647", "row_id": 124576, "book_id": "19288641", "work_id": "27336922", "relevant_row_ids": [359147, 235795], "n_relevant": 2}
+{"query_id": "A-test-0648", "row_id": 353033, "book_id": "9767613", "work_id": "17029064", "relevant_row_ids": [285799, 66904], "n_relevant": 2}
+{"query_id": "A-test-0649", "row_id": 261261, "book_id": "406835", "work_id": "781094", "relevant_row_ids": [472682, 471511, 259035, 248481, 10615, 347928, 53917, 147927], "n_relevant": 8}
+{"query_id": "A-test-0650", "row_id": 242751, "book_id": "675705", "work_id": "565601", "relevant_row_ids": [133766, 488896, 340748, 444155, 312048, 488682, 437097], "n_relevant": 7}
+{"query_id": "A-test-0651", "row_id": 248233, "book_id": "20728920", "work_id": "40052597", "relevant_row_ids": [33407, 318844, 1950, 395389, 408438, 72305, 206309, 31227], "n_relevant": 8}
+{"query_id": "A-test-0652", "row_id": 337156, "book_id": "301212", "work_id": "292277", "relevant_row_ids": [282684, 422014, 377737, 180840, 8220, 513900, 377361, 342051], "n_relevant": 8}
+{"query_id": "A-test-0653", "row_id": 376094, "book_id": "13450579", "work_id": "18972416", "relevant_row_ids": [104899, 71505, 52097, 257612, 183242, 86096, 485259, 7263, 488256, 453586], "n_relevant": 10}
+{"query_id": "A-test-0654", "row_id": 232812, "book_id": "2858325", "work_id": "2884461", "relevant_row_ids": [404701, 318321, 55955, 34319, 514259, 182580], "n_relevant": 6}
+{"query_id": "A-test-0655", "row_id": 458252, "book_id": "530300", "work_id": "517931", "relevant_row_ids": [153727, 492730, 310523, 98322, 380761], "n_relevant": 5}
+{"query_id": "A-test-0656", "row_id": 118533, "book_id": "350881", "work_id": "341126", "relevant_row_ids": [334882, 341633, 348443, 275738, 208379, 372850, 318941, 512260, 296183], "n_relevant": 9}
+{"query_id": "A-test-0657", "row_id": 434672, "book_id": "18492490", "work_id": "26177247", "relevant_row_ids": [456052, 258084, 136900, 19117, 86027, 339519, 461463, 31475, 499807, 28871], "n_relevant": 10}
+{"query_id": "A-test-0658", "row_id": 215645, "book_id": "106601", "work_id": "102751", "relevant_row_ids": [251136, 302323, 124503, 57370], "n_relevant": 4}
+{"query_id": "A-test-0659", "row_id": 75321, "book_id": "7668573", "work_id": "10274367", "relevant_row_ids": [190067, 134203, 163418, 285793, 41336, 118187, 288916, 259620, 329946, 214026, 31573, 422517, 135847], "n_relevant": 13}
+{"query_id": "A-test-0660", "row_id": 247598, "book_id": "55236", "work_id": "781014", "relevant_row_ids": [368430, 49645, 410162, 329121, 243245, 21284, 139770], "n_relevant": 7}
+{"query_id": "A-test-0661", "row_id": 366221, "book_id": "26195936", "work_id": "46170680", "relevant_row_ids": [513255, 118140, 503249, 163020, 337794, 145516, 161700, 397417, 297505], "n_relevant": 9}
+{"query_id": "A-test-0662", "row_id": 110804, "book_id": "25268420", "work_id": "43871178", "relevant_row_ids": [217605, 399863, 111768, 56190, 54402, 500848, 55459, 259908, 104183, 58205, 238249, 511830, 91624], "n_relevant": 13}
+{"query_id": "A-test-0663", "row_id": 228738, "book_id": "20786874", "work_id": "40126116", "relevant_row_ids": [414079, 498229, 462151, 48908, 370287, 460336, 480234, 291716, 325051, 503814, 34931], "n_relevant": 11}
+{"query_id": "A-test-0664", "row_id": 54839, "book_id": "3347141", "work_id": "2664849", "relevant_row_ids": [37364, 144222, 130605, 157250, 242545, 79681, 388948], "n_relevant": 7}
+{"query_id": "A-test-0665", "row_id": 388384, "book_id": "23640083", "work_id": "43118031", "relevant_row_ids": [453172, 319291, 47799, 475873, 79629, 124744, 262327, 80067, 101570], "n_relevant": 9}
+{"query_id": "A-test-0666", "row_id": 498805, "book_id": "16390149", "work_id": "22575904", "relevant_row_ids": [280806, 93666, 359187, 391458, 264327, 4731, 52208], "n_relevant": 7}
+{"query_id": "A-test-0667", "row_id": 461601, "book_id": "17428083", "work_id": "6751927", "relevant_row_ids": [78661, 375458, 307792, 366706, 135140, 179977, 222850], "n_relevant": 7}
+{"query_id": "A-test-0668", "row_id": 219560, "book_id": "2641389", "work_id": "2666125", "relevant_row_ids": [107222, 448165, 485523, 266028, 463695, 401598, 54056, 274691, 494816, 197636, 74616, 450535], "n_relevant": 12}
+{"query_id": "A-test-0669", "row_id": 279786, "book_id": "189954", "work_id": "183632", "relevant_row_ids": [294772, 77426, 324152, 116459, 201189, 114970, 505427, 446690, 127012, 218283], "n_relevant": 10}
+{"query_id": "A-test-0670", "row_id": 319657, "book_id": "9069612", "work_id": "13947737", "relevant_row_ids": [507513, 243833, 154521, 123850, 378724, 384827, 292558, 151172], "n_relevant": 8}
+{"query_id": "A-test-0671", "row_id": 11947, "book_id": "10951091", "work_id": "14131671", "relevant_row_ids": [479765, 44200, 188580, 304145, 74773, 176455], "n_relevant": 6}
+{"query_id": "A-test-0672", "row_id": 135648, "book_id": "13507247", "work_id": "19058564", "relevant_row_ids": [35275, 409962, 404957, 11821, 65448, 139401, 491988], "n_relevant": 7}
+{"query_id": "A-test-0673", "row_id": 86372, "book_id": "30820253", "work_id": "50835440", "relevant_row_ids": [173098, 137408, 420861, 191015, 98077, 4362], "n_relevant": 6}
+{"query_id": "A-test-0674", "row_id": 234998, "book_id": "28589610", "work_id": "48756992", "relevant_row_ids": [300347, 519085, 452393, 320622, 489856, 439692, 160857, 432667, 126767, 107094], "n_relevant": 10}
+{"query_id": "A-test-0675", "row_id": 396814, "book_id": "176702", "work_id": "170726", "relevant_row_ids": [364268, 336734, 132624], "n_relevant": 3}
+{"query_id": "A-test-0676", "row_id": 392838, "book_id": "18666084", "work_id": "26490065", "relevant_row_ids": [317781, 437086, 41428, 358228, 56686], "n_relevant": 5}
+{"query_id": "A-test-0677", "row_id": 5331, "book_id": "18056067", "work_id": "25345323", "relevant_row_ids": [125828, 491129, 119734, 5251, 321541, 382170, 517803, 33009, 398760, 370481], "n_relevant": 10}
+{"query_id": "A-test-0678", "row_id": 432494, "book_id": "17210482", "work_id": "23691829", "relevant_row_ids": [391813, 420101, 73878, 407426, 199292, 168946, 33534, 133096, 200004], "n_relevant": 9}
+{"query_id": "A-test-0679", "row_id": 420602, "book_id": "23886139", "work_id": "43494447", "relevant_row_ids": [465627, 291509, 405045, 13792, 178249], "n_relevant": 5}
+{"query_id": "A-test-0680", "row_id": 367141, "book_id": "1063507", "work_id": "1050147", "relevant_row_ids": [515544, 247314, 273437, 513483, 189402, 344172], "n_relevant": 6}
+{"query_id": "A-test-0681", "row_id": 479785, "book_id": "205012", "work_id": "198399", "relevant_row_ids": [154879, 368292, 436667, 174612, 399752, 271469, 306016, 432554], "n_relevant": 8}
+{"query_id": "A-test-0682", "row_id": 244069, "book_id": "17269253", "work_id": "23881481", "relevant_row_ids": [326690, 23022, 169999, 192462, 436928, 274294, 413141], "n_relevant": 7}
+{"query_id": "A-test-0683", "row_id": 252543, "book_id": "18910590", "work_id": "14701633", "relevant_row_ids": [243265, 221134, 379950, 161548, 22408, 271925, 80795, 250509], "n_relevant": 8}
+{"query_id": "A-test-0684", "row_id": 444731, "book_id": "25028586", "work_id": "44703469", "relevant_row_ids": [87462, 263468, 420229, 32115, 381134, 270578], "n_relevant": 6}
+{"query_id": "A-test-0685", "row_id": 515201, "book_id": "783374", "work_id": "2059068", "relevant_row_ids": [30757, 465788], "n_relevant": 2}
+{"query_id": "A-test-0686", "row_id": 97740, "book_id": "157084", "work_id": "151591", "relevant_row_ids": [248543, 255487, 389622, 511561, 139990, 357425, 517284], "n_relevant": 7}
+{"query_id": "A-test-0687", "row_id": 366082, "book_id": "23597960", "work_id": "43200121", "relevant_row_ids": [11600, 77980, 52169, 132517, 382055, 406228, 491596, 344645, 312983], "n_relevant": 9}
+{"query_id": "A-test-0688", "row_id": 498729, "book_id": "8395799", "work_id": "13254877", "relevant_row_ids": [96226, 206385, 364358, 180944, 198968, 223897, 467534, 519355, 41624, 150272], "n_relevant": 10}
+{"query_id": "A-test-0689", "row_id": 103853, "book_id": "23472161", "work_id": "43005204", "relevant_row_ids": [48539, 482711, 37108, 216992, 109649, 224672, 265749, 282540, 399072], "n_relevant": 9}
+{"query_id": "A-test-0690", "row_id": 443129, "book_id": "5984949", "work_id": "6158657", "relevant_row_ids": [304548, 260774, 394994, 166772, 63302, 409062, 441549], "n_relevant": 7}
+{"query_id": "A-test-0691", "row_id": 493862, "book_id": "26196168", "work_id": "17345772", "relevant_row_ids": [191842, 112811], "n_relevant": 2}
+{"query_id": "A-test-0692", "row_id": 468139, "book_id": "28870", "work_id": "29353", "relevant_row_ids": [89309, 253163, 285786], "n_relevant": 3}
+{"query_id": "A-test-0693", "row_id": 167836, "book_id": "16000991", "work_id": "21762409", "relevant_row_ids": [167150, 19853, 101840, 262869, 180307, 455098, 500200, 124739, 64643, 382582, 183650], "n_relevant": 11}
+{"query_id": "A-test-0694", "row_id": 355604, "book_id": "18774901", "work_id": "23637628", "relevant_row_ids": [331131, 494093, 220904, 90847, 299813, 221268], "n_relevant": 6}
+{"query_id": "A-test-0695", "row_id": 53112, "book_id": "23067007", "work_id": "42623778", "relevant_row_ids": [496299, 2292, 400914, 56707, 82912, 15944, 72189, 416215], "n_relevant": 8}
+{"query_id": "A-test-0696", "row_id": 59661, "book_id": "269361", "work_id": "261117", "relevant_row_ids": [89786, 43090, 22345, 234578, 398599, 79413, 448561, 17331], "n_relevant": 8}
+{"query_id": "A-test-0697", "row_id": 447789, "book_id": "21915560", "work_id": "40705732", "relevant_row_ids": [440266, 434248, 446588, 411341, 177702, 104013, 329329, 505924], "n_relevant": 8}
+{"query_id": "A-test-0698", "row_id": 120186, "book_id": "753802", "work_id": "739921", "relevant_row_ids": [79382, 287923, 488048, 18064, 392215, 162654, 400502, 259156], "n_relevant": 8}
+{"query_id": "A-test-0699", "row_id": 317908, "book_id": "21898745", "work_id": "41191641", "relevant_row_ids": [490755, 457554, 92688, 515483, 483854, 84453, 287533, 370061, 414692, 445748, 256862, 410308], "n_relevant": 12}
+{"query_id": "A-test-0700", "row_id": 437831, "book_id": "28695769", "work_id": "27435388", "relevant_row_ids": [178551, 280674, 125835, 414432, 97924, 276617, 70480, 391751], "n_relevant": 8}
+{"query_id": "A-test-0701", "row_id": 169059, "book_id": "21972449", "work_id": "41130422", "relevant_row_ids": [456256, 371391, 142852, 305087, 126127, 397756, 511756], "n_relevant": 7}
+{"query_id": "A-test-0702", "row_id": 497747, "book_id": "9330628", "work_id": "14213894", "relevant_row_ids": [344524, 201581, 278728, 2602, 120569, 333665], "n_relevant": 6}
+{"query_id": "A-test-0703", "row_id": 480238, "book_id": "18101129", "work_id": "25417239", "relevant_row_ids": [23838, 505081, 272197, 206932, 285942, 461557, 208841], "n_relevant": 7}
+{"query_id": "A-test-0704", "row_id": 184303, "book_id": "6926616", "work_id": "7156474", "relevant_row_ids": [91590, 288653, 106539, 348470, 210339, 236616, 57396, 89399], "n_relevant": 8}
+{"query_id": "A-test-0705", "row_id": 70593, "book_id": "9857604", "work_id": "760609", "relevant_row_ids": [279364, 285302, 54300, 308402, 86875, 47269, 310192, 32323, 113329, 216851, 343815, 505760], "n_relevant": 12}
+{"query_id": "A-test-0706", "row_id": 324324, "book_id": "15828184", "work_id": "21561390", "relevant_row_ids": [257900, 367716, 189851, 396859], "n_relevant": 4}
+{"query_id": "A-test-0707", "row_id": 400886, "book_id": "18717115", "work_id": "26581386", "relevant_row_ids": [18435, 202802, 150867, 419095, 321752, 142801, 417655, 376939, 455676, 102152, 472247, 197943, 301578, 100847], "n_relevant": 14}
+{"query_id": "A-test-0708", "row_id": 377726, "book_id": "5930640", "work_id": "6103082", "relevant_row_ids": [227271, 96400, 266880, 62227, 120765], "n_relevant": 5}
+{"query_id": "A-test-0709", "row_id": 461006, "book_id": "26593431", "work_id": "46615571", "relevant_row_ids": [464975, 358078, 314618, 348024, 307962, 496278, 299838, 130185, 457584], "n_relevant": 9}
+{"query_id": "A-test-0710", "row_id": 225572, "book_id": "8070043", "work_id": "12771297", "relevant_row_ids": [239401, 424247, 477096, 297287, 173692, 431877, 153834, 100872, 349504, 332730], "n_relevant": 10}
+{"query_id": "A-test-0711", "row_id": 344085, "book_id": "222220", "work_id": "215207", "relevant_row_ids": [455787, 34663, 247572, 49760, 190619, 354767, 203918, 333923, 187777], "n_relevant": 9}
+{"query_id": "A-test-0712", "row_id": 315840, "book_id": "21821863", "work_id": "41089061", "relevant_row_ids": [291286, 181655, 100236, 209528, 63071, 367253], "n_relevant": 6}
+{"query_id": "A-test-0713", "row_id": 225938, "book_id": "162098", "work_id": "156450", "relevant_row_ids": [99909, 122392, 352374, 151812, 92302], "n_relevant": 5}
+{"query_id": "A-test-0714", "row_id": 434406, "book_id": "11946494", "work_id": "16908048", "relevant_row_ids": [391414, 338464, 228681, 127413, 301692, 119278, 349735, 345657], "n_relevant": 8}
+{"query_id": "A-test-0715", "row_id": 161415, "book_id": "25750278", "work_id": "45123225", "relevant_row_ids": [422320, 86769, 261370, 217997, 22757, 481351, 192162, 431719, 33391, 508013, 253309, 493935], "n_relevant": 12}
+{"query_id": "A-test-0716", "row_id": 273665, "book_id": "921818", "work_id": "906847", "relevant_row_ids": [386392, 199393, 232339, 131718, 192590, 252171, 2280], "n_relevant": 7}
+{"query_id": "A-test-0717", "row_id": 359169, "book_id": "25394458", "work_id": "45146082", "relevant_row_ids": [307795, 420647, 499278, 196699, 517169, 443822, 15188, 299362], "n_relevant": 8}
+{"query_id": "A-test-0718", "row_id": 40093, "book_id": "6310971", "work_id": "6496140", "relevant_row_ids": [152718, 192550, 2435, 368043, 475763, 56606, 504960, 97869, 127693, 181658], "n_relevant": 10}
+{"query_id": "A-test-0719", "row_id": 431135, "book_id": "18924227", "work_id": "716939", "relevant_row_ids": [95666, 150122, 260319, 241486, 321222, 174308, 278366, 335216], "n_relevant": 8}
+{"query_id": "A-test-0720", "row_id": 364030, "book_id": "13109291", "work_id": "18282611", "relevant_row_ids": [100564, 350433, 347890, 95152, 36427, 235448, 390686], "n_relevant": 7}
+{"query_id": "A-test-0721", "row_id": 375149, "book_id": "58957", "work_id": "1198934", "relevant_row_ids": [448236, 496079, 452416, 393473, 46185, 390904, 335396, 226539, 367577, 348024], "n_relevant": 10}
+{"query_id": "A-test-0722", "row_id": 340009, "book_id": "462963", "work_id": "451410", "relevant_row_ids": [18724, 163334, 27932, 215492, 178681, 91416, 80721, 169978], "n_relevant": 8}
+{"query_id": "A-test-0723", "row_id": 389963, "book_id": "23602508", "work_id": "27406941", "relevant_row_ids": [477215, 283647, 394687, 233567, 40565, 223453, 279900, 326916, 14710, 218954, 496950], "n_relevant": 11}
+{"query_id": "A-test-0724", "row_id": 498618, "book_id": "952687", "work_id": "3136915", "relevant_row_ids": [302565, 444743, 362960, 479386], "n_relevant": 4}
+{"query_id": "A-test-0725", "row_id": 78985, "book_id": "293532", "work_id": "284820", "relevant_row_ids": [66819, 391368, 312570, 97093, 227726, 289773, 378868, 477739, 519484, 333320], "n_relevant": 10}
+{"query_id": "A-test-0726", "row_id": 439064, "book_id": "20692387", "work_id": "40011431", "relevant_row_ids": [379516, 420229, 46215, 423656, 114939], "n_relevant": 5}
+{"query_id": "A-test-0727", "row_id": 124817, "book_id": "138202", "work_id": "2975988", "relevant_row_ids": [362000, 58260, 455390, 22663, 470499, 423815], "n_relevant": 6}
+{"query_id": "A-test-0728", "row_id": 290250, "book_id": "13420507", "work_id": "18823109", "relevant_row_ids": [246761, 60918, 23732, 360617, 399402, 346137, 296762, 223447, 29330, 173181, 450681], "n_relevant": 11}
+{"query_id": "A-test-0729", "row_id": 138613, "book_id": "105711", "work_id": "16403326", "relevant_row_ids": [393927], "n_relevant": 1}
+{"query_id": "A-test-0730", "row_id": 80430, "book_id": "25641448", "work_id": "45208781", "relevant_row_ids": [458689, 43226, 370586, 1431, 292225], "n_relevant": 5}
+{"query_id": "A-test-0731", "row_id": 467572, "book_id": "22294845", "work_id": "41325147", "relevant_row_ids": [299726, 154061, 358158, 455738, 496560, 14879, 320843], "n_relevant": 7}
+{"query_id": "A-test-0732", "row_id": 85469, "book_id": "120380", "work_id": "915391", "relevant_row_ids": [385803, 493270, 507748, 487817, 117294, 486050], "n_relevant": 6}
+{"query_id": "A-test-0733", "row_id": 415488, "book_id": "1611988", "work_id": "3062843", "relevant_row_ids": [16133, 471305, 26141, 404667, 514429], "n_relevant": 5}
+{"query_id": "A-test-0734", "row_id": 159906, "book_id": "11096010", "work_id": "16017986", "relevant_row_ids": [240035, 376569, 169499, 415549, 502334, 276564, 469567, 99993], "n_relevant": 8}
+{"query_id": "A-test-0735", "row_id": 77622, "book_id": "30331532", "work_id": "47836929", "relevant_row_ids": [273248, 77270, 123013, 501905, 101515, 151161, 91175, 328998, 382447, 518793, 254684], "n_relevant": 11}
+{"query_id": "A-test-0736", "row_id": 181320, "book_id": "6671733", "work_id": "6866682", "relevant_row_ids": [440562, 93071, 500800, 311264, 394594, 143518, 157736], "n_relevant": 7}
+{"query_id": "A-test-0737", "row_id": 101533, "book_id": "8441977", "work_id": "474185", "relevant_row_ids": [266871, 390810, 371146, 415754], "n_relevant": 4}
+{"query_id": "A-test-0738", "row_id": 125104, "book_id": "18486825", "work_id": "26167279", "relevant_row_ids": [190232, 401852, 428598, 11369, 255841, 33342, 351941, 470703, 118819, 519211], "n_relevant": 10}
+{"query_id": "A-test-0739", "row_id": 106189, "book_id": "25982491", "work_id": "45893970", "relevant_row_ids": [240065, 343012, 492658, 490237, 252305, 263322, 218436, 304321, 447150, 477198], "n_relevant": 10}
+{"query_id": "A-test-0740", "row_id": 54615, "book_id": "9491671", "work_id": "14377128", "relevant_row_ids": [342357, 108221, 439571, 227380], "n_relevant": 4}
+{"query_id": "A-test-0741", "row_id": 23623, "book_id": "1058225", "work_id": "1044798", "relevant_row_ids": [368058, 165819, 218965, 509425, 293734, 394075, 493391, 196282, 110972, 490010, 66609], "n_relevant": 11}
+{"query_id": "A-test-0742", "row_id": 71951, "book_id": "384298", "work_id": "374040", "relevant_row_ids": [21041, 120896, 137603, 69938, 59638, 324895, 183565, 82363, 323905], "n_relevant": 9}
+{"query_id": "A-test-0743", "row_id": 143640, "book_id": "23017851", "work_id": "42587413", "relevant_row_ids": [420229, 184237, 339501, 439560, 191212, 185217, 239236, 113961, 265327, 371707], "n_relevant": 10}
+{"query_id": "A-test-0744", "row_id": 249686, "book_id": "530239", "work_id": "517871", "relevant_row_ids": [4553, 231260, 463076, 47998, 126357, 445054, 15514, 216866], "n_relevant": 8}
+{"query_id": "A-test-0745", "row_id": 132558, "book_id": "54327", "work_id": "1897989", "relevant_row_ids": [11580, 422940, 352727, 333091, 93527, 360620, 247825], "n_relevant": 7}
+{"query_id": "A-test-0746", "row_id": 285866, "book_id": "17332664", "work_id": "24044681", "relevant_row_ids": [218784, 316060, 404285, 240751, 465456], "n_relevant": 5}
+{"query_id": "A-test-0747", "row_id": 162124, "book_id": "19161886", "work_id": "239051", "relevant_row_ids": [427390, 484617], "n_relevant": 2}
+{"query_id": "A-test-0748", "row_id": 54994, "book_id": "18932373", "work_id": "26939651", "relevant_row_ids": [362269, 216525, 256446, 81269, 215033, 226419], "n_relevant": 6}
+{"query_id": "A-test-0749", "row_id": 84238, "book_id": "16102982", "work_id": "21914008", "relevant_row_ids": [492813, 313841, 91252, 120786, 483713, 511353, 198541, 266742, 378637], "n_relevant": 9}
+{"query_id": "A-test-0750", "row_id": 381562, "book_id": "9067169", "work_id": "2093216", "relevant_row_ids": [371567, 307324, 427280, 219810, 168857, 66126, 473856], "n_relevant": 7}
+{"query_id": "A-test-0751", "row_id": 102483, "book_id": "8553945", "work_id": "13422123", "relevant_row_ids": [467186, 267550, 500013, 123368, 83477], "n_relevant": 5}
+{"query_id": "A-test-0752", "row_id": 223870, "book_id": "20893498", "work_id": "40236456", "relevant_row_ids": [111960, 129464, 454887, 482278, 481145, 448686, 489327, 99638, 483797, 323726], "n_relevant": 10}
+{"query_id": "A-test-0753", "row_id": 149160, "book_id": "25681105", "work_id": "45459270", "relevant_row_ids": [101570, 402069, 270023, 154995, 404229, 399759], "n_relevant": 6}
+{"query_id": "A-test-0754", "row_id": 36546, "book_id": "19286607", "work_id": "27334806", "relevant_row_ids": [79527, 519235, 494697, 518016, 172619, 473348, 404066, 72472], "n_relevant": 8}
+{"query_id": "A-test-0755", "row_id": 37897, "book_id": "759420", "work_id": "745526", "relevant_row_ids": [108713, 513265, 480361, 68186, 352077, 426526, 117728], "n_relevant": 7}
+{"query_id": "A-test-0756", "row_id": 36771, "book_id": "691728", "work_id": "678069", "relevant_row_ids": [395030, 122025, 287621, 236025, 507645], "n_relevant": 5}
+{"query_id": "A-test-0757", "row_id": 317805, "book_id": "915554", "work_id": "2056682", "relevant_row_ids": [41123, 44409, 3178], "n_relevant": 3}
+{"query_id": "A-test-0758", "row_id": 116638, "book_id": "826056", "work_id": "2511083", "relevant_row_ids": [299891, 312450, 290180, 135607, 507564, 410335, 16992, 470154], "n_relevant": 8}
+{"query_id": "A-test-0759", "row_id": 295486, "book_id": "48055", "work_id": "47026", "relevant_row_ids": [290464], "n_relevant": 1}
+{"query_id": "A-test-0760", "row_id": 223516, "book_id": "24883390", "work_id": "44531723", "relevant_row_ids": [212184, 395391, 150008, 501392, 466927, 474392, 404167, 251, 314433, 249770, 248006], "n_relevant": 11}
+{"query_id": "A-test-0761", "row_id": 384597, "book_id": "13581875", "work_id": "19167435", "relevant_row_ids": [347720, 194936, 381900, 5091, 395489, 180579, 165558], "n_relevant": 7}
+{"query_id": "A-test-0762", "row_id": 298040, "book_id": "6390542", "work_id": "6578949", "relevant_row_ids": [464125, 52394, 363084, 194590], "n_relevant": 4}
+{"query_id": "A-test-0763", "row_id": 162438, "book_id": "18775589", "work_id": "26680847", "relevant_row_ids": [113588, 125398, 287219, 409479, 152430, 238364], "n_relevant": 6}
+{"query_id": "A-test-0764", "row_id": 494203, "book_id": "2301938", "work_id": "2308344", "relevant_row_ids": [47803, 330689, 203840, 158974, 90897, 138715, 182476, 300273, 334075], "n_relevant": 9}
+{"query_id": "A-test-0765", "row_id": 214242, "book_id": "18079652", "work_id": "25386944", "relevant_row_ids": [186226, 375922, 71498, 330300, 200683, 461431, 141824, 283961, 373541, 494381, 63379], "n_relevant": 11}
+{"query_id": "A-test-0766", "row_id": 426944, "book_id": "25172172", "work_id": "44877434", "relevant_row_ids": [379557, 475217, 284424, 442615, 349203, 137922, 504363], "n_relevant": 7}
+{"query_id": "A-test-0767", "row_id": 393113, "book_id": "17381611", "work_id": "922007", "relevant_row_ids": [348451, 385168, 464682, 72133, 457439, 66044, 384004, 515893, 19734, 72806], "n_relevant": 10}
+{"query_id": "A-test-0768", "row_id": 252745, "book_id": "26820678", "work_id": "46849172", "relevant_row_ids": [403601, 221757, 331730, 280441, 229889, 279026, 296730, 298885, 369321], "n_relevant": 9}
+{"query_id": "A-test-0769", "row_id": 147344, "book_id": "6392455", "work_id": "6580929", "relevant_row_ids": [504197, 189493, 301035, 151029, 395687, 369918], "n_relevant": 6}
+{"query_id": "A-test-0770", "row_id": 493391, "book_id": "706106", "work_id": "692386", "relevant_row_ids": [196282, 293734, 249742, 43920, 436166, 498544, 362676, 120291, 230022], "n_relevant": 9}
+{"query_id": "A-test-0771", "row_id": 419937, "book_id": "17657646", "work_id": "24601765", "relevant_row_ids": [251378, 102380, 131520, 118761, 328223, 335543, 182197, 243804, 167585], "n_relevant": 9}
+{"query_id": "A-test-0772", "row_id": 149411, "book_id": "28821568", "work_id": "49039380", "relevant_row_ids": [63326, 134016, 201764, 211782, 365769], "n_relevant": 5}
+{"query_id": "A-test-0773", "row_id": 149191, "book_id": "7114856", "work_id": "6937668", "relevant_row_ids": [27361, 137814, 23041, 501951, 375154], "n_relevant": 5}
+{"query_id": "A-test-0774", "row_id": 193287, "book_id": "257423", "work_id": "2466674", "relevant_row_ids": [175842, 318837, 136421, 371626, 360283, 349617, 259931, 344701, 66232], "n_relevant": 9}
+{"query_id": "A-test-0775", "row_id": 343126, "book_id": "7683226", "work_id": "10329954", "relevant_row_ids": [403544, 86241, 423020, 460260, 166634], "n_relevant": 5}
+{"query_id": "A-test-0776", "row_id": 277294, "book_id": "23322676", "work_id": "42821298", "relevant_row_ids": [491929, 28927, 83711, 194042, 253524, 256102, 22114], "n_relevant": 7}
+{"query_id": "A-test-0777", "row_id": 232043, "book_id": "4836123", "work_id": "4901331", "relevant_row_ids": [980, 486327, 316035, 382329], "n_relevant": 4}
+{"query_id": "A-test-0778", "row_id": 240124, "book_id": "13385269", "work_id": "18615679", "relevant_row_ids": [163470, 272152, 413772, 60741, 407513, 33496, 297041, 356037, 24618, 324955, 71696], "n_relevant": 11}
+{"query_id": "A-test-0779", "row_id": 181777, "book_id": "9413697", "work_id": "14297807", "relevant_row_ids": [157536, 448819, 333065, 94821, 451296, 316921, 336386, 367933, 190477, 396038, 320979], "n_relevant": 11}
+{"query_id": "A-test-0780", "row_id": 119181, "book_id": "17444992", "work_id": "24322690", "relevant_row_ids": [388891, 463992, 316060, 246554, 284477, 270004, 439446, 429155, 303180, 51998, 280763], "n_relevant": 11}
+{"query_id": "A-test-0781", "row_id": 282275, "book_id": "360163", "work_id": "350279", "relevant_row_ids": [412173, 306809, 95332, 251745, 415486, 353453, 503406, 253614, 242951, 342386], "n_relevant": 10}
+{"query_id": "A-test-0782", "row_id": 474097, "book_id": "22237170", "work_id": "41610685", "relevant_row_ids": [25175, 228399, 480038, 145692, 62207, 310723, 366495], "n_relevant": 7}
+{"query_id": "A-test-0783", "row_id": 131378, "book_id": "22638284", "work_id": "41956338", "relevant_row_ids": [311796, 424339, 498325, 13504, 218946, 115282, 50094, 280881], "n_relevant": 8}
+{"query_id": "A-test-0784", "row_id": 284207, "book_id": "17304428", "work_id": "23962275", "relevant_row_ids": [470271, 247575, 422654, 327560, 441735, 131822, 375322, 382987], "n_relevant": 8}
+{"query_id": "A-test-0785", "row_id": 324315, "book_id": "20518335", "work_id": "21757751", "relevant_row_ids": [72568, 118172, 202609, 166146, 223983, 68583, 77912], "n_relevant": 7}
+{"query_id": "A-test-0786", "row_id": 495321, "book_id": "38628", "work_id": "38389", "relevant_row_ids": [323828, 145461, 387994, 217955, 445089, 324993, 48847, 374718, 17171], "n_relevant": 9}
+{"query_id": "A-test-0787", "row_id": 417666, "book_id": "13658", "work_id": "215093", "relevant_row_ids": [341895, 201416, 422377, 14440, 157677, 438931, 94964, 198483, 120745, 396712], "n_relevant": 10}
+{"query_id": "A-test-0788", "row_id": 298581, "book_id": "1028540", "work_id": "1014793", "relevant_row_ids": [303772, 192549, 107780, 373473, 192769, 37621, 293908, 35267, 179374, 8598], "n_relevant": 10}
+{"query_id": "A-test-0789", "row_id": 304459, "book_id": "25701594", "work_id": "45533457", "relevant_row_ids": [61850, 36021, 239574, 107202, 517297, 469861, 68127, 422877, 73662, 244903, 76095], "n_relevant": 11}
+{"query_id": "A-test-0790", "row_id": 338421, "book_id": "18498376", "work_id": "26186330", "relevant_row_ids": [285125, 484550, 519320, 174644, 248130, 22515, 447278, 288831, 71684], "n_relevant": 9}
+{"query_id": "A-test-0791", "row_id": 77961, "book_id": "723118", "work_id": "709351", "relevant_row_ids": [156497], "n_relevant": 1}
+{"query_id": "A-test-0792", "row_id": 10852, "book_id": "22712708", "work_id": "42238210", "relevant_row_ids": [185923, 150337, 105083, 174727, 345457, 37100, 472675], "n_relevant": 7}
+{"query_id": "A-test-0793", "row_id": 273549, "book_id": "2042764", "work_id": "1715242", "relevant_row_ids": [268186, 379272, 192582, 36786, 145641, 240814, 21282, 499924, 230187], "n_relevant": 9}
+{"query_id": "A-test-0794", "row_id": 102036, "book_id": "18751091", "work_id": "21433429", "relevant_row_ids": [37617, 246490, 2989, 298928, 410062, 141721, 186772, 94470], "n_relevant": 8}
+{"query_id": "A-test-0795", "row_id": 432612, "book_id": "19342348", "work_id": "3139537", "relevant_row_ids": [78102, 275330, 66126, 435046, 82263, 475768, 507922], "n_relevant": 7}
+{"query_id": "A-test-0796", "row_id": 155588, "book_id": "24111006", "work_id": "761333", "relevant_row_ids": [433809, 214393, 218239, 345918, 341404, 442704, 227450, 462869], "n_relevant": 8}
+{"query_id": "A-test-0797", "row_id": 180264, "book_id": "1587751", "work_id": "1580695", "relevant_row_ids": [503067, 479286, 240842, 400368, 7012, 19942, 328196, 193157, 233720], "n_relevant": 9}
+{"query_id": "A-test-0798", "row_id": 33928, "book_id": "30270591", "work_id": "50747596", "relevant_row_ids": [79977, 289581, 376897, 134391, 414501, 292226, 126723, 507396, 39877], "n_relevant": 9}
+{"query_id": "A-test-0799", "row_id": 514352, "book_id": "2752371", "work_id": "2778070", "relevant_row_ids": [314789, 278533, 485886, 43499, 366996, 11748], "n_relevant": 6}
+{"query_id": "A-test-0800", "row_id": 35458, "book_id": "8535443", "work_id": "13402776", "relevant_row_ids": [30327, 242135, 145639, 81848, 323575, 245377, 310285, 346424, 331414, 499442], "n_relevant": 10}
+{"query_id": "A-test-0801", "row_id": 510388, "book_id": "28009807", "work_id": "48017880", "relevant_row_ids": [352372, 397994, 267275, 137002, 516116, 229423], "n_relevant": 6}
+{"query_id": "A-test-0802", "row_id": 29474, "book_id": "10553047", "work_id": "15459710", "relevant_row_ids": [392248, 202364, 257289, 148159, 302840, 269326, 227098, 301065, 175222], "n_relevant": 9}
+{"query_id": "A-test-0803", "row_id": 285349, "book_id": "7164398", "work_id": "2046156", "relevant_row_ids": [331936, 65689], "n_relevant": 2}
+{"query_id": "A-test-0804", "row_id": 142927, "book_id": "6361871", "work_id": "6548987", "relevant_row_ids": [143439, 274268, 213384, 390557, 434809, 7189, 187989, 138673, 150224, 483100, 234520], "n_relevant": 11}
+{"query_id": "A-test-0805", "row_id": 66533, "book_id": "133496", "work_id": "848074", "relevant_row_ids": [386888, 246507, 94522, 186421, 472526, 385921, 131019], "n_relevant": 7}
+{"query_id": "A-test-0806", "row_id": 341890, "book_id": "19487669", "work_id": "27572053", "relevant_row_ids": [294692, 198741, 216135, 454028, 319260, 147394, 257220, 32839, 328860, 448905, 39986], "n_relevant": 11}
+{"query_id": "A-test-0807", "row_id": 272447, "book_id": "23218446", "work_id": "42760796", "relevant_row_ids": [519665, 204847, 504782, 20167], "n_relevant": 4}
+{"query_id": "A-test-0808", "row_id": 446613, "book_id": "6224430", "work_id": "1510140", "relevant_row_ids": [484406, 53256, 255902, 94702, 183598, 293919, 190707, 234558, 411476, 240927, 85859, 243429, 302903], "n_relevant": 13}
+{"query_id": "A-test-0809", "row_id": 373201, "book_id": "6876270", "work_id": "7093124", "relevant_row_ids": [268044, 222695, 505416, 30176, 515474, 507123, 95085], "n_relevant": 7}
+{"query_id": "A-test-0810", "row_id": 251281, "book_id": "18001949", "work_id": "21856276", "relevant_row_ids": [77434, 422142, 95283, 249351, 250837, 250039, 232269, 412], "n_relevant": 8}
+{"query_id": "A-test-0811", "row_id": 222380, "book_id": "26452008", "work_id": "46636948", "relevant_row_ids": [76670, 39830, 250419, 371459, 159822, 146429, 489657, 347720, 370791, 379570, 60587], "n_relevant": 11}
+{"query_id": "A-test-0812", "row_id": 67449, "book_id": "24612004", "work_id": "44223102", "relevant_row_ids": [102611, 166687, 97751, 173288, 510310, 2276, 258625, 115432], "n_relevant": 8}
+{"query_id": "A-test-0813", "row_id": 230459, "book_id": "19165723", "work_id": "27206449", "relevant_row_ids": [57137, 203706], "n_relevant": 2}
+{"query_id": "A-test-0814", "row_id": 351831, "book_id": "1123612", "work_id": "1110706", "relevant_row_ids": [246073, 256905, 377953, 131604, 266360, 10073, 235969, 320070], "n_relevant": 8}
+{"query_id": "A-test-0815", "row_id": 345890, "book_id": "13800001", "work_id": "19434367", "relevant_row_ids": [275613, 3283, 175205, 394781, 450274, 186191, 221030, 434519, 325714, 391091, 339680, 421130], "n_relevant": 12}
+{"query_id": "A-test-0816", "row_id": 250524, "book_id": "23530173", "work_id": "43132729", "relevant_row_ids": [496739, 432597, 143175, 288277, 154598, 177403, 396727, 17477, 149789, 217089, 454270, 456776], "n_relevant": 12}
+{"query_id": "A-test-0817", "row_id": 138425, "book_id": "22571765", "work_id": "42038199", "relevant_row_ids": [448147, 79139, 61144, 285165, 245547, 42226, 145373, 232117, 288345, 151172], "n_relevant": 10}
+{"query_id": "A-test-0818", "row_id": 496136, "book_id": "17070561", "work_id": "23420211", "relevant_row_ids": [328793, 363246, 132982, 498894, 12900, 182306, 107585, 370650, 301814], "n_relevant": 9}
+{"query_id": "A-test-0819", "row_id": 500997, "book_id": "12148528", "work_id": "17119084", "relevant_row_ids": [242318, 391795, 330569, 51910, 113259, 155929, 158140], "n_relevant": 7}
+{"query_id": "A-test-0820", "row_id": 428929, "book_id": "25937832", "work_id": "45835134", "relevant_row_ids": [355251, 325325, 247316, 41469, 154967, 263071, 367700, 440236], "n_relevant": 8}
+{"query_id": "A-test-0821", "row_id": 443860, "book_id": "16058188", "work_id": "21844444", "relevant_row_ids": [214437, 350716, 163331, 216075, 219627, 157556, 438509, 313307, 456460], "n_relevant": 9}
+{"query_id": "A-test-0822", "row_id": 230917, "book_id": "256270", "work_id": "2243803", "relevant_row_ids": [198227, 13240, 90074, 140756, 35590, 363585, 8075], "n_relevant": 7}
+{"query_id": "A-test-0823", "row_id": 49682, "book_id": "7265064", "work_id": "283255", "relevant_row_ids": [155488, 172566, 219742, 264074, 81806, 195442, 142285, 228099], "n_relevant": 8}
+{"query_id": "A-test-0824", "row_id": 519268, "book_id": "1278712", "work_id": "2076806", "relevant_row_ids": [301279, 109456, 121253, 293942, 38729, 174680, 188547, 228544, 363175, 346473, 479552], "n_relevant": 11}
+{"query_id": "A-test-0825", "row_id": 115251, "book_id": "117577", "work_id": "113202", "relevant_row_ids": [229012, 519909, 121716], "n_relevant": 3}
+{"query_id": "A-test-0826", "row_id": 312886, "book_id": "6666615", "work_id": "63941", "relevant_row_ids": [213597, 355632, 416769, 514732, 243250, 84163], "n_relevant": 6}
+{"query_id": "A-test-0827", "row_id": 464177, "book_id": "10387698", "work_id": "15291411", "relevant_row_ids": [423392, 496423, 230020, 387630, 198240], "n_relevant": 5}
+{"query_id": "A-test-0828", "row_id": 14200, "book_id": "35124100", "work_id": "50616512", "relevant_row_ids": [236652, 282950, 34666, 312688, 165636, 159716, 172124], "n_relevant": 7}
+{"query_id": "A-test-0829", "row_id": 436709, "book_id": "452766", "work_id": "441376", "relevant_row_ids": [220574, 5705, 355803, 507645, 147925], "n_relevant": 5}
+{"query_id": "A-test-0830", "row_id": 74772, "book_id": "16066916", "work_id": "21858303", "relevant_row_ids": [418888, 416863, 268358, 435083, 369116, 362527], "n_relevant": 6}
+{"query_id": "A-test-0831", "row_id": 221108, "book_id": "18667921", "work_id": "26493584", "relevant_row_ids": [152188, 272387, 232166, 288971, 210684, 450012, 407089, 365597], "n_relevant": 8}
+{"query_id": "A-test-0832", "row_id": 381566, "book_id": "5999817", "work_id": "6174655", "relevant_row_ids": [132168, 242453, 488610, 81288, 368292, 148863, 466907, 454725, 106424, 418027], "n_relevant": 10}
+{"query_id": "A-test-0833", "row_id": 43163, "book_id": "7571469", "work_id": "9917837", "relevant_row_ids": [233507, 470971, 65750, 188398, 419768, 249487, 168795, 273129, 52903], "n_relevant": 9}
+{"query_id": "A-test-0834", "row_id": 265213, "book_id": "26043400", "work_id": "45972684", "relevant_row_ids": [73142, 196965, 18211, 177375, 464744, 289805, 476259, 327560], "n_relevant": 8}
+{"query_id": "A-test-0835", "row_id": 289286, "book_id": "15846982", "work_id": "21591434", "relevant_row_ids": [278849, 264877, 99430, 243099, 428601, 22760, 480888, 354829], "n_relevant": 8}
+{"query_id": "A-test-0836", "row_id": 204774, "book_id": "25509873", "work_id": "45902707", "relevant_row_ids": [327518, 331534, 478684, 49746, 87163, 126567, 182290], "n_relevant": 7}
+{"query_id": "A-test-0837", "row_id": 460421, "book_id": "16045005", "work_id": "21823219", "relevant_row_ids": [479413, 176000, 56828, 64181, 26084, 430777, 355503, 132289, 115036], "n_relevant": 9}
+{"query_id": "A-test-0838", "row_id": 111485, "book_id": "7741884", "work_id": "10553339", "relevant_row_ids": [356247, 310146, 275176, 370177, 270578, 493731, 70418, 114939, 314239], "n_relevant": 9}
+{"query_id": "A-test-0839", "row_id": 169040, "book_id": "22077045", "work_id": "26334806", "relevant_row_ids": [347369, 139224, 286901, 117458, 458976, 391049, 454702], "n_relevant": 7}
+{"query_id": "A-test-0840", "row_id": 391889, "book_id": "16098313", "work_id": "21567643", "relevant_row_ids": [322996, 67611, 200430, 311611, 514485, 17125, 498805], "n_relevant": 7}
+{"query_id": "A-test-0841", "row_id": 68911, "book_id": "520876", "work_id": "1432207", "relevant_row_ids": [455665, 21213, 379914, 170520, 496545, 324651, 238336, 405698, 50238, 420495, 503249, 366263], "n_relevant": 12}
+{"query_id": "A-test-0842", "row_id": 344158, "book_id": "3208595", "work_id": "3242121", "relevant_row_ids": [295133, 338980, 289888, 2902, 425437, 284898, 160567, 288098, 285337], "n_relevant": 9}
+{"query_id": "A-test-0843", "row_id": 27957, "book_id": "11806305", "work_id": "16759685", "relevant_row_ids": [250942, 111677, 126910, 352413, 247510], "n_relevant": 5}
+{"query_id": "A-test-0844", "row_id": 58146, "book_id": "6234879", "work_id": "6417547", "relevant_row_ids": [127398, 326500, 137032, 358398, 121514], "n_relevant": 5}
+{"query_id": "A-test-0845", "row_id": 369070, "book_id": "6607893", "work_id": "44474808", "relevant_row_ids": [110497, 294700, 479772], "n_relevant": 3}
+{"query_id": "A-test-0846", "row_id": 361638, "book_id": "17969527", "work_id": "25188015", "relevant_row_ids": [312292, 289743, 494797, 503050, 476789, 348579, 180311, 444549, 227602], "n_relevant": 9}
+{"query_id": "A-test-0847", "row_id": 159545, "book_id": "19223339", "work_id": "2013063", "relevant_row_ids": [470517, 221636, 131501, 476720, 349372, 36174, 128692, 110548, 362867, 401090, 223176], "n_relevant": 11}
+{"query_id": "A-test-0848", "row_id": 232756, "book_id": "18145122", "work_id": "24169694", "relevant_row_ids": [452099, 178880, 375082, 376387, 400451, 425552, 157846, 83022], "n_relevant": 8}
+{"query_id": "A-test-0849", "row_id": 261173, "book_id": "777342", "work_id": "763371", "relevant_row_ids": [206724, 350215, 27147], "n_relevant": 3}
+{"query_id": "A-test-0850", "row_id": 119046, "book_id": "21535619", "work_id": "40117793", "relevant_row_ids": [229066, 287100, 249113, 256855, 319648, 140419, 308956, 464101, 175404, 185512, 99658], "n_relevant": 11}
+{"query_id": "A-test-0851", "row_id": 126218, "book_id": "2595", "work_id": "6558", "relevant_row_ids": [280630, 502237], "n_relevant": 2}
+{"query_id": "A-test-0852", "row_id": 485636, "book_id": "1806456", "work_id": "1805731", "relevant_row_ids": [187498, 211835, 363191, 492455, 316017, 317379, 134285, 322868, 475005, 337766, 86173, 131181], "n_relevant": 12}
+{"query_id": "A-test-0853", "row_id": 208506, "book_id": "18708636", "work_id": "26564857", "relevant_row_ids": [221778, 231761, 295371, 246490, 167711, 311967, 154948, 40682, 433364], "n_relevant": 9}
+{"query_id": "A-test-0854", "row_id": 144053, "book_id": "37276", "work_id": "1225470", "relevant_row_ids": [188890, 382312, 182503, 432363, 453154, 345465, 369955], "n_relevant": 7}
+{"query_id": "A-test-0855", "row_id": 328352, "book_id": "11867903", "work_id": "16825066", "relevant_row_ids": [22694, 165263, 80529, 381167, 396753, 89541, 384945, 474870, 217775, 28008, 293952], "n_relevant": 11}
+{"query_id": "A-test-0856", "row_id": 304573, "book_id": "277630", "work_id": "269255", "relevant_row_ids": [259574, 213562, 258860, 106048, 176541, 450491, 363656, 290425, 421201, 344458], "n_relevant": 10}
+{"query_id": "A-test-0857", "row_id": 74089, "book_id": "110097", "work_id": "3437288", "relevant_row_ids": [389625, 95682, 235825, 222596, 289888, 179479, 162315, 333397, 321795], "n_relevant": 9}
+{"query_id": "A-test-0858", "row_id": 383728, "book_id": "15788763", "work_id": "16358418", "relevant_row_ids": [280445, 328921, 128623, 154492, 221745], "n_relevant": 5}
+{"query_id": "A-test-0859", "row_id": 225753, "book_id": "208175", "work_id": "201497", "relevant_row_ids": [123619, 324436, 357560, 274554, 324149, 436140, 93314, 160728], "n_relevant": 8}
+{"query_id": "A-test-0860", "row_id": 500159, "book_id": "10917483", "work_id": "15833855", "relevant_row_ids": [406816, 431864, 90595, 147641, 172478, 352099, 265242, 122912, 180433, 499240], "n_relevant": 10}
+{"query_id": "A-test-0861", "row_id": 292986, "book_id": "2602371", "work_id": "2627011", "relevant_row_ids": [496159, 487259, 318900, 165407, 249599, 78347, 153402], "n_relevant": 7}
+{"query_id": "A-test-0862", "row_id": 318860, "book_id": "16165153", "work_id": "22009085", "relevant_row_ids": [199091, 245525, 461133, 151734, 179586, 336395, 211930, 378148, 128446, 419405, 334778], "n_relevant": 11}
+{"query_id": "A-test-0863", "row_id": 203510, "book_id": "419657", "work_id": "408800", "relevant_row_ids": [332347, 447460, 280601, 224250, 273543, 122078], "n_relevant": 6}
+{"query_id": "A-test-0864", "row_id": 13291, "book_id": "736591", "work_id": "11339302", "relevant_row_ids": [152266, 297648, 198649, 119288, 369861, 186005, 475058, 412576], "n_relevant": 8}
+{"query_id": "A-test-0865", "row_id": 371713, "book_id": "25170253", "work_id": "49916270", "relevant_row_ids": [391859, 81199, 493233, 38544, 255071, 64390, 89541, 351494, 293732, 441047], "n_relevant": 10}
+{"query_id": "A-test-0866", "row_id": 74649, "book_id": "8648243", "work_id": "13467546", "relevant_row_ids": [167096, 334468, 361904, 262720, 163734, 482391, 517007, 390434], "n_relevant": 8}
+{"query_id": "A-test-0867", "row_id": 47335, "book_id": "532251", "work_id": "682090", "relevant_row_ids": [464408, 411921, 334020, 192566, 496927, 319052, 487297], "n_relevant": 7}
+{"query_id": "A-test-0868", "row_id": 339353, "book_id": "253192", "work_id": "245353", "relevant_row_ids": [133357, 27462, 347312], "n_relevant": 3}
+{"query_id": "A-test-0869", "row_id": 287227, "book_id": "17067044", "work_id": "23407131", "relevant_row_ids": [391363, 85490, 242371, 401963, 255075, 162003, 86028, 265661, 366980, 290325], "n_relevant": 10}
+{"query_id": "A-test-0870", "row_id": 101625, "book_id": "32954851", "work_id": "1370786", "relevant_row_ids": [251194, 103171, 2062, 310923], "n_relevant": 4}
+{"query_id": "A-test-0871", "row_id": 145213, "book_id": "23014539", "work_id": "42580688", "relevant_row_ids": [297271, 285526, 515533, 22542, 379949, 169234, 258321, 447418], "n_relevant": 8}
+{"query_id": "A-test-0872", "row_id": 475709, "book_id": "2441475", "work_id": "2448669", "relevant_row_ids": [391231, 113741, 39193, 484844, 488181, 236557, 70819, 496974, 59480, 453187, 394054, 271797], "n_relevant": 12}
+{"query_id": "A-test-0873", "row_id": 177955, "book_id": "25611831", "work_id": "45422935", "relevant_row_ids": [344959, 457085, 350355, 105337, 509781, 130335, 152680, 81587, 54563], "n_relevant": 9}
+{"query_id": "A-test-0874", "row_id": 85335, "book_id": "17222412", "work_id": "23722495", "relevant_row_ids": [65204, 7925, 506014, 118744, 34165, 65983, 473190], "n_relevant": 7}
+{"query_id": "A-test-0875", "row_id": 477683, "book_id": "7933337", "work_id": "11284471", "relevant_row_ids": [136133, 410719, 391297, 458598, 422809, 113332, 417182, 410249, 466154, 277805, 393737], "n_relevant": 11}
+{"query_id": "A-test-0876", "row_id": 470604, "book_id": "21846593", "work_id": "41117321", "relevant_row_ids": [104942, 288941, 336981, 473737, 85880, 453867, 239449, 4057], "n_relevant": 8}
+{"query_id": "A-test-0877", "row_id": 230824, "book_id": "1419260", "work_id": "104972", "relevant_row_ids": [449696, 339413, 382319, 344859, 185029, 475112, 100245, 7989], "n_relevant": 8}
+{"query_id": "A-test-0878", "row_id": 136112, "book_id": "25869352", "work_id": "45518377", "relevant_row_ids": [333133, 463690, 198820, 90843, 94044, 424276, 491302, 45661], "n_relevant": 8}
+{"query_id": "A-test-0879", "row_id": 219337, "book_id": "5669177", "work_id": "5840721", "relevant_row_ids": [351369, 490951, 233375, 502015, 151001, 263055, 50429], "n_relevant": 7}
+{"query_id": "A-test-0880", "row_id": 60880, "book_id": "23477231", "work_id": "45841152", "relevant_row_ids": [423359, 503737, 283404, 376019, 296232, 136273, 468090, 486010, 113307], "n_relevant": 9}
+{"query_id": "A-test-0881", "row_id": 389391, "book_id": "3282", "work_id": "7126", "relevant_row_ids": [107670, 241900, 459496, 309018, 224201, 178927, 517947, 402918], "n_relevant": 8}
+{"query_id": "A-test-0882", "row_id": 508805, "book_id": "75355", "work_id": "72893", "relevant_row_ids": [7523, 462142, 345123, 94728, 1008, 271, 519273], "n_relevant": 7}
+{"query_id": "A-test-0883", "row_id": 58851, "book_id": "752886", "work_id": "1424648", "relevant_row_ids": [11469, 208883, 120299, 14315, 137896, 424779, 513734, 453044], "n_relevant": 8}
+{"query_id": "A-test-0884", "row_id": 281368, "book_id": "1161648", "work_id": "1149268", "relevant_row_ids": [294119, 422009, 464985, 14089, 401723, 364480, 128189, 171269, 256638], "n_relevant": 9}
+{"query_id": "A-test-0885", "row_id": 127005, "book_id": "1184764", "work_id": "1172716", "relevant_row_ids": [287599, 248087, 27065, 490293, 469586, 158939], "n_relevant": 6}
+{"query_id": "A-test-0886", "row_id": 129250, "book_id": "20370530", "work_id": "28665909", "relevant_row_ids": [7164, 360722, 152522, 205322, 187858, 430289, 400441, 130371, 350260], "n_relevant": 9}
+{"query_id": "A-test-0887", "row_id": 378380, "book_id": "5600846", "work_id": "5772204", "relevant_row_ids": [452522, 491291, 482315, 37579, 243625, 138802], "n_relevant": 6}
+{"query_id": "A-test-0888", "row_id": 318479, "book_id": "9569670", "work_id": "15771127", "relevant_row_ids": [254891, 6981, 295422, 287990], "n_relevant": 4}
+{"query_id": "A-test-0889", "row_id": 385072, "book_id": "13119263", "work_id": "18294321", "relevant_row_ids": [284072, 230035, 111291, 230108, 180353, 32625, 199269, 398975, 453785, 252890, 25850], "n_relevant": 11}
+{"query_id": "A-test-0890", "row_id": 239911, "book_id": "22386978", "work_id": "25431510", "relevant_row_ids": [469649, 319715, 121844, 290714, 87835, 368119], "n_relevant": 6}
+{"query_id": "A-test-0891", "row_id": 368684, "book_id": "27281109", "work_id": "76682", "relevant_row_ids": [190945, 15986, 307297, 430686, 282385, 274, 123647, 276808, 91805, 166998], "n_relevant": 10}
+{"query_id": "A-test-0892", "row_id": 329469, "book_id": "25103522", "work_id": "44795665", "relevant_row_ids": [185402, 162372, 141999, 473697, 163893, 90306, 352027, 92706], "n_relevant": 8}
+{"query_id": "A-test-0893", "row_id": 119500, "book_id": "393725", "work_id": "383284", "relevant_row_ids": [170915, 441861, 252561, 158183, 67755, 171126, 92485, 190904, 249988, 204605], "n_relevant": 10}
+{"query_id": "A-test-0894", "row_id": 333747, "book_id": "22336924", "work_id": "41735425", "relevant_row_ids": [461238, 517185, 459584, 4579, 27829, 77798, 406534, 451756, 302670], "n_relevant": 9}
+{"query_id": "A-test-0895", "row_id": 377951, "book_id": "8484828", "work_id": "25961744", "relevant_row_ids": [95933, 117453, 235002, 229376, 345497], "n_relevant": 5}
+{"query_id": "A-test-0896", "row_id": 408543, "book_id": "53482", "work_id": "52158", "relevant_row_ids": [72259, 19071, 195015, 218947], "n_relevant": 4}
+{"query_id": "A-test-0897", "row_id": 132892, "book_id": "2363311", "work_id": "2370078", "relevant_row_ids": [167080, 266167, 222780, 494981, 394904, 259956], "n_relevant": 6}
+{"query_id": "A-test-0898", "row_id": 244348, "book_id": "18297139", "work_id": "25780992", "relevant_row_ids": [451756, 469424, 348689, 62261], "n_relevant": 4}
+{"query_id": "A-test-0899", "row_id": 254371, "book_id": "52771", "work_id": "51470", "relevant_row_ids": [286315, 508616, 423162, 443299, 462130, 68944, 43946], "n_relevant": 7}
+{"query_id": "A-test-0900", "row_id": 329338, "book_id": "811627", "work_id": "797565", "relevant_row_ids": [302954, 94675, 32769, 340377, 393010, 350569, 21772, 146778, 1817], "n_relevant": 9}
+{"query_id": "A-test-0901", "row_id": 286520, "book_id": "17351332", "work_id": "24093463", "relevant_row_ids": [501933, 175404, 64091, 347168, 22507, 48480, 185512, 190229, 330964, 465023], "n_relevant": 10}
+{"query_id": "A-test-0902", "row_id": 219068, "book_id": "22219679", "work_id": "49475329", "relevant_row_ids": [379236, 135403, 436284, 295340, 136667, 76527], "n_relevant": 6}
+{"query_id": "A-test-0903", "row_id": 513335, "book_id": "35621572", "work_id": "49023845", "relevant_row_ids": [194260, 49524, 207193, 148269, 357364, 220780, 74796, 494291], "n_relevant": 8}
+{"query_id": "A-test-0904", "row_id": 433756, "book_id": "22035212", "work_id": "41356420", "relevant_row_ids": [180080, 256461, 61495, 409855, 404527, 48126, 130233, 177305, 494492, 120018, 490537, 392481, 238979, 248523], "n_relevant": 14}
+{"query_id": "A-test-0905", "row_id": 48476, "book_id": "307237", "work_id": "485143", "relevant_row_ids": [334839, 147635, 369059, 388856, 176358, 159073, 334503, 323647], "n_relevant": 8}
+{"query_id": "A-test-0906", "row_id": 365878, "book_id": "22809783", "work_id": "42357997", "relevant_row_ids": [189187, 232150, 139955, 180272, 292930, 151623, 293155, 460948, 126762, 493997, 406934, 206323], "n_relevant": 12}
+{"query_id": "A-test-0907", "row_id": 477885, "book_id": "735389", "work_id": "721574", "relevant_row_ids": [123943, 357117, 209558, 352694, 195345, 396050, 354761, 232259, 255464], "n_relevant": 9}
+{"query_id": "A-test-0908", "row_id": 444812, "book_id": "1429190", "work_id": "243977", "relevant_row_ids": [360427, 181720, 182527, 65237, 479284, 209781, 300196], "n_relevant": 7}
+{"query_id": "A-test-0909", "row_id": 46568, "book_id": "534715", "work_id": "1236620", "relevant_row_ids": [338677, 144799, 55311, 451782, 227244, 135932, 184356, 439595, 416338], "n_relevant": 9}
+{"query_id": "A-test-0910", "row_id": 359611, "book_id": "18882614", "work_id": "26577884", "relevant_row_ids": [396720, 453363, 305208, 485140, 208907, 100201, 369225, 15718, 224261], "n_relevant": 9}
+{"query_id": "A-test-0911", "row_id": 357874, "book_id": "9803046", "work_id": "14693267", "relevant_row_ids": [200831], "n_relevant": 1}
+{"query_id": "A-test-0912", "row_id": 248205, "book_id": "1339655", "work_id": "1329226", "relevant_row_ids": [28173, 152360, 188904, 478806, 468051, 62360], "n_relevant": 6}
+{"query_id": "A-test-0913", "row_id": 85994, "book_id": "17045801", "work_id": "23364315", "relevant_row_ids": [239859, 418850, 505769, 314442, 108630, 339792, 93218, 501958, 418838, 436848, 479430], "n_relevant": 11}
+{"query_id": "A-test-0914", "row_id": 316505, "book_id": "25579750", "work_id": "45382125", "relevant_row_ids": [260949, 351745, 3024, 492651, 476908, 262519, 422265, 406945, 398572, 316193], "n_relevant": 10}
+{"query_id": "A-test-0915", "row_id": 261325, "book_id": "676555", "work_id": "35475", "relevant_row_ids": [318483, 381942, 196902, 71544, 211221, 317345, 230496, 56246, 134014], "n_relevant": 9}
+{"query_id": "A-test-0916", "row_id": 160333, "book_id": "16667645", "work_id": "21856154", "relevant_row_ids": [350380, 108689, 287590, 472694, 509500, 221959, 517097, 88350, 367650, 230452, 154404], "n_relevant": 11}
+{"query_id": "A-test-0917", "row_id": 115415, "book_id": "9346242", "work_id": "1175690", "relevant_row_ids": [331000, 334549, 229996], "n_relevant": 3}
+{"query_id": "A-test-0918", "row_id": 107690, "book_id": "10382855", "work_id": "15286411", "relevant_row_ids": [503554, 221092, 234478, 495387, 12959, 199698, 381125, 96060], "n_relevant": 8}
+{"query_id": "A-test-0919", "row_id": 319989, "book_id": "17880990", "work_id": "25041217", "relevant_row_ids": [138038, 93914, 187558, 416832, 192343, 302707, 479655, 498552, 464147, 202689, 321459], "n_relevant": 11}
+{"query_id": "A-test-0920", "row_id": 398524, "book_id": "8571876", "work_id": "1956785", "relevant_row_ids": [82639, 322461, 166996, 483910, 164467, 248038], "n_relevant": 6}
+{"query_id": "A-test-0921", "row_id": 121937, "book_id": "94678", "work_id": "91279", "relevant_row_ids": [280859, 326251, 411639, 457973, 269204, 124031, 194011, 35253, 4444, 117729], "n_relevant": 10}
+{"query_id": "A-test-0922", "row_id": 466916, "book_id": "21419627", "work_id": "40722482", "relevant_row_ids": [376933, 104922, 205576, 161823, 449627], "n_relevant": 5}
+{"query_id": "A-test-0923", "row_id": 87269, "book_id": "17902097", "work_id": "24922426", "relevant_row_ids": [449402, 368185, 439032, 239453, 436958, 496421, 1179, 57665, 37460], "n_relevant": 9}
+{"query_id": "A-test-0924", "row_id": 289804, "book_id": "8721563", "work_id": "13594491", "relevant_row_ids": [210862, 136477, 81940], "n_relevant": 3}
+{"query_id": "A-test-0925", "row_id": 382499, "book_id": "707604", "work_id": "693879", "relevant_row_ids": [340660, 264043, 33604], "n_relevant": 3}
+{"query_id": "A-test-0926", "row_id": 481866, "book_id": "1777549", "work_id": "1776223", "relevant_row_ids": [122518, 11178, 502921, 436053, 281789, 414058], "n_relevant": 6}
+{"query_id": "A-test-0927", "row_id": 384488, "book_id": "3430886", "work_id": "3471788", "relevant_row_ids": [100667, 261113, 352892], "n_relevant": 3}
+{"query_id": "A-test-0928", "row_id": 85061, "book_id": "620623", "work_id": "606997", "relevant_row_ids": [353338, 301204, 36180, 220476, 153135, 322893], "n_relevant": 6}
+{"query_id": "A-test-0929", "row_id": 338464, "book_id": "10090540", "work_id": "14159238", "relevant_row_ids": [434406, 27331, 196371, 215709, 349639, 239709, 228681], "n_relevant": 7}
+{"query_id": "A-test-0930", "row_id": 3442, "book_id": "16173979", "work_id": "22022954", "relevant_row_ids": [276087, 220647, 356681, 136740, 431878, 142856, 142249, 445901], "n_relevant": 8}
+{"query_id": "A-test-0931", "row_id": 162669, "book_id": "218678", "work_id": "618348", "relevant_row_ids": [407785, 383200, 130362, 474744, 353757, 328430], "n_relevant": 6}
+{"query_id": "A-test-0932", "row_id": 55981, "book_id": "16113442", "work_id": "21930004", "relevant_row_ids": [370497, 240932, 370295, 14741, 139758, 224860, 384689, 343423, 300875, 222882], "n_relevant": 10}
+{"query_id": "A-test-0933", "row_id": 134440, "book_id": "9194515", "work_id": "14074007", "relevant_row_ids": [339229, 162773, 196282, 394939, 46886], "n_relevant": 5}
+{"query_id": "A-test-0934", "row_id": 203183, "book_id": "1533625", "work_id": "1525722", "relevant_row_ids": [222609, 11178, 118255, 32815, 104354, 350799, 214738, 455385, 225584, 38072, 46153, 462615], "n_relevant": 12}
+{"query_id": "A-test-0935", "row_id": 31639, "book_id": "8652510", "work_id": "3040565", "relevant_row_ids": [218583, 183077, 168997], "n_relevant": 3}
+{"query_id": "A-test-0936", "row_id": 194395, "book_id": "8814336", "work_id": "13688634", "relevant_row_ids": [433652, 435628, 383962, 359603, 293797, 167626, 134950], "n_relevant": 7}
+{"query_id": "A-test-0937", "row_id": 427697, "book_id": "65876", "work_id": "63878", "relevant_row_ids": [413319, 292311, 136681, 355802], "n_relevant": 4}
+{"query_id": "A-test-0938", "row_id": 443416, "book_id": "1781517", "work_id": "1780343", "relevant_row_ids": [105138, 514345, 96900, 353261, 3469, 408738, 288640, 164885, 144341, 308369, 178523], "n_relevant": 11}
+{"query_id": "A-test-0939", "row_id": 23221, "book_id": "19404320", "work_id": "27476917", "relevant_row_ids": [294805, 13623], "n_relevant": 2}
+{"query_id": "A-test-0940", "row_id": 309843, "book_id": "1599728", "work_id": "634248", "relevant_row_ids": [179035, 344298, 235939, 151074, 494544, 347030], "n_relevant": 6}
+{"query_id": "A-test-0941", "row_id": 487615, "book_id": "23955200", "work_id": "43559088", "relevant_row_ids": [426378, 48019, 336763, 487836, 204941, 229816, 311627, 508554], "n_relevant": 8}
+{"query_id": "A-test-0942", "row_id": 495168, "book_id": "8253060", "work_id": "13100773", "relevant_row_ids": [294991, 51026, 119426, 8558, 209193, 478695, 343859], "n_relevant": 7}
+{"query_id": "A-test-0943", "row_id": 318283, "book_id": "10858527", "work_id": "15773462", "relevant_row_ids": [512395, 243978, 182363, 510959, 253231, 6378], "n_relevant": 6}
+{"query_id": "A-test-0944", "row_id": 128320, "book_id": "16368826", "work_id": "22529015", "relevant_row_ids": [474372, 57843, 390859, 103539, 345165, 490537, 54195, 264821, 362736, 149423, 405196], "n_relevant": 11}
+{"query_id": "A-test-0945", "row_id": 233584, "book_id": "17609113", "work_id": "24568526", "relevant_row_ids": [222428, 474440, 202521, 361289, 474259, 149862, 321093, 418332, 207870, 111632], "n_relevant": 10}
+{"query_id": "A-test-0946", "row_id": 59884, "book_id": "869609", "work_id": "854992", "relevant_row_ids": [3676, 241236, 4402, 225807, 227706, 33998, 210924, 381510, 18378], "n_relevant": 9}
+{"query_id": "A-test-0947", "row_id": 193560, "book_id": "1492117", "work_id": "1483396", "relevant_row_ids": [309961, 366959, 407013, 220536, 211854, 185767, 467762, 490497, 370174, 500202, 496093], "n_relevant": 11}
+{"query_id": "A-test-0948", "row_id": 433513, "book_id": "12246028", "work_id": "17220342", "relevant_row_ids": [313960, 229551, 155860], "n_relevant": 3}
+{"query_id": "A-test-0949", "row_id": 204347, "book_id": "84694", "work_id": "81733", "relevant_row_ids": [181801, 410521, 429635, 66422, 478364, 73598, 385031, 192068, 232557, 28509, 444390], "n_relevant": 11}
+{"query_id": "A-test-0950", "row_id": 494012, "book_id": "16007215", "work_id": "17449871", "relevant_row_ids": [310278, 483606, 457914, 165437, 357735, 222031, 105027, 194668, 118403], "n_relevant": 9}
+{"query_id": "A-test-0951", "row_id": 290818, "book_id": "25173801", "work_id": "696768", "relevant_row_ids": [361557, 186170, 197651], "n_relevant": 3}
+{"query_id": "A-test-0952", "row_id": 253742, "book_id": "6628675", "work_id": "6823018", "relevant_row_ids": [72572, 290250, 133031, 168518, 50037, 46772, 26931, 10256], "n_relevant": 8}
+{"query_id": "A-test-0953", "row_id": 276410, "book_id": "2602834", "work_id": "88235", "relevant_row_ids": [124317, 347644, 450878, 383737, 369734, 154601], "n_relevant": 6}
+{"query_id": "A-test-0954", "row_id": 387395, "book_id": "26829715", "work_id": "46860816", "relevant_row_ids": [387622, 120845, 382519, 172830, 260294, 160726, 120371, 73448, 404878, 502919, 75596, 72953], "n_relevant": 12}
+{"query_id": "A-test-0955", "row_id": 46909, "book_id": "20431728", "work_id": "30380126", "relevant_row_ids": [232150, 294020, 268263, 493997, 145079, 320075, 454514, 189187], "n_relevant": 8}
+{"query_id": "A-test-0956", "row_id": 346721, "book_id": "706353", "work_id": "692633", "relevant_row_ids": [469790, 898, 240195, 15767, 481181, 339015, 110122, 86180, 277603, 187957, 126138, 281508], "n_relevant": 12}
+{"query_id": "A-test-0957", "row_id": 472315, "book_id": "23634450", "work_id": "43239499", "relevant_row_ids": [486959, 141246, 378840, 438961], "n_relevant": 4}
+{"query_id": "A-test-0958", "row_id": 71235, "book_id": "45353", "work_id": "263834", "relevant_row_ids": [10073, 266360, 25050, 91702, 37223, 394781, 196282, 435748, 354104, 14742], "n_relevant": 10}
+{"query_id": "A-test-0959", "row_id": 101360, "book_id": "12466608", "work_id": "17450518", "relevant_row_ids": [219472, 421218, 426426, 455676, 23828, 434181, 474492, 26302, 229029, 433368], "n_relevant": 10}
+{"query_id": "A-test-0960", "row_id": 463305, "book_id": "17296267", "work_id": "23930561", "relevant_row_ids": [455043, 231777, 511973, 372035, 349203], "n_relevant": 5}
+{"query_id": "A-test-0961", "row_id": 371071, "book_id": "6409162", "work_id": "6598089", "relevant_row_ids": [266211, 461752, 280006, 148174, 26683, 123135, 139811, 208117, 435249, 289550, 148539], "n_relevant": 11}
+{"query_id": "A-test-0962", "row_id": 168521, "book_id": "9994438", "work_id": "14889264", "relevant_row_ids": [154905, 166036, 3601, 55128, 111806, 441182, 108133, 179296], "n_relevant": 8}
+{"query_id": "A-test-0963", "row_id": 299404, "book_id": "11783909", "work_id": "14493775", "relevant_row_ids": [342996, 417903, 294094, 158140, 206491, 102539, 194823, 57249], "n_relevant": 8}
+{"query_id": "A-test-0964", "row_id": 113209, "book_id": "9894790", "work_id": "6538423", "relevant_row_ids": [65983], "n_relevant": 1}
+{"query_id": "A-test-0965", "row_id": 317162, "book_id": "13375375", "work_id": "18605045", "relevant_row_ids": [192220, 280495, 277085, 373356, 356939, 432759, 169985, 343897], "n_relevant": 8}
+{"query_id": "A-test-0966", "row_id": 92588, "book_id": "47534", "work_id": "46556", "relevant_row_ids": [245251, 44668, 283207, 370356], "n_relevant": 4}
+{"query_id": "A-test-0967", "row_id": 224983, "book_id": "155754", "work_id": "150294", "relevant_row_ids": [145637, 249703, 435213, 270097], "n_relevant": 4}
+{"query_id": "A-test-0968", "row_id": 239987, "book_id": "6990121", "work_id": "7232508", "relevant_row_ids": [97219, 495384, 113382, 423996, 11241, 502725, 61398, 158073, 138785, 232304, 339422, 15085], "n_relevant": 12}
+{"query_id": "A-test-0969", "row_id": 448753, "book_id": "12832253", "work_id": "17982463", "relevant_row_ids": [419715, 190759, 105722, 194250, 219430, 146717], "n_relevant": 6}
+{"query_id": "A-test-0970", "row_id": 381070, "book_id": "13233627", "work_id": "18430187", "relevant_row_ids": [352058, 125444, 398614, 140337, 409, 428558], "n_relevant": 6}
+{"query_id": "A-test-0971", "row_id": 112431, "book_id": "634067", "work_id": "772141", "relevant_row_ids": [284470, 118346, 210365, 321669, 126143, 43494, 216793, 416629, 145673], "n_relevant": 9}
+{"query_id": "A-test-0972", "row_id": 398234, "book_id": "10399510", "work_id": "1223636", "relevant_row_ids": [402376, 128084, 142521, 327532, 27273, 71798, 469319, 82445], "n_relevant": 8}
+{"query_id": "A-test-0973", "row_id": 290580, "book_id": "24744134", "work_id": "42938437", "relevant_row_ids": [408743, 400871, 45848, 236373, 435573, 416657, 215668, 441074], "n_relevant": 8}
+{"query_id": "A-test-0974", "row_id": 226398, "book_id": "1022329", "work_id": "15549", "relevant_row_ids": [509868, 33690, 117457, 29804, 1575, 267248, 143835, 418630, 77682, 190685, 312950], "n_relevant": 11}
+{"query_id": "A-test-0975", "row_id": 445034, "book_id": "6492611", "work_id": "6684026", "relevant_row_ids": [170433, 227061, 345611, 3533], "n_relevant": 4}
+{"query_id": "A-test-0976", "row_id": 388221, "book_id": "18125448", "work_id": "25456533", "relevant_row_ids": [336370, 46504, 296762, 23732, 73542, 360617, 5292, 432658, 359248, 71713, 346137], "n_relevant": 11}
+{"query_id": "A-test-0977", "row_id": 237680, "book_id": "2504412", "work_id": "2511779", "relevant_row_ids": [266584, 420074, 436792, 494914, 445502, 390311, 488134, 201346, 396737, 321725], "n_relevant": 10}
+{"query_id": "A-test-0978", "row_id": 60315, "book_id": "17646", "work_id": "1080772", "relevant_row_ids": [96641, 115551, 81900, 226250, 156333, 344374, 371641, 394305, 134519, 242757, 510283], "n_relevant": 11}
+{"query_id": "A-test-0979", "row_id": 396086, "book_id": "9190065", "work_id": "31200", "relevant_row_ids": [65586, 365492, 87989, 227587, 326156, 390242], "n_relevant": 6}
+{"query_id": "A-test-0980", "row_id": 429715, "book_id": "24331491", "work_id": "43910528", "relevant_row_ids": [478438, 51507, 379803, 289509, 422313, 516014, 92358, 408825, 53310], "n_relevant": 9}
+{"query_id": "A-test-0981", "row_id": 356438, "book_id": "6460103", "work_id": "6650508", "relevant_row_ids": [83513, 193272, 204344, 336682, 51767, 223578, 335752], "n_relevant": 7}
+{"query_id": "A-test-0982", "row_id": 297030, "book_id": "21415529", "work_id": "40716456", "relevant_row_ids": [169249, 45712, 365204, 320417, 206087, 331605, 503156, 376811, 507069], "n_relevant": 9}
+{"query_id": "A-test-0983", "row_id": 191753, "book_id": "22747855", "work_id": "42292780", "relevant_row_ids": [410367, 101512, 373953, 424360, 245229, 406992, 158178, 149653, 314380], "n_relevant": 9}
+{"query_id": "A-test-0984", "row_id": 282322, "book_id": "15894965", "work_id": "103510", "relevant_row_ids": [101740, 80587, 405920, 239715], "n_relevant": 4}
+{"query_id": "A-test-0985", "row_id": 30993, "book_id": "17333331", "work_id": "24064635", "relevant_row_ids": [302065, 221815, 255489, 501003, 62559, 15316, 138390, 271982, 253976], "n_relevant": 9}
+{"query_id": "A-test-0986", "row_id": 432153, "book_id": "129887", "work_id": "1898275", "relevant_row_ids": [294423, 9, 3032, 78057], "n_relevant": 4}
+{"query_id": "A-test-0987", "row_id": 368087, "book_id": "11524297", "work_id": "16461740", "relevant_row_ids": [503733, 442971, 187788, 378740, 448481, 64777, 250941, 287696, 271016], "n_relevant": 9}
+{"query_id": "A-test-0988", "row_id": 167535, "book_id": "11021794", "work_id": "15941178", "relevant_row_ids": [360489, 139817, 55621, 455765, 162353, 41756, 305885, 179944, 234097], "n_relevant": 9}
+{"query_id": "A-test-0989", "row_id": 321550, "book_id": "25771526", "work_id": "44472875", "relevant_row_ids": [247767, 383780, 381799, 92993, 10832, 230719, 366076, 182580, 240582, 354916], "n_relevant": 10}
+{"query_id": "A-test-0990", "row_id": 187978, "book_id": "444359", "work_id": "433094", "relevant_row_ids": [211489, 45436, 491181, 345444, 124093, 7259, 256013, 323209, 150979], "n_relevant": 9}
+{"query_id": "A-test-0991", "row_id": 365574, "book_id": "16099142", "work_id": "21908535", "relevant_row_ids": [386919, 37962, 299600, 350502, 231966, 249303], "n_relevant": 6}
+{"query_id": "A-test-0992", "row_id": 448302, "book_id": "876846", "work_id": "862174", "relevant_row_ids": [185593, 188532, 427627, 144904, 320058, 316065, 270412, 318964, 327629], "n_relevant": 9}
+{"query_id": "A-test-0993", "row_id": 417319, "book_id": "18395391", "work_id": "26020575", "relevant_row_ids": [277740, 461844, 512626, 487523, 415933, 408173, 292828, 431853], "n_relevant": 8}
+{"query_id": "A-test-0994", "row_id": 129862, "book_id": "8863055", "work_id": "13738366", "relevant_row_ids": [382718, 484277, 69033, 475811], "n_relevant": 4}
+{"query_id": "A-test-0995", "row_id": 315820, "book_id": "6250957", "work_id": "2487690", "relevant_row_ids": [6287, 351812, 230967, 166018, 320212, 344242, 352764, 298473, 216941, 152666, 37095], "n_relevant": 11}
+{"query_id": "A-test-0996", "row_id": 496050, "book_id": "10500157", "work_id": "184092", "relevant_row_ids": [138464, 147667, 281306, 349409, 218824], "n_relevant": 5}
+{"query_id": "A-test-0997", "row_id": 473241, "book_id": "3047385", "work_id": "3078044", "relevant_row_ids": [499765, 356188, 73687, 226825, 12332, 279679, 299086, 277733, 31082, 399752], "n_relevant": 10}
+{"query_id": "A-test-0998", "row_id": 430214, "book_id": "8425687", "work_id": "13288864", "relevant_row_ids": [168411, 453792, 98513, 67666, 395129, 280261, 151137, 380816, 340672, 91433, 113691, 403683], "n_relevant": 12}
+{"query_id": "A-test-0999", "row_id": 181427, "book_id": "7140096", "work_id": "535277", "relevant_row_ids": [435570, 310807, 383535, 464813, 324979, 87909, 132586, 500330], "n_relevant": 8}
