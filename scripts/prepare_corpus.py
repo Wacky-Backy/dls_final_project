@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Stream the Goodreads dump into one row per work.
+"""Читает дамп Goodreads потоком и оставляет одну строку на произведение.
 
-The chosen edition is the one with the higher edition score: a real
-description beats a more popular empty one. similar_books is stored for
-evaluation and is not copied into the embedded text.
+Берётся редакция с большим счётом: настоящее описание важнее более
+популярной пустой записи. similar_books хранится для оценки и не попадает
+в текст эмбеддинга.
 """
 
 from __future__ import annotations

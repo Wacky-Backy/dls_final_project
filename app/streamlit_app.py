@@ -113,7 +113,7 @@ def card(row, score):
         cover,
         "<div class='book-body'>",
         f"<h3>{html.escape(row['title'] or '')}</h3>",
-        f"<p class='by'>{html.escape(row['author_names'] or 'Unknown author')}</p>",
+        f"<p class='by'>{html.escape(row['author_names'] or 'Автор неизвестен')}</p>",
     ]
     if tags:
         chips = "".join(f"<span>{html.escape(tag)}</span>" for tag in tags)
@@ -121,8 +121,8 @@ def card(row, score):
     bits.append(f"<p class='desc'>{html.escape(desc)}</p>")
     rating = row["average_rating"] or 0
     bits.append(
-        f"<p class='meta'>Goodreads {rating:.2f} · {int(row['ratings_count'] or 0):,} ratings"
-        f"<br>Cosine similarity {score:.3f}</p>"
+        f"<p class='meta'>Goodreads {rating:.2f} · {int(row['ratings_count'] or 0):,} оценок"
+        f"<br>Косинусная близость {score:.3f}</p>"
     )
     if row["url"]:
         bits.append(f"<a href='{html.escape(row['url'], quote=True)}' target='_blank'>Goodreads</a>")
@@ -189,19 +189,19 @@ def main():
     st.set_page_config(page_title="BookMood", page_icon="📖", layout="wide")
     inject_css()
     st.title("BookMood")
-    st.markdown("<p class='slogan'>Find your next book by vibe, not just by title.</p>", unsafe_allow_html=True)
+    st.markdown("<p class='slogan'>Найди следующую книгу по настроению, а не только по названию.</p>", unsafe_allow_html=True)
     db = corpus_db()
     indexes = available_indexes()
     if not db.exists() or not indexes:
-        st.error("The search index is not built yet. From the project root, prepare the corpus, encode it, and run scripts/build_indexes.py.")
+        st.error("Поисковый индекс ещё не собран. Из корня проекта подготовьте корпус, посчитайте эмбеддинги и запустите scripts/build_indexes.py.")
         st.stop()
     con = connect()
     n_books = corpus_count(con)
     if n_books < 500_000:
-        st.warning(f"The open catalog has {n_books:,} books. The course target is at least 500,000.")
+        st.warning(f"В открытом каталоге {n_books:,} книг. По заданию их должно быть не меньше 500 000.")
     default = next((p for p in indexes if p.name.startswith("hnsw")), indexes[0])
     names = [p.name for p in indexes]
-    tab_discover, tab_similar, tab_lab = st.tabs(["Discover", "Similar Books", "Research Lab"])
+    tab_discover, tab_similar, tab_lab = st.tabs(["Подбор", "Похожие книги", "Лаборатория"])
 
     with tab_discover:
         if "discover_query" not in st.session_state:
@@ -211,17 +211,17 @@ def main():
             if cols[i % 3].button(example, key=f"ex{i}"):
                 st.session_state["discover_query"] = example
         query = st.text_area(
-            "Describe the book you want",
+            "Опишите книгу, которую хотите",
             height=110,
             key="discover_query",
             placeholder="An atmospheric detective story set in an isolated hotel.",
         )
-        k = st.slider("Results", 5, 20, 10)
-        choice = st.selectbox("Index", names, index=names.index(default.name))
-        if st.button("Discover Books", type="primary"):
+        k = st.slider("Сколько книг", 5, 20, 10)
+        choice = st.selectbox("Индекс", names, index=names.index(default.name))
+        if st.button("Найти книги", type="primary"):
             text = clean_user_query(query)
             if not text:
-                st.info("Enter a description first.")
+                st.info("Сначала напишите описание.")
             else:
                 index = load_search_index(str(ART / "indexes" / choice), 128 if "hnsw" in choice else 0)
                 model = load_model()
@@ -230,25 +230,25 @@ def main():
                 rows = lookup(con, [row for row, _ in hits])
                 scores = {row: score for row, score in hits}
                 if not rows:
-                    st.write("No matches.")
+                    st.write("Ничего не нашлось.")
                 grid = st.columns(2)
                 for i, row in enumerate(rows):
                     with grid[i % 2]:
                         st.markdown(card(row, scores[int(row["row_id"])]), unsafe_allow_html=True)
 
     with tab_similar:
-        title = st.text_input("Find a book by title")
+        title = st.text_input("Найти книгу по названию")
         picked = None
         if title.strip():
             options = title_hits(con, title)
             if not options:
-                st.info("No title match in the catalog.")
+                st.info("В каталоге нет такого названия.")
             else:
                 labels = [f"{row['title']} — {row['author_name']}" for row in options]
-                selected = st.selectbox("Choose a book", labels)
+                selected = st.selectbox("Выберите книгу", labels)
                 picked = options[labels.index(selected)]
-        k2 = st.slider("Similar books", 5, 20, 10, key="simk")
-        if st.button("Find similar books") and picked is not None:
+        k2 = st.slider("Похожие книги", 5, 20, 10, key="simk")
+        if st.button("Найти похожие") and picked is not None:
             index = load_search_index(str(default), 128 if "hnsw" in default.name else 0)
             vector = np.asarray(index.reconstruct(int(picked["row_id"])), dtype=np.float32)
             origin = con.execute("SELECT work_id FROM books WHERE row_id=?", (int(picked["row_id"]),)).fetchone()
@@ -261,19 +261,19 @@ def main():
                     st.markdown(card(row, scores[int(row["row_id"])]), unsafe_allow_html=True)
 
     with tab_lab:
-        st.write(f"Catalog size: **{n_books:,}** books. Model: `sentence-transformers/all-MiniLM-L6-v2` (384 dimensions).")
-        st.write("Indexes: " + ", ".join(names))
+        st.write(f"Размер каталога: **{n_books:,}** книг. Модель: `sentence-transformers/all-MiniLM-L6-v2` (384 измерения).")
+        st.write("Индексы: " + ", ".join(names))
         csv_path = RESULTS / "experiments.csv"
         if csv_path.exists():
             import pandas as pd
             frame = pd.read_csv(csv_path)
             st.dataframe(frame, use_container_width=True)
         else:
-            st.info("Experiment table is not written yet.")
+            st.info("Таблица экспериментов ещё не записана.")
         if FIGURES.exists():
             for image in sorted(FIGURES.glob("*.png")):
                 st.image(str(image), caption=image.name)
-        st.caption("Cosine similarity is a score in the embedding space, not a probability that a book is relevant.")
+        st.caption("Косинусная близость — это оценка в пространстве эмбеддингов, а не вероятность, что книга релевантна.")
 
 
 main()

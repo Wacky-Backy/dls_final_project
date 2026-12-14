@@ -1,10 +1,10 @@
 {
-  "note": "Split fixed before any retrieval run. Relevance is left blank for manual labels. Do not fill the grades from a model.",
+  "note": "Разбиение зафиксировано до любых прогонов поиска. Оценки релевантности пустые, их ставят вручную. Не заполняйте оценки моделью. Тексты запросов оставлены на английском: корпус английский.",
   "scale": {
-    "0": "not relevant",
-    "1": "partial match",
-    "2": "good match",
-    "3": "very close match"
+    "0": "нерелевантно",
+    "1": "частичное совпадение",
+    "2": "хорошее совпадение",
+    "3": "очень близкое совпадение"
   },
   "dev": [
     {"query_id": "B-dev-01", "category": "combination", "query": "Dark academia, secret societies and morally grey characters."},

@@ -1,6 +1,6 @@
-"""Cleaning and corpus-selection helpers for the Goodreads dump.
+"""Очистка и отбор корпуса из дампа Goodreads.
 
-The dump is JSON Lines. Identifiers and counts usually arrive as strings.
+Дамп — это JSON Lines. Идентификаторы и счётчики обычно приходят строками.
 """
 
 from __future__ import annotations
@@ -28,8 +28,8 @@ EN_CODES = {
     "english",
 }
 
-# Goodreads uses a mix of ISO-ish codes. Anything that is present and not
-# English is treated as a non-English record. Empty codes are decided from text.
+# У Goodreads коды языка разные, не всегда ISO. Если код есть и это не
+# английский, запись считается неанглийской. Пустой код решается по тексту.
 STOPWORDS = {
     "the", "a", "an", "and", "of", "to", "in", "is", "that", "for", "with",
     "on", "as", "his", "her", "she", "he", "was", "were", "be", "this", "it",
@@ -118,7 +118,7 @@ def looks_english(text: str) -> bool:
 
 
 def language_bucket(code, description: str, title: str) -> tuple[str, str]:
-    """Return (en|other|unknown, source)."""
+    """Возвращает (en|other|unknown, источник)."""
     raw = (code or "").strip().lower().replace("_", "-")
     if raw in EN_CODES or raw.startswith("en-") or raw.startswith("eng"):
         return "en", "field"
@@ -208,10 +208,10 @@ def author_ids(authors, limit: int = 4) -> list[str]:
 
 
 def edition_score(desc_len: int, ratings_count: int, n_topic: int) -> float:
-    """Prefer an edition that actually has a blurb, then a better-known one.
+    """Сначала редакция с настоящим описанием, потом более известная.
 
-    Popularity is a tie-break. An empty description should not win just
-    because that edition collected more ratings.
+    Популярность только разбирает ничью. Пустое описание не должно побеждать
+    только потому, что у этой редакции больше оценок.
     """
     text = min(max(int(desc_len), 0), 4000)
     if text >= 80:
@@ -230,7 +230,7 @@ def display_title(record: dict) -> str:
 
 
 def build_text(title: str, description: str, tags: list[str] | None = None, max_chars: int = 1600) -> str:
-    """Put the title and tags in front so a 256-token window does not cut them."""
+    """Название и теги стоят впереди, чтобы окно в 256 токенов их не отрезало."""
     title = (title or "").strip()
     description = (description or "").strip()
     tags = tags or []
@@ -309,7 +309,7 @@ def parse_book(obj: dict) -> dict:
 
 
 def usable_reason(record: dict) -> str | None:
-    """None when the record may enter the edition table, otherwise a skip reason."""
+    """None, если запись можно класть в таблицу редакций, иначе причина пропуска."""
     if not record["book_id"] or not record["work_id"]:
         return "missing_id"
     if not record["title"]:
@@ -397,7 +397,7 @@ def _allocate(counts: pd.Series, n: int) -> pd.Series:
 
 def select_corpus(frame: pd.DataFrame, seed: int = SEED, target_min: int = TARGET_MIN,
                   target_max: int = TARGET_MAX, target_sample: int = TARGET_SAMPLE) -> tuple[pd.DataFrame, dict]:
-    """Pick 500-550k works. Sample only when the eligible pool is larger than that."""
+    """Берёт 500–550 тысяч произведений. Выборку делает, только если пул больше."""
     info = {"stages": []}
     english = frame[frame["lang"] == "en"].copy()
     tier1 = english[english["desc_len"] >= 80]
@@ -488,7 +488,7 @@ def _stratified_sample(pool: pd.DataFrame, n: int, seed: int) -> pd.DataFrame:
 
 
 def resolve_similar(similar_ids, book_to_work: dict, corpus_works: set, self_work: str) -> list[str]:
-    """Map similar book ids onto works that are actually in the corpus."""
+    """Переводит id похожих книг в произведения, которые реально есть в корпусе."""
     found = []
     seen = set()
     for book_id in similar_ids:

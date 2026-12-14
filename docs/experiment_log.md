@@ -1,21 +1,21 @@
-# Experiment log
+# Журнал экспериментов
 
-Only runs that actually finished belong here. No planned numbers.
+Сюда попадают только прогоны, которые реально закончились. Запланированных чисел нет.
 
 ## 2026-12-14
 
-Environment on this machine: Ubuntu, Intel i5-8600 (6 cores), 15 GiB RAM, GTX 1060 6GB, driver 580.196.07. Python 3.12.3. PyTorch was not installed at the start of the night.
+Проверка датасета: оба адреса Goodreads отдали `application/gzip`. Файл книг — 2 083 197 934 байта, авторы — 17 988 861 байт. Просмотр 200 строк подтвердил JSON Lines и поля, которые используются дальше (`book_id`, `work_id`, `title`, `description`, `language_code`, `popular_shelves`, `similar_books`, `authors`). У многих строк `language_code` пустой. Этот просмотр — не статистика корпуса.
 
-Dataset check: both Goodreads URLs returned `application/gzip`. Books file 2,083,197,934 bytes, authors 17,988,861 bytes. A 200-line peek confirmed JSON Lines and the fields used later (`book_id`, `work_id`, `title`, `description`, `language_code`, `popular_shelves`, `similar_books`, `authors`). Many rows have an empty `language_code`. That peek is not a corpus statistic.
+Скачивание книг закончилось после одного продолжения (`curl` первый раз вышел с кодом 18, затем файл стал полным).
 
-Download of the books file completed after one resume (`curl` exit 18 on the first attempt, then a full file).
+Подготовка корпуса заняла 743,6 секунды. Числа взяты из `data/corpus/stats.json` и проверки SQLite: в `books` 520 000 строк, в `books_fts` тоже 520 000.
 
-Corpus preparation finished in 743.6 seconds. Counts are from `data/corpus/stats.json` and a SQLite check of `books` (520,000 rows) and `books_fts` (520,000 rows).
+Разобрано записей: 2 360 655. Различных `book_id`: 2 360 131. Различных `work_id`: 1 521 962. Пустое описание: 412 238. Пустой `language_code`: 1 060 153. Английский по полю языка: 866 146. Английский по тексту: 800 445. Язык неизвестен: 259 545. Не английский: 434 519.
 
-Parsed records: 2,360,655. Distinct `book_id`: 2,360,131. Distinct `work_id`: 1,521,962. Empty description: 412,238. Empty `language_code`: 1,060,153. English from the language field: 866,146. English inferred from text: 800,445. Unknown language: 259,545. Non-English: 434,519.
+После очистки и выбора одной редакции на произведение осталось 1 105 374 произведений. Из них у 988 725 английское описание не короче 80 символов. Пул больше 550 000, поэтому взята стратифицированная выборка 520 000 (seed 42) по десятилетию и популярности. Доли лет и популярности в выборке совпадают с долями пула на записанной точности. Медиана длины описания — 796 символов в выборке и 797 в пуле. Медиана средней оценки — 3,93 и там, и там.
 
-After cleaning and keeping one edition per work, 1,105,374 works remained. Of those, 988,725 have an English description of at least 80 characters. That pool is above 550,000, so a stratified sample of 520,000 was drawn (seed 42) by decade and popularity. Year and popularity shares of the sample match the eligible pool at the recorded precision. Median description length is 796 characters in the sample and 797 in the pool. Median average rating is 3.93 in both.
+`similar_books` на 520 000 книгах: 2 746 859 сырых ссылок, 2 746 848 из этих book id есть в полном каталоге, 1 335 749 ведут на другое произведение, которое тоже попало в выборку. У 176 605 книг есть хотя бы один такой сосед. Трек A: 800 запросов dev и 1 000 запросов test, выбранных из этих книг (seed 42). Эти ссылки не входят в текст эмбеддинга.
 
-`similar_books` on the 520,000 books: 2,746,859 raw links, 2,746,848 of those book ids exist in the full catalog, 1,335,749 point at a different work that is also in the sample. 176,605 books have at least one such neighbour. Track A uses 800 dev queries and 1,000 test queries drawn from those books (seed 42). These links are not used as embedding features.
+Юнит-тесты в `tests/test_core.py` покрывают L2-нормировку, точный top-k, исключение себя и того же произведения, Recall / MRR / nDCG / ANN recall, положение тегов внутри бюджета текста, заглушку обложки, круг PCA и сверку FAISS со скалярным произведением NumPy. Прошло 8 тестов.
 
-Unit tests in `tests/test_core.py` cover L2 normalisation, exact top-k, self and same-work exclusion, Recall / MRR / nDCG / ANN recall, tag placement inside the text budget, the cover placeholder, a PCA round trip, and FAISS against a NumPy inner product. 8 passed.
+Кодирование 520 000 книг запущено на pc36 (RTX 5060 Ti, batch 64). Пока оно не закончилось, метрик качества и задержки в журнале нет.

@@ -11,5 +11,5 @@ faiss-cpu==1.16.1
 orjson==3.13.0
 sentence-transformers==6.2.0
 
-# torch is already installed on pc36 as a CUDA build.
-# Do not pip-install a PyPI torch wheel on that machine; it would replace the GPU build.
+# На pc36 torch уже стоит в сборке CUDA.
+# Не ставьте туда колесо torch из PyPI: оно затрёт сборку с видеокартой.

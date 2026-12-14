@@ -1,39 +1,39 @@
 # BookMood
 
-Find your next book by vibe, not just by title.
+Найди следующую книгу по настроению, а не только по названию.
 
-BookMood is a semantic search app over a large English slice of the UCSD Goodreads book graph. A reader describes a mood, plot, or trope, or picks a book they already like. The system returns real books from the corpus.
+BookMood — семантический поиск по большой английской части графа книг UCSD Goodreads. Читатель описывает настроение, сюжет или троп либо выбирает книгу, которая уже нравится. Система возвращает настоящие книги из корпуса.
 
-The course setting is Deep Learning for Search, Fall 2026. The research question is how to search more than 500,000 books without spending much memory or latency, and without giving up much of the quality of exact cosine search.
+Курс — Deep Learning for Search, осень 2026. Вопрос исследования: как искать по более чем 500 000 книг, не тратя много памяти и времени и не теряя сильно в качестве относительно точного косинусного поиска.
 
-## What is in the repository
+## Что лежит в репозитории
 
-Code, configuration, tests, and (once experiments finish) compact metrics and figures. The raw dump, embedding matrices, and search indexes stay on disk and are gitignored. They are large and the Goodreads dump is not ours to redistribute.
+Код, конфигурация, тесты и, когда эксперименты закончатся, компактные метрики и графики. Сырой дамп, матрицы эмбеддингов и поисковые индексы остаются на диске и не попадают в git. Они большие, а дамп Goodreads нам не принадлежит, его нельзя выкладывать.
 
-## Data
+## Данные
 
-UCSD Book Graph, books and authors:
+UCSD Book Graph, книги и авторы:
 
 - https://mcauleylab.ucsd.edu/public_datasets/gdrive/goodreads/goodreads_books.json.gz
 - https://mcauleylab.ucsd.edu/public_datasets/gdrive/goodreads/goodreads_book_authors.json.gz
-- Documentation: https://cseweb.ucsd.edu/~jmcauley/datasets/goodreads.html
+- Описание: https://cseweb.ucsd.edu/~jmcauley/datasets/goodreads.html
 
-The books file used here is 2,083,197,934 bytes. Authors are 17,988,861 bytes. Please cite the McAuley lab papers listed on that page if you use the data.
+Использованный файл книг — 2 083 197 934 байта. Авторы — 17 988 861 байт. Если пользуетесь данными, цитируйте статьи лаборатории McAuley со страницы по ссылке выше.
 
-## Layout
+## Состав
 
 ```
-scripts/download_data.py     fetch the two gzip files
-scripts/prepare_corpus.py    stream, clean, deduplicate by work_id
-scripts/encode_corpus.py     MiniLM embeddings, resumable
-scripts/build_indexes.py     exact flat index, one HNSW index, optional IVF
-scripts/evaluate.py          Track A metrics
-app/                         Streamlit UI, added once search runs
+scripts/download_data.py     скачать два gzip-файла
+scripts/prepare_corpus.py    поток, очистка, одна редакция на work_id
+scripts/encode_corpus.py     эмбеддинги MiniLM, с продолжением после обрыва
+scripts/build_indexes.py     точный плоский индекс, один HNSW, по желанию IVF
+scripts/evaluate.py          метрики трека A
+app/                         интерфейс Streamlit
 ```
 
-Exact search is inner product on L2-normalised vectors (cosine). The main approximate index is HNSW; IVF is optional and comes after that comparison. SQLite FTS5 provides a BM25 baseline.
+Точный поиск — скалярное произведение L2-нормированных векторов, то есть косинус. Основной приближённый индекс — HNSW. IVF необязателен и строится после этого сравнения. SQLite FTS5 даёт базовый метод BM25.
 
-## Run
+## Запуск
 
 ```bash
 python3 -m venv .venv
@@ -44,14 +44,16 @@ python scripts/prepare_corpus.py
 pytest
 ```
 
-Encoding and evaluation commands are in the scripts above. They need the corpus that `prepare_corpus.py` writes to `data/corpus/books.sqlite`.
+Команды кодирования и оценки — в скриптах выше. Им нужен корпус, который `prepare_corpus.py` пишет в `data/corpus/books.sqlite`.
 
-Seed is 42.
+Seed равен 42.
 
-## Results
+На pc36 уже стоит CUDA-сборка torch. Не ставьте туда обычное колесо torch из PyPI: оно затрёт версию с видеокартой.
 
-Quality, latency, and memory numbers are written to `results/experiments.jsonl` by the evaluation script. This README does not quote them until that file exists. See `docs/project_status.md` for what has actually been run.
+## Результаты
 
-## Team
+Качество, задержка и память пишутся скриптом оценки в `results/experiments.jsonl`. В этом README цифр нет, пока файла нет. Что уже реально запущено, см. в `docs/project_status.md`.
 
-Fill in who did what before the defense. This section is intentionally empty.
+## Команда
+
+Кто что сделал, каждый дописывает перед защитой. Раздел специально пустой.

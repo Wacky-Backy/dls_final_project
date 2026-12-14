@@ -107,7 +107,7 @@ def open_index(path):
 
 
 def build_fts(db_path):
-    """Lexical index. The prepared corpus uses table `books` and column `tags`."""
+    """Лексический индекс. Готовый корпус лежит в таблице `books`, теги — в столбце `tags`."""
     con = sqlite3.connect(db_path)
     tables = {row[0] for row in con.execute("SELECT name FROM sqlite_master WHERE type='table'")}
     started = time.perf_counter()
@@ -157,7 +157,7 @@ def cosine(a, b):
 
 
 def topk_ip(queries, corpus, k, exclude=None):
-    """Batched exact inner-product search. Returns ids and scores, shape (nq, k)."""
+    """Точный поиск скалярным произведением пачками. Возвращает id и оценки, форма (nq, k)."""
     queries = np.asarray(queries, dtype=np.float32)
     if queries.ndim == 1:
         queries = queries.reshape(1, -1)
@@ -186,7 +186,7 @@ def topk_ip(queries, corpus, k, exclude=None):
 
 
 class IVFIndex:
-    """Inverted file over L2-normalised vectors. Inner product is cosine."""
+    """Инвертированный файл по L2-нормированным векторам. Скалярное произведение — это косинус."""
 
     def __init__(self, nlist=1024, seed=42):
         self.nlist = int(nlist)

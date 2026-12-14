@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Download the UCSD Goodreads book graph. Resumes a partial file."""
+"""Скачивает граф книг UCSD Goodreads. Недокачанный файл продолжает."""
 
 from __future__ import annotations
 

@@ -24,7 +24,7 @@ def fts_query(text, max_terms=24):
 
 
 def search_bm25(con, text, k=10, exclude_row=None):
-    """FTS5 bm25() is negative. The returned score is negated so larger is better."""
+    """У FTS5 bm25() меньше значит лучше. Знак переворачивается, чтобы больше было лучше."""
     query = fts_query(text)
     if not query or k <= 0:
         return []

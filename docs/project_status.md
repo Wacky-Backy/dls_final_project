@@ -1,34 +1,34 @@
-# BookMood status
+# Статус BookMood
 
-Updated as stages actually finish. A stage is not complete until it has been run and its outputs are on disk.
+Обновляется, когда этап действительно закончен. Этап не считается готовым, пока он не запущен и его файлы не лежат на диске.
 
-## Account
+## Аккаунт
 
-Pushes go to https://github.com/Wacky-Backy/dls_final_project as GitHub user ELLIL12. On pc36 the existing git author is `ELLIL <alyonasolomatina2007@gmail.com>`. Leave that identity as it is. Do not commit as Wacky-Backy.
+Пуши идут в https://github.com/Wacky-Backy/dls_final_project от GitHub-пользователя ELLIL12. На pc36 автор коммитов — уже настроенный `ELLIL <alyonasolomatina2007@gmail.com>`. Эту запись не переписывать и не коммитить от имени Wacky-Backy.
 
-## Hardware
+## Железо
 
-The corpus was built on the Linux host from the full books dump (2,083,197,934 bytes, 2,360,655 JSON lines, 0 parse errors). Embeddings and indexes run on pc36: Windows, NVIDIA GeForce RTX 5060 Ti 16 GB, Python 3.10, the CUDA torch already installed there. Do not replace that torch with a default pip wheel.
+Корпус собран на Linux-машине с полного дампа книг (2 083 197 934 байта, 2 360 655 строк JSON, 0 ошибок разбора). Эмбеддинги и индексы считаются на pc36: Windows, NVIDIA GeForce RTX 5060 Ti 16 ГБ, Python 3.10, уже установленный CUDA torch. Обычное колесо torch из PyPI на эту машину не ставить.
 
-## Components
+## Компоненты
 
-| Component | State | Note |
+| Компонент | Состояние | Заметка |
 | --- | --- | --- |
-| Dataset download | COMPLETED | Books 2083197934 bytes, authors 17988861 bytes, from mcauleylab.ucsd.edu. |
-| Corpus preparation | COMPLETED | 520,000 works in `data/corpus/books.sqlite`. Eligible English pool 988,725, stratified sample, seed 42. Stats in `data/corpus/stats.json`. 743.6 s. |
-| similar_books retention | COMPLETED | 1,335,749 in-corpus links. 176,605 books have a neighbour. Links are not used as features. |
-| BM25 index | COMPLETED | FTS5 is inside `books.sqlite`. Not scored yet. |
-| Embeddings | NOT STARTED | Representation A is the stored `text_a` column (title and description, tags excluded). |
-| Exact search | NOT STARTED | |
-| ANN index | NOT STARTED | One HNSW index, then efSearch 32/64/128/256. |
-| Track A metrics | NOT STARTED | Dev 800 and test 1000 are written. No metric has been computed. |
-| Track B | NOT STARTED | Mood queries are already split. Labels stay blank. |
-| PCA / compression | NOT STARTED | |
-| Encoder quantization | NOT STARTED | |
-| Streamlit app | NOT STARTED | `app/streamlit_app.py` is written. It needs the index. |
-| Full documentation | NOT STARTED | |
+| Скачивание данных | ГОТОВО | Книги 2083197934 байта, авторы 17988861 байт, с mcauleylab.ucsd.edu. |
+| Подготовка корпуса | ГОТОВО | 520 000 произведений в `data/corpus/books.sqlite`. Английский пул 988 725, стратифицированная выборка, seed 42. Статистика в `data/corpus/stats.json`. 743,6 с. |
+| Сохранение similar_books | ГОТОВО | 1 335 749 ссылок внутри корпуса. У 176 605 книг есть сосед. Ссылки не используются как признаки. |
+| Индекс BM25 | ГОТОВО | FTS5 внутри `books.sqlite`. Ещё не оценён. |
+| Эмбеддинги | В РАБОТЕ | Представление A — столбец `text_a` (название и описание, без тегов). Считается на RTX 5060 Ti, batch 64, FP16 прошёл проверку косинуса. Выход `artifacts/emb_384.npy`. |
+| Точный поиск | НЕ НАЧАТО | |
+| Приближённый индекс | НЕ НАЧАТО | Один HNSW, затем efSearch 32/64/128/256. |
+| Метрики трека A | НЕ НАЧАТО | Dev 800 и test 1000 уже записаны. Ни одна метрика ещё не посчитана. |
+| Трек B | НЕ НАЧАТО | Запросы по настроению уже разбиты. Оценки не заполнять. |
+| PCA / сжатие | НЕ НАЧАТО | |
+| Квантизация энкодера | НЕ НАЧАТО | |
+| Приложение Streamlit | НЕ НАЧАТО | Код в `app/streamlit_app.py`. Ему нужен индекс. |
+| Полная документация | НЕ НАЧАТО | |
 
-## Needs a person
+## Нужен человек
 
-- Track B relevance labels (0–3) after the candidate CSV is exported. Do not invent them.
-- Each student writes their own contribution before the defense.
+- Оценки релевантности трека B (0–3) после выгрузки CSV с кандидатами. Не выдумывать их.
+- Каждый студент сам пишет свой вклад перед защитой.
