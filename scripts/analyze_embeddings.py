@@ -44,15 +44,11 @@ def main():
     random_cos = pair_dots(emb, left, right)
 
     con = sqlite3.connect(corpus_db())
-    work_to_row = {str(work): int(row) for row, work in con.execute("SELECT row_id, work_id FROM books")}
-    rel_rows = con.execute("SELECT src, dst FROM rel").fetchall()
-    rel_idx = []
-    for src, dst in rel_rows:
-        a = work_to_row.get(src)
-        b = work_to_row.get(dst)
-        if a is None or b is None or a == b:
-            continue
-        rel_idx.append((a, b))
+    # similar.src_row / dst_row are already corpus row ids.
+    rel_rows = con.execute(
+        "SELECT src_row, dst_row FROM similar WHERE src_row != dst_row LIMIT 80000"
+    ).fetchall()
+    rel_idx = [(int(a), int(b)) for a, b in rel_rows if int(a) != int(b)]
     if len(rel_idx) > pair_n:
         pick = rng.choice(len(rel_idx), size=pair_n, replace=False)
         rel_idx = [rel_idx[int(i)] for i in pick]
