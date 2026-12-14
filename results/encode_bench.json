@@ -1,0 +1,49 @@
+{
+  "device": "cuda",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "n": 6000,
+  "batches": [
+    {
+      "batch": 32,
+      "seconds": 2.541033100016648,
+      "docs_per_s": 2361.244330095775
+    },
+    {
+      "batch": 64,
+      "seconds": 2.366857599990908,
+      "docs_per_s": 2535.0067532677285
+    },
+    {
+      "batch": 128,
+      "seconds": 2.3875348000146914,
+      "docs_per_s": 2513.052375179235
+    },
+    {
+      "batch": 256,
+      "seconds": 2.4464573000150267,
+      "docs_per_s": 2452.5259443372042
+    }
+  ],
+  "fp32_256_s": 0.411276300001191,
+  "fp16_cosine_mean": 1.0000653266906738,
+  "fp16_cosine_min": 0.9995596408843994,
+  "fp16_accepted": true,
+  "chosen_batch": 64,
+  "chosen_fp16": true,
+  "projected_full_minutes": 3.418794311097978,
+  "hardware": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python": "3.10.11",
+    "processor": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+    "cpu_physical": 6,
+    "cpu_logical": 12,
+    "ram_gb": 15.88,
+    "ram_available_gb": 2.48,
+    "torch": "2.12.0.dev20260408+cu128",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "vram_gb": 15.93,
+    "numpy": "2.2.6",
+    "faiss": "1.16.1"
+  }
+}
