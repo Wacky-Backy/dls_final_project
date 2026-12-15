@@ -19,6 +19,7 @@ data/corpus/*.sqlite-journal
 data/corpus/*.sqlite-wal
 data/corpus/*.sqlite-shm
 artifacts/
+models/
 logs/
 results/runs/
 *.npy

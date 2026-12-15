@@ -23,7 +23,9 @@ def load(path):
 def main():
     stats = load(DATA / "corpus" / "stats.json")
     analysis = load(RESULTS / "embedding_analysis.json")
-    quant = load(RESULTS / "quantization.json")
+    quant = load(RESULTS / "quantization_onnx.json")
+    if not quant or quant.get("status") != "ok":
+        quant = None
     records = read_results()
     if not records:
         print(f"нет {RESULTS / 'experiments.csv'}")

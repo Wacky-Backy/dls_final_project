@@ -1,0 +1,83 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "tag": "minilm",
+  "dev": [
+    {
+      "depth": 10,
+      "rrf_k": 20,
+      "quality_recall_10": 0.01205693091630591,
+      "quality_recall_50": 0.018520626942501933,
+      "quality_mrr_10": 0.03424751984126984,
+      "quality_ndcg_10": 0.012872301901244687
+    },
+    {
+      "depth": 10,
+      "rrf_k": 60,
+      "quality_recall_10": 0.01205693091630591,
+      "quality_recall_50": 0.018520626942501933,
+      "quality_mrr_10": 0.03424751984126984,
+      "quality_ndcg_10": 0.012872301901244687
+    },
+    {
+      "depth": 10,
+      "rrf_k": 100,
+      "quality_recall_10": 0.01205693091630591,
+      "quality_recall_50": 0.018520626942501933,
+      "quality_mrr_10": 0.03424751984126984,
+      "quality_ndcg_10": 0.012872301901244687
+    },
+    {
+      "depth": 20,
+      "rrf_k": 20,
+      "quality_recall_10": 0.013147253787878782,
+      "quality_recall_50": 0.03330227931790431,
+      "quality_mrr_10": 0.034384920634920636,
+      "quality_ndcg_10": 0.01357764470991981
+    },
+    {
+      "depth": 20,
+      "rrf_k": 60,
+      "quality_recall_10": 0.013147253787878782,
+      "quality_recall_50": 0.03330227931790431,
+      "quality_mrr_10": 0.034384920634920636,
+      "quality_ndcg_10": 0.013601820010653673
+    },
+    {
+      "depth": 20,
+      "rrf_k": 100,
+      "quality_recall_10": 0.013147253787878782,
+      "quality_recall_50": 0.03330227931790431,
+      "quality_mrr_10": 0.034384920634920636,
+      "quality_ndcg_10": 0.013601820010653673
+    },
+    {
+      "depth": 50,
+      "rrf_k": 20,
+      "quality_recall_10": 0.014328409437784432,
+      "quality_recall_50": 0.039656685328560315,
+      "quality_mrr_10": 0.03643105158730159,
+      "quality_ndcg_10": 0.014451467883587518
+    },
+    {
+      "depth": 50,
+      "rrf_k": 60,
+      "quality_recall_10": 0.014232134185259182,
+      "quality_recall_50": 0.039656685328560315,
+      "quality_mrr_10": 0.036177579365079364,
+      "quality_ndcg_10": 0.01444808719639973
+    },
+    {
+      "depth": 50,
+      "rrf_k": 100,
+      "quality_recall_10": 0.014357134185259182,
+      "quality_recall_50": 0.039656685328560315,
+      "quality_mrr_10": 0.036163690476190474,
+      "quality_ndcg_10": 0.014531767910423963
+    }
+  ],
+  "best_dev": {
+    "ndcg_10": 0.014531767910423963,
+    "depth": 50,
+    "rrf_k": 100
+  }
+}

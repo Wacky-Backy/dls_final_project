@@ -10,7 +10,14 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from src.constants import EMBED_DIM, MODEL_NAME, SEED
-from src.embeddings import config_key, corpus_fingerprint_rows, encode_batch, load_encoder, open_store
+from src.embeddings import (
+    canonical_model_name,
+    config_key,
+    corpus_fingerprint_rows,
+    encode_batch,
+    load_encoder,
+    open_store,
+)
 from src.hardware import rss_mb, snapshot
 from src.paths import ART, RESULTS, corpus_db, ensure_dirs
 from src.resultsio import write_json
@@ -109,13 +116,22 @@ def bench(con, device):
     return report
 
 
-def encode_full(con, device, batch_size, fp16, force=False, kind="a"):
+def output_stem(model_name, kind):
+    name = canonical_model_name(model_name)
+    if name == MODEL_NAME:
+        return "emb_384_tags" if kind == "b" else "emb_384"
+    slug = name.rsplit("/", 1)[-1].replace(".", "").replace("-", "_")
+    return f"emb_{slug}_tags" if kind == "b" else f"emb_{slug}"
+
+
+def encode_full(con, device, batch_size, fp16, force=False, kind="a", model_name=MODEL_NAME):
     digest = corpus_fingerprint_rows(
         con.execute("SELECT book_id, work_id FROM books ORDER BY row_id")
     )
-    key, payload = config_key(kind, fp16, digest)
+    recorded_name = canonical_model_name(model_name)
+    key, payload = config_key(kind, fp16, digest, model_name=recorded_name)
     n = con.execute("SELECT count(*) FROM books").fetchone()[0]
-    stem = "emb_384_tags" if kind == "b" else "emb_384"
+    stem = output_stem(model_name, kind)
     emb_path = ART / f"{stem}.npy"
     meta_path = ART / f"{stem}.meta.json"
     progress_path = ART / f"{stem}.progress.json"
@@ -135,8 +151,29 @@ def encode_full(con, device, batch_size, fp16, force=False, kind="a"):
     if done >= n and meta_path.exists():
         log("embeddings already complete")
         return
-    store = open_store(emb_path, n, EMBED_DIM, mode="w+" if done == 0 else "r+")
-    model = load_encoder(device, fp16=fp16)
+    model = load_encoder(device, fp16=fp16, model_name=model_name)
+    dim = int(model.get_sentence_embedding_dimension())
+    prompts = getattr(model, "prompts", None)
+    log(f"dim={dim} prompts={prompts}")
+    payload["prompts"] = prompts if isinstance(prompts, dict) else None
+    payload["document_prefix"] = None
+    payload["model"] = recorded_name
+    payload["model_source"] = model_name
+    payload["query_prefix"] = (
+        "Represent this sentence for searching relevant passages: " if "bge-" in recorded_name.lower() else None
+    )
+    if fp16 and done == 0:
+        fp32_model = load_encoder(device, fp16=False, model_name=model_name)
+        sample_ids, sample_texts = fetch_texts(con, kind, limit=64, offset=0)
+        base = encode_batch(fp32_model, sample_texts, 32)
+        alt = encode_batch(model, sample_texts, 32)
+        cos = np.sum(base * alt, axis=1)
+        log(f"fp16 cosine mean={float(cos.mean()):.6f} min={float(cos.min()):.6f}")
+        if float(cos.min()) < 0.995:
+            raise SystemExit("fp16 cosine below 0.995; rerun with --fp32")
+        del fp32_model
+        payload["fp16_cosine_min"] = float(cos.min())
+    store = open_store(emb_path, n, dim, mode="w+" if done == 0 else "r+")
     import torch
     chunk = 8192
     started = time.perf_counter()
@@ -148,7 +185,7 @@ def encode_full(con, device, batch_size, fp16, force=False, kind="a"):
         if ids[0] != done:
             raise SystemExit(f"row_id gap: expected {done}, got {ids[0]}")
         emb = encode_batch(model, texts, batch_size)
-        if emb.shape != (len(ids), EMBED_DIM):
+        if emb.shape != (len(ids), dim):
             raise SystemExit(f"unexpected embedding shape {emb.shape}")
         store[done:done + len(ids)] = emb
         store.flush()
@@ -184,6 +221,7 @@ def main():
     parser.add_argument("--fp16", action="store_true")
     parser.add_argument("--fp32", action="store_true")
     parser.add_argument("--kind", choices=["a", "b"], default="a")
+    parser.add_argument("--model", default=MODEL_NAME)
     args = parser.parse_args()
     ensure_dirs()
     db = corpus_db()
@@ -197,7 +235,7 @@ def main():
     batch = args.batch_size
     fp16 = False
     bench_path = RESULTS / "encode_bench.json"
-    if bench_path.exists():
+    if args.model == MODEL_NAME and bench_path.exists():
         saved = json.loads(bench_path.read_text(encoding="utf-8"))
         batch = batch or int(saved["chosen_batch"])
         fp16 = bool(saved.get("fp16_accepted"))
@@ -208,8 +246,8 @@ def main():
         fp16 = False
     if device != "cuda":
         fp16 = False
-    log(f"device={device} batch={batch} fp16={fp16} kind={args.kind}")
-    encode_full(con, device, batch, fp16, force=args.force, kind=args.kind)
+    log(f"device={device} batch={batch} fp16={fp16} kind={args.kind} model={args.model}")
+    encode_full(con, device, batch, fp16, force=args.force, kind=args.kind, model_name=args.model)
 
 
 if __name__ == "__main__":

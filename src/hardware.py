@@ -35,7 +35,24 @@ def snapshot():
 
 
 def rss_mb():
+    # RSS процесса в мегабайтах (1024**2). Это рабочий набор, не размер файла индекса.
     return psutil.Process().memory_info().rss / (1024 ** 2)
+
+
+def memory_report():
+    info = psutil.Process().memory_info()
+    out = {"rss_mb": info.rss / (1024 ** 2)}
+    peak = getattr(info, "peak_wset", None)
+    if peak:
+        out["peak_wset_mb"] = peak / (1024 ** 2)
+    try:
+        import torch
+        if torch.cuda.is_available():
+            out["vram_allocated_mb"] = torch.cuda.memory_allocated() / (1024 ** 2)
+            out["vram_reserved_mb"] = torch.cuda.memory_reserved() / (1024 ** 2)
+    except Exception:
+        pass
+    return out
 
 
 def short_hardware(info):

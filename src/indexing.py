@@ -91,6 +91,40 @@ def build_ivf(emb_path, out_path, nlist=1024, nprobe=16, train_size=100_000, see
     }
 
 
+def build_ivfpq(emb_path, out_path, nlist=1024, m=48, nbits=8, nprobe=16, train_size=100_000, seed=42, step=100_000):
+    faiss = _faiss()
+    mm = load_memmap(emb_path)
+    n, dim = mm.shape
+    if int(dim) % int(m) != 0:
+        raise ValueError(f"dim {dim} is not divisible by m {m}")
+    rng = np.random.default_rng(seed)
+    take = min(int(train_size), n)
+    chosen = np.sort(rng.choice(n, size=take, replace=False))
+    train = np.ascontiguousarray(mm[chosen])
+    quantizer = faiss.IndexFlatIP(dim)
+    index = faiss.IndexIVFPQ(quantizer, dim, int(nlist), int(m), int(nbits), faiss.METRIC_INNER_PRODUCT)
+    started = time.perf_counter()
+    index.train(train)
+    for begin in range(0, n, step):
+        block = np.ascontiguousarray(mm[begin:begin + step])
+        index.add(block)
+    index.nprobe = int(nprobe)
+    out_path = Path(out_path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    faiss.write_index(index, str(out_path))
+    return {
+        "n": int(n),
+        "dim": int(dim),
+        "seconds": time.perf_counter() - started,
+        "bytes": out_path.stat().st_size,
+        "index_type": "IVFPQ",
+        "nlist": int(nlist),
+        "m": int(m),
+        "nbits": int(nbits),
+        "nprobe": int(nprobe),
+    }
+
+
 def set_search_params(index, kind, value):
     if kind == "efSearch":
         index.hnsw.efSearch = int(value)

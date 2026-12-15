@@ -1,0 +1,72 @@
+[
+  {
+    "index": "flat.faiss",
+    "emb": "emb_384.npy",
+    "exists": true,
+    "ntotal": 520000,
+    "dim": 384,
+    "emb_shape": [
+      520000,
+      384
+    ],
+    "bytes": 798720045,
+    "reconstruct_max_abs": 0.0,
+    "self_miss_of_8": 0
+  },
+  {
+    "index": "flat_tags.faiss",
+    "emb": "emb_384_tags.npy",
+    "exists": true,
+    "ntotal": 520000,
+    "dim": 384,
+    "emb_shape": [
+      520000,
+      384
+    ],
+    "bytes": 798720045,
+    "reconstruct_max_abs": 0.0,
+    "self_miss_of_8": 0
+  },
+  {
+    "index": "flat_d128.faiss",
+    "emb": "emb_128.npy",
+    "exists": true,
+    "ntotal": 520000,
+    "dim": 128,
+    "emb_shape": [
+      520000,
+      128
+    ],
+    "bytes": 266240045,
+    "reconstruct_max_abs": 0.0,
+    "self_miss_of_8": 0
+  },
+  {
+    "index": "flat_d64.faiss",
+    "emb": "emb_64.npy",
+    "exists": true,
+    "ntotal": 520000,
+    "dim": 64,
+    "emb_shape": [
+      520000,
+      64
+    ],
+    "bytes": 133120045,
+    "reconstruct_max_abs": 0.0,
+    "self_miss_of_8": 0
+  },
+  {
+    "index": "hnsw_m32.faiss",
+    "emb": "emb_384.npy",
+    "exists": true,
+    "ntotal": 520000,
+    "dim": 384,
+    "emb_shape": [
+      520000,
+      384
+    ],
+    "bytes": 940227426,
+    "reconstruct_max_abs": 0.0,
+    "self_miss_of_8": 0
+  }
+]

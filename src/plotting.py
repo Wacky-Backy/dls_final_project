@@ -8,7 +8,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
-from src.paths import ART, FIGURES
+from src.paths import ART, FIGURES, RESULTS
 
 plt.rcParams["font.family"] = "DejaVu Sans"
 
@@ -225,15 +225,72 @@ def plot_index_files():
 
 
 def plot_quant_latency(quant):
-    fp32 = (quant.get("fp32_single_ms") or {}).get("mean_ms")
-    int8 = (quant.get("int8_single_ms") or {}).get("mean_ms")
+    if not quant or quant.get("status") not in (None, "ok"):
+        return None
+    fp32 = quant.get("fp32_single_ms_mean")
+    int8 = quant.get("int8_single_ms_mean")
+    if fp32 is None or int8 is None:
+        fp32 = (quant.get("fp32_single_ms") or {}).get("mean_ms")
+        int8 = (quant.get("int8_single_ms") or {}).get("mean_ms")
     if fp32 is None or int8 is None:
         return None
     fig, ax = plt.subplots(figsize=(5.4, 4.2))
     ax.bar(["FP32 CPU", "INT8 CPU"], [fp32, int8], color=["#6e625c", "#c4a574"])
     ax.set_ylabel("среднее, мс")
-    ax.set_title("Кодирование одного запроса")
+    ax.set_title("Кодирование одного запроса, ONNX")
     return _save(fig, "quant_latency.png")
+
+
+def plot_pareto():
+    path = RESULTS / "pareto_points.json"
+    if not path.exists():
+        return None
+    points = json.loads(path.read_text(encoding="utf-8"))
+    if len(points) < 3:
+        return None
+    fig, axes = plt.subplots(1, 2, figsize=(11.2, 4.2))
+    for ax, key, xlabel in (
+        (axes[0], "p50_ms", "поиск по индексу, медиана, мс"),
+        (axes[1], "mb", "файл индекса, МБ"),
+    ):
+        ax.scatter([row[key] for row in points], [row["ndcg"] for row in points], color="#8c5a4a")
+        for row in points:
+            ax.annotate(row["name"], (row[key], row["ndcg"]), textcoords="offset points", xytext=(4, 3), fontsize=8)
+        if key == "p50_ms":
+            ax.set_xscale("log")
+        ax.set_xlabel(xlabel)
+        ax.set_ylabel("nDCG@10, test")
+    axes[0].set_title("Качество и задержка")
+    axes[1].set_title("Качество и память")
+    return _save(fig, "pareto.png")
+
+
+def plot_scalability():
+    path = RESULTS / "scalability.json"
+    if not path.exists():
+        return None
+    sizes = json.loads(path.read_text(encoding="utf-8")).get("sizes") or []
+    if len(sizes) < 2:
+        return None
+    ns = [row["n"] / 1000 for row in sizes]
+    fig, axes = plt.subplots(1, 3, figsize=(11.4, 3.8))
+    axes[0].plot(ns, [row["flat_p50_ms"] for row in sizes], marker="o", color="#8c5a4a", label="точный")
+    axes[0].plot(ns, [row["hnsw_p50_ms"] for row in sizes], marker="o", color="#c4a574", label="HNSW")
+    axes[0].set_title("Медиана поиска")
+    axes[0].set_xlabel("тысяч книг")
+    axes[0].set_ylabel("мс")
+    axes[0].legend()
+    axes[1].plot(ns, [row["flat_bytes"] / 1e6 for row in sizes], marker="o", color="#8c5a4a", label="точный")
+    axes[1].plot(ns, [row["hnsw_bytes"] / 1e6 for row in sizes], marker="o", color="#c4a574", label="HNSW")
+    axes[1].set_title("Файл индекса")
+    axes[1].set_xlabel("тысяч книг")
+    axes[1].set_ylabel("МБ")
+    axes[1].legend()
+    axes[2].plot(ns, [row["ann_recall_10"] for row in sizes], marker="o", color="#8c5a4a")
+    axes[2].set_ylim(0.94, 1.0)
+    axes[2].set_title("ANN Recall@10 относительно точного")
+    axes[2].set_xlabel("тысяч книг")
+    return _save(fig, "scalability.png")
 
 
 def render_all(stats=None, analysis=None, records=None, quant=None):
@@ -249,6 +306,8 @@ def render_all(stats=None, analysis=None, records=None, quant=None):
         plot_ann_latency(records),
         plot_ndcg_latency(records),
         plot_index_files(),
+        plot_scalability(),
+        plot_pareto(),
     ])
     if quant:
         made.append(plot_quant_latency(quant))

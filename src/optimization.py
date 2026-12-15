@@ -40,6 +40,7 @@ def load_pca(path):
 
 
 def quantize_transformer(model):
+    """Динамический INT8 только для Linear. Если слои не заменились, это не INT8."""
     import torch
 
     linear = torch.nn.Linear
@@ -47,7 +48,27 @@ def quantize_transformer(model):
         from torch.ao.quantization import quantize_dynamic
     except ImportError:
         from torch.quantization import quantize_dynamic
+    engines = list(getattr(torch.backends.quantized, "supported_engines", []) or [])
+    chosen = None
+    for name in ("fbgemm", "qnnpack", "onednn"):
+        if name in engines:
+            try:
+                torch.backends.quantized.engine = name
+                chosen = name
+                break
+            except Exception:
+                continue
     module = model._first_module().auto_model
     quantized = quantize_dynamic(module, {linear}, dtype=torch.qint8)
+    names = [type(child).__name__ for child in quantized.modules()]
+    replaced = sum(1 for name in names if "Quant" in name or "Dynamic" in name)
+    if replaced == 0:
+        raise RuntimeError(
+            "quantize_dynamic не заменил ни одного Linear. "
+            f"engine={chosen or getattr(torch.backends.quantized, 'engine', None)} "
+            f"supported={engines}"
+        )
     model._first_module().auto_model = quantized
+    model.bookmood_quant_engine = chosen
+    model.bookmood_quant_modules = replaced
     return model

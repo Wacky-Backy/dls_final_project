@@ -11,7 +11,8 @@ import streamlit as st
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from src.embeddings import encode_batch, load_encoder
+from src.constants import MODEL_NAME
+from src.embeddings import encode_batch, format_query, load_encoder
 from src.indexing import open_index, set_search_params
 from src.optimization import load_pca, project
 from src.paths import ART, FIGURES, RESULTS, corpus_db
@@ -41,10 +42,14 @@ def placeholder_ok():
 
 
 @st.cache_resource
-def load_model():
+def load_model(model_name=MODEL_NAME):
     import torch
     device = "cuda" if torch.cuda.is_available() else "cpu"
-    return load_encoder(device, fp16=False)
+    source = model_name
+    if "bge" in str(model_name):
+        local = ROOT / "models" / "bge-small-en-v1.5"
+        source = str(local) if local.exists() else model_name
+    return load_encoder(device, fp16=False, model_name=source)
 
 
 @st.cache_resource
@@ -52,6 +57,8 @@ def load_search_index(path, ef_search):
     index = open_index(path)
     if ef_search and hasattr(index, "hnsw"):
         set_search_params(index, "efSearch", ef_search)
+    if "IVF" in type(index).__name__:
+        set_search_params(index, "nprobe", 64)
     return index
 
 
@@ -82,6 +89,8 @@ def available_indexes():
     if not folder.exists():
         return found
     for path in sorted(folder.glob("*.faiss")):
+        if path.name.startswith("scale_"):
+            continue
         found.append(path)
     return found
 
@@ -140,7 +149,12 @@ def load_pca_bundle():
     return load_pca(path)
 
 
-def vector_for_index(model, text, index):
+def vector_for_index(text, index, index_name):
+    if "bge" in index_name:
+        model = load_model("BAAI/bge-small-en-v1.5")
+        text = format_query(text, "BAAI/bge-small-en-v1.5")
+    else:
+        model = load_model()
     started = time.perf_counter()
     vector = encode_batch(model, [text], 1)[0]
     encode_ms = (time.perf_counter() - started) * 1000
@@ -250,8 +264,7 @@ def main():
                 st.info("Сначала напишите описание.")
             else:
                 index = load_search_index(str(ART / "indexes" / choice), 128 if "hnsw" in choice else 0)
-                model = load_model()
-                vector, encode_ms, project_ms = vector_for_index(model, text, index)
+                vector, encode_ms, project_ms = vector_for_index(text, index, choice)
                 t0 = time.perf_counter()
                 hits = search_vectors(index, vector, k, load_works())
                 search_ms = (time.perf_counter() - t0) * 1000
@@ -284,11 +297,19 @@ def main():
         k2 = st.slider("Похожие книги", 5, 20, 10, key="simk")
         if st.button("Найти похожие") and picked is not None:
             index = load_search_index(str(ART / "indexes" / choice), 128 if "hnsw" in choice else 0)
-            t0 = time.perf_counter()
-            vector = np.asarray(index.reconstruct(int(picked["row_id"])), dtype=np.float32)
+            try:
+                vector = np.asarray(index.reconstruct(int(picked["row_id"])), dtype=np.float32)
+            except Exception:
+                st.error("Этот индекс не отдаёт исходный вектор книги. Для похожих книг выберите точный индекс или HNSW.")
+                vector = None
+            t0 = time.perf_counter() if vector is not None else None
             origin = con.execute("SELECT work_id FROM books WHERE row_id=?", (int(picked["row_id"]),)).fetchone()
-            hits = search_vectors(index, vector, k2, load_works(), exclude_row=int(picked["row_id"]), exclude_work=origin["work_id"])
-            search_ms = (time.perf_counter() - t0) * 1000
+            if vector is None:
+                hits = []
+                search_ms = 0.0
+            else:
+                hits = search_vectors(index, vector, k2, load_works(), exclude_row=int(picked["row_id"]), exclude_work=origin["work_id"])
+                search_ms = (time.perf_counter() - t0) * 1000
             st.caption(f"Поиск по индексу {search_ms:.1f} мс. Вектор взят из индекса, без повторного кодирования текста.")
             rows = lookup(con, [row for row, _ in hits])
             scores = {row: score for row, score in hits}
@@ -298,7 +319,11 @@ def main():
                     st.markdown(card(row, scores[int(row["row_id"])]), unsafe_allow_html=True)
 
     with tab_lab:
-        st.write(f"Размер каталога: **{n_books:,}** книг. Модель: `sentence-transformers/all-MiniLM-L6-v2` (384 измерения).")
+        st.write(
+            f"Размер каталога: **{n_books:,}** книг. "
+            f"Запрос к индексам MiniLM кодирует `{MODEL_NAME}`. "
+            "Индекс с `bge` в имени кодирует `BAAI/bge-small-en-v1.5` с префиксом запроса."
+        )
         st.write("Индексы: " + ", ".join(names))
         csv_path = RESULTS / "experiments.csv"
         if csv_path.exists():
@@ -313,4 +338,5 @@ def main():
         st.caption("Косинусная близость — это оценка в пространстве эмбеддингов, а не вероятность, что книга релевантна.")
 
 
-main()
+if __name__ == "__main__":
+    main()

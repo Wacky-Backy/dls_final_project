@@ -1,0 +1,55 @@
+{
+  "threads": 6,
+  "types_before": {
+    "BertModel": 1,
+    "BertEmbeddings": 1,
+    "Embedding": 3,
+    "LayerNorm": 13,
+    "Dropout": 19,
+    "BertEncoder": 1,
+    "ModuleList": 1,
+    "BertLayer": 6,
+    "BertAttention": 6,
+    "BertSelfAttention": 6,
+    "Linear": 37,
+    "BertSelfOutput": 6,
+    "BertIntermediate": 6,
+    "GELUActivation": 6,
+    "BertOutput": 6,
+    "BertPooler": 1,
+    "Tanh": 1
+  },
+  "types_after": {
+    "BertModel": 1,
+    "BertEmbeddings": 1,
+    "Embedding": 3,
+    "LayerNorm": 13,
+    "Dropout": 19,
+    "BertEncoder": 1,
+    "ModuleList": 1,
+    "BertLayer": 6,
+    "BertAttention": 6,
+    "BertSelfAttention": 6,
+    "Linear": 37,
+    "BertSelfOutput": 6,
+    "BertIntermediate": 6,
+    "GELUActivation": 6,
+    "BertOutput": 6,
+    "BertPooler": 1,
+    "Tanh": 1
+  },
+  "max_abs_raw_same_object": 0.0,
+  "cosine_norm_same_object": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "max_abs_raw_vs_fresh_fp32": 0.0,
+  "cosine_vs_fresh_fp32": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "quantized_types": {},
+  "quantized_modules": 0
+}

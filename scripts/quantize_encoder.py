@@ -73,6 +73,8 @@ def main():
         fp32_time = time.perf_counter() - t0
         quantize_transformer(fp32)
         after = module_bytes(fp32)
+        report["quant_engine"] = getattr(fp32, "bookmood_quant_engine", None)
+        report["quantized_modules"] = int(getattr(fp32, "bookmood_quant_modules", 0))
         t1 = time.perf_counter()
         int8_emb = encode_batch(fp32, texts, 16)
         int8_time = time.perf_counter() - t1
@@ -132,7 +134,7 @@ def main():
             ("query_int8_cpu", int8_metrics, summarize_times(int8_lat)),
         ):
             record = {
-                "experiment_id": name + "_trackA_test",
+                "experiment_id": name + "_v2_trackA_test",
                 "dataset_version": "goodreads-work-v1",
                 "corpus_size": int(stored.shape[0]),
                 "query_split": "test",
@@ -154,7 +156,8 @@ def main():
     except Exception:
         report["traceback"] = traceback.format_exc()
         print(report["traceback"])
-    (RESULTS / "quantization.json").write_text(json.dumps(report, indent=2, default=str), encoding="utf-8")
+    # Исторический quantization.json не перезаписывается: тот прогон не заменил Linear.
+    (RESULTS / "quantization_rerun.json").write_text(json.dumps(report, indent=2, default=str), encoding="utf-8")
     print(report["status"])
 
 

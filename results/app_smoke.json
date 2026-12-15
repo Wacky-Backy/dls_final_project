@@ -1,0 +1,284 @@
+{
+  "corpus": 520000,
+  "placeholder": true,
+  "empty_query": true,
+  "indexes": [
+    {
+      "name": "flat.faiss",
+      "bytes": 798720045,
+      "ntotal": 520000,
+      "dim": 384,
+      "bge_prefix": false,
+      "hits": 10,
+      "titles": [
+        "A Beautiful Mourning",
+        "Winter Grief, Summer Grace",
+        "A Cold Season"
+      ],
+      "blank_title": false,
+      "similar_hits": 10,
+      "similar_kept_self": false,
+      "title_lookup": 8,
+      "status": "ok"
+    },
+    {
+      "name": "flat_bge.faiss",
+      "bytes": 798720045,
+      "ntotal": 520000,
+      "dim": 384,
+      "bge_prefix": true,
+      "hits": 10,
+      "titles": [
+        "Quiet Lantern: A Novel in Verse",
+        "Because The Bright World Weeps",
+        "The Winter’s Child: A Haunting Story of Grief and Hope"
+      ],
+      "blank_title": false,
+      "similar_hits": 10,
+      "similar_kept_self": false,
+      "title_lookup": 8,
+      "status": "ok"
+    },
+    {
+      "name": "flat_d128.faiss",
+      "bytes": 266240045,
+      "ntotal": 520000,
+      "dim": 128,
+      "bge_prefix": false,
+      "projected": true,
+      "hits": 10,
+      "titles": [
+        "A Beautiful Mourning",
+        "A Cold Season",
+        "Dead Of Winter (The Beautiful Dead, #2)"
+      ],
+      "blank_title": false,
+      "similar_hits": 10,
+      "similar_kept_self": false,
+      "title_lookup": 8,
+      "status": "ok"
+    },
+    {
+      "name": "flat_d192.faiss",
+      "bytes": 399360045,
+      "ntotal": 520000,
+      "dim": 192,
+      "bge_prefix": false,
+      "projected": true,
+      "hits": 10,
+      "titles": [
+        "A Beautiful Mourning",
+        "Winter Grief, Summer Grace",
+        "A Cold Season"
+      ],
+      "blank_title": false,
+      "similar_hits": 10,
+      "similar_kept_self": false,
+      "title_lookup": 8,
+      "status": "ok"
+    },
+    {
+      "name": "flat_d256.faiss",
+      "bytes": 532480045,
+      "ntotal": 520000,
+      "dim": 256,
+      "bge_prefix": false,
+      "projected": true,
+      "hits": 10,
+      "titles": [
+        "Winter Grief, Summer Grace",
+        "A Beautiful Mourning",
+        "A Cold Season"
+      ],
+      "blank_title": false,
+      "similar_hits": 10,
+      "similar_kept_self": false,
+      "title_lookup": 8,
+      "status": "ok"
+    },
+    {
+      "name": "flat_d320.faiss",
+      "bytes": 665600045,
+      "ntotal": 520000,
+      "dim": 320,
+      "bge_prefix": false,
+      "projected": true,
+      "hits": 10,
+      "titles": [
+        "Winter Grief, Summer Grace",
+        "A Beautiful Mourning",
+        "A Decembered Grief: Living with Loss While Others Celebrating"
+      ],
+      "blank_title": false,
+      "similar_hits": 10,
+      "similar_kept_self": false,
+      "title_lookup": 8,
+      "status": "ok"
+    },
+    {
+      "name": "flat_d64.faiss",
+      "bytes": 133120045,
+      "ntotal": 520000,
+      "dim": 64,
+      "bge_prefix": false,
+      "projected": true,
+      "hits": 10,
+      "titles": [
+        "Seasons",
+        "A Cold Season",
+        "A Beautiful Mourning"
+      ],
+      "blank_title": false,
+      "similar_hits": 10,
+      "similar_kept_self": false,
+      "title_lookup": 8,
+      "status": "ok"
+    },
+    {
+      "name": "flat_d96.faiss",
+      "bytes": 199680045,
+      "ntotal": 520000,
+      "dim": 96,
+      "bge_prefix": false,
+      "projected": true,
+      "hits": 10,
+      "titles": [
+        "A Cold Season",
+        "A Beautiful Mourning",
+        "Winter's Bloom"
+      ],
+      "blank_title": false,
+      "similar_hits": 10,
+      "similar_kept_self": false,
+      "title_lookup": 8,
+      "status": "ok"
+    },
+    {
+      "name": "flat_tags.faiss",
+      "bytes": 798720045,
+      "ntotal": 520000,
+      "dim": 384,
+      "bge_prefix": false,
+      "hits": 10,
+      "titles": [
+        "Winter Grief, Summer Grace",
+        "A Beautiful Mourning",
+        "In the Winter Dark"
+      ],
+      "blank_title": false,
+      "similar_hits": 10,
+      "similar_kept_self": false,
+      "title_lookup": 8,
+      "status": "ok"
+    },
+    {
+      "name": "hnsw_m32.faiss",
+      "bytes": 940227426,
+      "ntotal": 520000,
+      "dim": 384,
+      "bge_prefix": false,
+      "hits": 10,
+      "titles": [
+        "A Beautiful Mourning",
+        "Winter Grief, Summer Grace",
+        "A Cold Season"
+      ],
+      "blank_title": false,
+      "similar_hits": 10,
+      "similar_kept_self": false,
+      "title_lookup": 8,
+      "status": "ok"
+    },
+    {
+      "name": "hnsw_m32_bge.faiss",
+      "bytes": 940227426,
+      "ntotal": 520000,
+      "dim": 384,
+      "bge_prefix": true,
+      "hits": 10,
+      "titles": [
+        "Quiet Lantern: A Novel in Verse",
+        "The Winter’s Child: A Haunting Story of Grief and Hope",
+        "Confusing the Seasons"
+      ],
+      "blank_title": false,
+      "similar_hits": 10,
+      "similar_kept_self": false,
+      "title_lookup": 8,
+      "status": "ok"
+    },
+    {
+      "name": "hnsw_m32_d256.faiss",
+      "bytes": 673987426,
+      "ntotal": 520000,
+      "dim": 256,
+      "bge_prefix": false,
+      "projected": true,
+      "hits": 10,
+      "titles": [
+        "Winter Grief, Summer Grace",
+        "A Beautiful Mourning",
+        "A Cold Season"
+      ],
+      "blank_title": false,
+      "similar_hits": 10,
+      "similar_kept_self": false,
+      "title_lookup": 8,
+      "status": "ok"
+    },
+    {
+      "name": "hnsw_m32_d320.faiss",
+      "bytes": 807107426,
+      "ntotal": 520000,
+      "dim": 320,
+      "bge_prefix": false,
+      "projected": true,
+      "hits": 10,
+      "titles": [
+        "Winter Grief, Summer Grace",
+        "A Beautiful Mourning",
+        "A Decembered Grief: Living with Loss While Others Celebrating"
+      ],
+      "blank_title": false,
+      "similar_hits": 10,
+      "similar_kept_self": false,
+      "title_lookup": 8,
+      "status": "ok"
+    },
+    {
+      "name": "ivf_n1024.faiss",
+      "bytes": 804461195,
+      "ntotal": 520000,
+      "dim": 384,
+      "bge_prefix": false,
+      "hits": 10,
+      "titles": [
+        "A Beautiful Mourning",
+        "Winter Grief, Summer Grace",
+        "A Cold Season"
+      ],
+      "blank_title": false,
+      "similar_error": "RuntimeError",
+      "title_lookup": 8,
+      "status": "ok"
+    },
+    {
+      "name": "ivfpq_n1024_m48.faiss",
+      "bytes": 31094452,
+      "ntotal": 520000,
+      "dim": 384,
+      "bge_prefix": false,
+      "hits": 10,
+      "titles": [
+        "Death on a Cold Night",
+        "The Dead of Winter",
+        "Twisted Winter"
+      ],
+      "blank_title": false,
+      "similar_error": "RuntimeError",
+      "title_lookup": 8,
+      "status": "ok"
+    }
+  ],
+  "missing_cover_row": false
+}

@@ -1,0 +1,9 @@
+[
+  {"name": "точный MiniLM", "ndcg": 0.014393, "p50_ms": 30.8, "mb": 798.7, "source": "flat_trackA_test и замер поиска dev"},
+  {"name": "HNSW ef128", "ndcg": 0.014345, "p50_ms": 0.84, "mb": 940.2, "source": "hnsw test nDCG из bootstrap, поиск p50 прежнего замера"},
+  {"name": "точный BGE", "ndcg": 0.014310, "p50_ms": 31.8, "mb": 798.7, "source": "bge_flat_trackA_test; поиск — mood_latency, короткий запрос"},
+  {"name": "PCA-320 HNSW", "ndcg": 0.013019, "p50_ms": 0.649, "mb": 807.1, "source": "pca320_hnsw_ef128_test и pca320_hnsw_ef128_latency"},
+  {"name": "PCA-256 HNSW", "ndcg": 0.013203, "p50_ms": 0.428, "mb": 674.0, "source": "pca256_hnsw_ef128_test и pca256_hnsw_ef128_latency"},
+  {"name": "IVF nprobe 64", "ndcg": 0.013499, "p50_ms": 2.093, "mb": 804.5, "source": "ivfflat_n1024_p64_test и ivf_nprobe64_latency"},
+  {"name": "IVF-PQ", "ndcg": 0.011557, "p50_ms": 1.352, "mb": 31.1, "source": "ivfpq_n1024_p64_test и ivfpq_nprobe64_latency"}
+]

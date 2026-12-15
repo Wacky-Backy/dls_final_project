@@ -1,0 +1,34 @@
+{
+  "hybrid_minilm": {
+    "ndcg_mean": 0.01881148537837309,
+    "relevant_only_in_bm25_top50_mean": 0.17125,
+    "queries_with_lexical_only_relevant": 85,
+    "paired_vs_exact_ndcg": {
+      "metric": "ndcg_10",
+      "n": 800,
+      "mean_left": 0.018811485378373082,
+      "mean_right": 0.014097540303596454,
+      "delta": 0.004713945074776629,
+      "ci95_low": 0.0013169542183268106,
+      "ci95_high": 0.008593570527133491,
+      "bootstrap_p_two_sided": 0.008,
+      "ci_excludes_zero": true
+    }
+  },
+  "hybrid_bge": {
+    "ndcg_mean": 0.019043848688646094,
+    "relevant_only_in_bm25_top50_mean": 0.1575,
+    "queries_with_lexical_only_relevant": 85,
+    "paired_vs_exact_ndcg": {
+      "metric": "ndcg_10",
+      "n": 800,
+      "mean_left": 0.019043848688646087,
+      "mean_right": 0.016199651068332207,
+      "delta": 0.0028441976203138807,
+      "ci95_low": 0.00016821185158805382,
+      "ci95_high": 0.005776101866104726,
+      "bootstrap_p_two_sided": 0.0388,
+      "ci_excludes_zero": true
+    }
+  }
+}

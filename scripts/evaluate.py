@@ -11,7 +11,8 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from src.constants import MODEL_NAME, SEED
-from src.embeddings import encode_batch, load_encoder
+from src.embeddings import encode_batch, format_query, load_encoder
+from src.optimization import load_pca, project
 from src.evaluation import ann_recall_at_k, mean_metric, mrr_at_k, ndcg_at_k, recall_at_k, summarize_times
 from src.hardware import rss_mb, short_hardware, snapshot
 from src.indexing import open_index, set_search_params
@@ -156,7 +157,7 @@ def evaluate_dense(args):
         "corpus_size": int(emb.shape[0]),
         "query_split": args.split,
         "query_count": len(queries),
-        "model": MODEL_NAME,
+        "model": args.model,
         "representation": args.representation,
         "embedding_dimension": int(emb.shape[1]),
         "index_type": args.index_type,
@@ -166,6 +167,7 @@ def evaluate_dense(args):
         "ann_recall_10": ann10,
         "ann_recall_100": ann100,
         "rss_mb": rss_mb(),
+        "index_size_mb": round(Path(args.index).stat().st_size / 1e6, 1) if Path(args.index).exists() else "",
         "status": "ok",
         "seed": SEED,
         "threads": threads,
@@ -214,34 +216,54 @@ def evaluate_bm25(args):
     print(json.dumps(record, indent=2))
 
 
+_PCA_BUNDLE = None
+
+
+def fit_index(vector, index):
+    global _PCA_BUNDLE
+    vector = np.asarray(vector, dtype=np.float32).reshape(-1)
+    dim = int(index.d)
+    if vector.shape[-1] == dim:
+        return vector, 0.0
+    if _PCA_BUNDLE is None:
+        _PCA_BUNDLE = load_pca(ART / "pca_384.npz")
+    if _PCA_BUNDLE["components"].shape[0] < dim:
+        raise SystemExit(f"PCA has {_PCA_BUNDLE['components'].shape[0]} components, index wants {dim}")
+    started = time.perf_counter()
+    projected = project(vector.reshape(1, -1), _PCA_BUNDLE["mean"], _PCA_BUNDLE["components"][:dim])[0]
+    return projected, time.perf_counter() - started
+
+
 def measure_latency(args):
     queries = load_queries("dev")[: args.latency_n]
-    works = load_works()
     emb = np.load(args.emb, mmap_mode="r")
     index = open_index(args.index)
     if args.ef:
         set_search_params(index, "efSearch", args.ef)
+    if args.nprobe:
+        set_search_params(index, "nprobe", args.nprobe)
     import faiss
     faiss.omp_set_num_threads(int(snapshot().get("cpu_physical") or 4))
     con = sqlite3.connect(corpus_db())
     device = "cuda" if __import__("torch").cuda.is_available() else "cpu"
-    model = load_encoder(device, fp16=False)
+    model = load_encoder(device, fp16=False, model_name=args.model)
     import torch
     warmup = min(20, len(queries))
     for query in queries[:warmup]:
-        vector = np.asarray(emb[int(query["row_id"])], dtype=np.float32)
+        vector, _ = fit_index(np.asarray(emb[int(query["row_id"])], dtype=np.float32), index)
         faiss_search(index, vector, 10)
-        encode_batch(model, [query_text(con, query["row_id"])[:180]], 1)
+        encode_batch(model, [format_query(query_text(con, query["row_id"])[:180], args.model)], 1)
     search_times = []
     encode_times = []
+    project_times = []
     e2e_times = []
     for query in queries:
-        vector = np.asarray(emb[int(query["row_id"])], dtype=np.float32)
+        stored, project_stored = fit_index(np.asarray(emb[int(query["row_id"])], dtype=np.float32), index)
         t0 = time.perf_counter()
-        faiss_search(index, vector, 10)
+        faiss_search(index, stored, 10)
         search_times.append(time.perf_counter() - t0)
         title = con.execute("SELECT title FROM books WHERE row_id=?", (int(query["row_id"]),)).fetchone()[0]
-        short = clean_user_query(title)[:180]
+        short = format_query(clean_user_query(title)[:180], args.model)
         if device == "cuda":
             torch.cuda.synchronize()
         t1 = time.perf_counter()
@@ -249,25 +271,28 @@ def measure_latency(args):
         if device == "cuda":
             torch.cuda.synchronize()
         encode_times.append(time.perf_counter() - t1)
+        projected, project_s = fit_index(encoded[0], index)
+        project_times.append(project_s)
         t2 = time.perf_counter()
-        hits = faiss_search(index, encoded[0], 10)
+        hits = faiss_search(index, projected, 10)
         if hits:
             ids = [row for row, _ in hits[:10]]
             con.execute(
                 f"SELECT title FROM books WHERE row_id IN ({','.join('?' for _ in ids)})",
                 ids,
             ).fetchall()
-        e2e_times.append((time.perf_counter() - t2) + encode_times[-1])
+        e2e_times.append((time.perf_counter() - t2) + encode_times[-1] + project_s)
     search = summarize_times(search_times)
     encode = summarize_times(encode_times)
+    project_ms = summarize_times(project_times)
     e2e = summarize_times(e2e_times)
     record = {
-        "experiment_id": (args.experiment_id or args.index_type) + "_latency",
+        "experiment_id": args.experiment_id if str(args.experiment_id).endswith("_latency") else (args.experiment_id or args.index_type) + "_latency",
         "dataset_version": "goodreads-work-v1",
         "corpus_size": int(emb.shape[0]),
         "query_split": "dev",
         "query_count": len(queries),
-        "model": MODEL_NAME,
+        "model": args.model,
         "representation": args.representation,
         "embedding_dimension": int(emb.shape[1]),
         "index_type": args.index_type,
@@ -281,10 +306,11 @@ def measure_latency(args):
         "encode_mean_ms": encode["mean_ms"],
         "search_mean_ms": search["mean_ms"],
         "e2e_mean_ms": e2e["mean_ms"],
+        "index_size_mb": round(Path(args.index).stat().st_size / 1e6, 1) if Path(args.index).exists() else "",
         "rss_mb": rss_mb(),
         "status": "ok",
         "seed": SEED,
-        "latency_detail": {"search": search, "encode_short": encode, "e2e": e2e},
+        "latency_detail": {"search": search, "encode_short": encode, "project": project_ms, "e2e": e2e},
     }
     append_result(record)
     print(json.dumps(record, indent=2, default=str))
@@ -301,6 +327,7 @@ def main():
     parser.add_argument("--experiment-id", default="")
     parser.add_argument("--hyperparameters", default="")
     parser.add_argument("--representation", default="title_description")
+    parser.add_argument("--model", default=MODEL_NAME)
     parser.add_argument("--ef", type=int, default=0)
     parser.add_argument("--nprobe", type=int, default=0)
     parser.add_argument("--limit", type=int, default=0)
