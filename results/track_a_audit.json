@@ -1,0 +1,71 @@
+{
+  "emb_shape": [
+    520000,
+    384
+  ],
+  "work_ids": 520000,
+  "books": 520000,
+  "row_id_min": 0,
+  "row_id_max": 519999,
+  "work_id_mismatches": 0,
+  "row_id_out_of_range": 0,
+  "missing_title_slots": 0,
+  "flat_ntotal": 520000,
+  "flat_dim": 384,
+  "flat_reconstruct_max_abs": 0.0,
+  "pca128_vs_stored_max_abs": 1.7881393432617188e-07,
+  "flat128_ntotal": 520000,
+  "flat128_dim": 128,
+  "flat128_reconstruct_max_abs": 0.0,
+  "dev_n": 800,
+  "test_n": 1000,
+  "dev_test_overlap": 0,
+  "similar_same_work": 0,
+  "similar_edges": 1335749,
+  "test": {
+    "id_mismatches": 0,
+    "self_not_first": 1,
+    "qrel_missing_rows": 0,
+    "qrel_same_work": 0,
+    "mean_n_relevant": 7.586,
+    "queries_with_hit_at_10": 88,
+    "queries_scored": 1000,
+    "recall_10": 0.01418579753579753,
+    "mrr_10": 0.03397896825396825,
+    "ndcg_10": 0.014392973566163867,
+    "mean_max_relevant_cosine": 0.43321170642226936,
+    "p50_max_relevant_cosine": 0.42506617307662964,
+    "mean_top1_cosine": 0.6645147243440152,
+    "same_author_share_in_qrel": 0.0007178571428571429
+  },
+  "dev": {
+    "id_mismatches": 0,
+    "self_not_first": 0,
+    "qrel_missing_rows": 0,
+    "qrel_same_work": 0,
+    "mean_n_relevant": 7.57,
+    "queries_with_hit_at_10": 66,
+    "queries_scored": 800,
+    "recall_10": 0.013048593767343764,
+    "mrr_10": 0.03210813492063492,
+    "ndcg_10": 0.012735584153638952,
+    "mean_max_relevant_cosine": 0.4320434276200831,
+    "p50_max_relevant_cosine": 0.4250379204750061,
+    "mean_top1_cosine": 0.6595616973564029,
+    "same_author_share_in_qrel": 0.0003869047619047619
+  },
+  "pairs": {
+    "n": 4000,
+    "random_same_author": 0.0,
+    "similar_same_author": 0.0005,
+    "random_tag_jaccard_mean": 0.013805640891584262,
+    "similar_tag_jaccard_mean": 0.27753427960927957
+  },
+  "text_check": {
+    "row_id": 80142,
+    "text_a_startswith_title": true,
+    "text_b_has_topics": true,
+    "text_a_len": 577,
+    "text_b_len": 694
+  }
+}

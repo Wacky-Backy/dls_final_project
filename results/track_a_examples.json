@@ -1,0 +1,2847 @@
+[
+  {
+    "split": "test",
+    "query_id": "A-test-0075",
+    "row_id": 360041,
+    "title": "The Select",
+    "author": "f. paul wilson",
+    "self_cosine": 1.0002467632293701,
+    "n_relevant": 6,
+    "relevant": [
+      {
+        "row_id": 184029,
+        "title": "A Latent Dark",
+        "cosine": 0.2901,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 365575,
+        "title": "Strange Places (Finding Tayna, #1)",
+        "cosine": 0.2894,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 152160,
+        "title": "Unstable Prototypes (Big Sigma, #2)",
+        "cosine": 0.2593,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 41894,
+        "title": "The Hour Before Dark",
+        "cosine": 0.2442,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 452662,
+        "title": "Hunting in Hell (De La Roca Chronicles, #1-2)",
+        "cosine": 0.0835,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 227914,
+        "title": "John Gone (The Diaspora Trilogy, #1)",
+        "cosine": 0.0833,
+        "same_author": false,
+        "rank": null
+      }
+    ],
+    "top": [
+      {
+        "row_id": 320960,
+        "title": "Heartsick",
+        "cosine": 0.5861,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 508931,
+        "title": "Dr. Quinn, Medicine Woman",
+        "cosine": 0.5714,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 500379,
+        "title": "The Remedy (The Program, #3)",
+        "cosine": 0.5559,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 129706,
+        "title": "Under Current Conditions",
+        "cosine": 0.5541,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 415620,
+        "title": "Impenetrable: Let No One In",
+        "cosine": 0.5404,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 96059,
+        "title": "The Real Deal",
+        "cosine": 0.5315,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 85261,
+        "title": "The Inconceivable Life of Quinn",
+        "cosine": 0.5227,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 518914,
+        "title": "In Hot Pursuit",
+        "cosine": 0.5187,
+        "same_author": false,
+        "in_qrel": false
+      }
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "A-test-0128",
+    "row_id": 1646,
+    "title": "Power Exchange (Power Exchange, #1)",
+    "author": "a.j.  rose",
+    "self_cosine": 0.9999721646308899,
+    "n_relevant": 4,
+    "relevant": [
+      {
+        "row_id": 279209,
+        "title": "Deliver Us (Deliver Us, #1)",
+        "cosine": 0.3461,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 48264,
+        "title": "The Good Boy (Boy, #1)",
+        "cosine": 0.3125,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 10492,
+        "title": "Angel and the Assassin (Angel and the Assassin, #1)",
+        "cosine": 0.2628,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 309253,
+        "title": "Leather+Lace (Opposites Attract, #2)",
+        "cosine": 0.2159,
+        "same_author": false,
+        "rank": null
+      }
+    ],
+    "top": [
+      {
+        "row_id": 492592,
+        "title": "Safeword (Power Exchange, #2)",
+        "cosine": 0.7358,
+        "same_author": true,
+        "in_qrel": false
+      },
+      {
+        "row_id": 139539,
+        "title": "Consent (Power Exchange, #3)",
+        "cosine": 0.6436,
+        "same_author": true,
+        "in_qrel": false
+      },
+      {
+        "row_id": 414934,
+        "title": "Elegy",
+        "cosine": 0.6205,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 456414,
+        "title": "Becoming (Power Exchange, #1)",
+        "cosine": 0.6109,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 231637,
+        "title": "Exchange of Power",
+        "cosine": 0.5943,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 271676,
+        "title": "Playing with Power Box Set - Books 1, 2, & 3",
+        "cosine": 0.5666,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 16694,
+        "title": "Power Questions - Build Relationships, Win New Business and Influence Others",
+        "cosine": 0.5584,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 463577,
+        "title": "The Power of TED",
+        "cosine": 0.5551,
+        "same_author": false,
+        "in_qrel": false
+      }
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "A-test-0160",
+    "row_id": 88554,
+    "title": "Duino Elegies",
+    "author": "rainer maria rilke",
+    "self_cosine": 1.0005993843078613,
+    "n_relevant": 5,
+    "relevant": [
+      {
+        "row_id": 170915,
+        "title": "Elegy",
+        "cosine": 0.5966,
+        "same_author": false,
+        "rank": 19
+      },
+      {
+        "row_id": 508182,
+        "title": "Collected Poems",
+        "cosine": 0.555,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 318696,
+        "title": "The Selected Poems",
+        "cosine": 0.4664,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 8628,
+        "title": "Poems New and Collected",
+        "cosine": 0.431,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 114327,
+        "title": "Selected Poems of Anna Akhmatova",
+        "cosine": 0.3747,
+        "same_author": false,
+        "rank": null
+      }
+    ],
+    "top": [
+      {
+        "row_id": 142404,
+        "title": "In Praise of Mortality",
+        "cosine": 0.6915,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 362665,
+        "title": "Uncollected Poems",
+        "cosine": 0.6829,
+        "same_author": true,
+        "in_qrel": false
+      },
+      {
+        "row_id": 338167,
+        "title": "Sonnets to Orpheus and Duino Elegies",
+        "cosine": 0.6756,
+        "same_author": true,
+        "in_qrel": false
+      },
+      {
+        "row_id": 514359,
+        "title": "Eloa, or the Sister of the Angels",
+        "cosine": 0.6517,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 8830,
+        "title": "What Ridiculous Things We Could Ask of Each Other",
+        "cosine": 0.6295,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 332782,
+        "title": "Exceptions and Melancholies: Poems 1986-2006",
+        "cosine": 0.6244,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 348703,
+        "title": "Lyric & Spirit: Selected Essays, 1996�2008",
+        "cosine": 0.618,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 22288,
+        "title": "The Poetry of Rilke",
+        "cosine": 0.6173,
+        "same_author": true,
+        "in_qrel": false
+      }
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "A-test-0187",
+    "row_id": 104511,
+    "title": "Undercover with the Earl (Brotherhood of the Sword #1)",
+    "author": "robyn dehart",
+    "self_cosine": 1.0000500679016113,
+    "n_relevant": 8,
+    "relevant": [
+      {
+        "row_id": 200571,
+        "title": "Sebastian's Lady Spy (Secrets & Seduction, #5)",
+        "cosine": 0.5909,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 292781,
+        "title": "Lady Scandal (Furies, #2)",
+        "cosine": 0.5361,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 7996,
+        "title": "At the Spy's Pleasure (In the Crown's Secret Service #2)",
+        "cosine": 0.524,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 411005,
+        "title": "The Scoundrel's Seduction (House of Trent, #3)",
+        "cosine": 0.4749,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 198132,
+        "title": "Sin and Scandal in England (Charmed and Dangerous, #2)",
+        "cosine": 0.4713,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 380696,
+        "title": "Christmas in the Duke's Arms",
+        "cosine": 0.4512,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 199924,
+        "title": "A Lady's Revenge (Nexus, #1)",
+        "cosine": 0.4254,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 415322,
+        "title": "The Greatest Lover Ever",
+        "cosine": 0.3677,
+        "same_author": false,
+        "rank": null
+      }
+    ],
+    "top": [
+      {
+        "row_id": 34108,
+        "title": "The Earl's Mistress (MacLachlan Family & Friends, #10)",
+        "cosine": 0.6512,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 284422,
+        "title": "How to Engage an Earl (Royle Sisters, #2)",
+        "cosine": 0.6509,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 362637,
+        "title": "The Viscount and the Virgin (Regency Silk & Scandal, #5)",
+        "cosine": 0.6447,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 428892,
+        "title": "A Scandalous Journey (The Six, #1)",
+        "cosine": 0.6441,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 291342,
+        "title": "Earl Interrupted (The Daring Marriages, #2)",
+        "cosine": 0.6399,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 76357,
+        "title": "A Noble Pursuit (Noble Series, #2)",
+        "cosine": 0.639,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 90248,
+        "title": "Changing the Earl's Mind (The Lords of Whitehall, #3)",
+        "cosine": 0.6386,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 88427,
+        "title": "How to Design a Duke (Wardington Park, #9)",
+        "cosine": 0.6379,
+        "same_author": false,
+        "in_qrel": false
+      }
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "A-test-0225",
+    "row_id": 438955,
+    "title": "Change of Hart (Hart, #1)",
+    "author": "m.e. carter",
+    "self_cosine": 0.999983549118042,
+    "n_relevant": 8,
+    "relevant": [
+      {
+        "row_id": 287458,
+        "title": "The Changeup (Men of the Show #1)",
+        "cosine": 0.4659,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 494055,
+        "title": "Tackled by Love",
+        "cosine": 0.4013,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 326513,
+        "title": "Slap Shot (Hot Ice, #3)",
+        "cosine": 0.3974,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 265406,
+        "title": "Risky Business (Bomb Squad #1)",
+        "cosine": 0.3963,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 110751,
+        "title": "Fourth Down (First and Last, #3)",
+        "cosine": 0.3889,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 450472,
+        "title": "Past Heaven",
+        "cosine": 0.3568,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 35527,
+        "title": "Live-In-Position",
+        "cosine": 0.3361,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 27028,
+        "title": "Christmas Catch (The 12 NA's of Christmas)",
+        "cosine": 0.2184,
+        "same_author": false,
+        "rank": null
+      }
+    ],
+    "top": [
+      {
+        "row_id": 263687,
+        "title": "False Start",
+        "cosine": 0.6054,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 419959,
+        "title": "Time Out",
+        "cosine": 0.6006,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 145606,
+        "title": "Hart to Heart (Hart, #2)",
+        "cosine": 0.5947,
+        "same_author": true,
+        "in_qrel": false
+      },
+      {
+        "row_id": 45801,
+        "title": "Missing Hart (The Hart Family, #5)",
+        "cosine": 0.5884,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 449280,
+        "title": "Game Time",
+        "cosine": 0.583,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 431389,
+        "title": "Shifting Gears (Hard Driving, #2)",
+        "cosine": 0.5805,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 181118,
+        "title": "Double the Pleasure",
+        "cosine": 0.58,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 348774,
+        "title": "Ace of Harts",
+        "cosine": 0.5789,
+        "same_author": false,
+        "in_qrel": false
+      }
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "A-test-0320",
+    "row_id": 348397,
+    "title": "Von Neumann's War",
+    "author": "john ringo, travis s. taylor",
+    "self_cosine": 0.9998082518577576,
+    "n_relevant": 1,
+    "relevant": [
+      {
+        "row_id": 9046,
+        "title": "The Quantum Connection (Warp Speed, #2)",
+        "cosine": 0.3387,
+        "same_author": false,
+        "rank": null
+      }
+    ],
+    "top": [
+      {
+        "row_id": 476407,
+        "title": "The Global Union (2349, Part One)",
+        "cosine": 0.6363,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 54909,
+        "title": "One Day on Mars",
+        "cosine": 0.6204,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 362595,
+        "title": "The War of the Worlds and The War in the Air",
+        "cosine": 0.5908,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 92475,
+        "title": "Mars: Our Future on the Red Planet",
+        "cosine": 0.5904,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 214579,
+        "title": "Red Team Alpha (Crimson Worlds #10)",
+        "cosine": 0.5834,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 361672,
+        "title": "As It is on Mars",
+        "cosine": 0.5787,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 105353,
+        "title": "The Human Mission to Mars. Colonizing the Red Planet",
+        "cosine": 0.5707,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 239629,
+        "title": "Mars on Earth",
+        "cosine": 0.5706,
+        "same_author": false,
+        "in_qrel": false
+      }
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "A-test-0328",
+    "row_id": 44409,
+    "title": "The King's Own (Borderlands, #2)",
+    "author": "lorna freeman",
+    "self_cosine": 0.9998225569725037,
+    "n_relevant": 3,
+    "relevant": [
+      {
+        "row_id": 110706,
+        "title": "The Serpent Sea (Books of the Raksura #2)",
+        "cosine": 0.2944,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 423749,
+        "title": "Crystal Dragon (The Great Migration Duology, #2; Liaden Universe, #2)",
+        "cosine": 0.2161,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 96137,
+        "title": "I Hear Voices (The Dragos Clan, #1)",
+        "cosine": 0.1236,
+        "same_author": false,
+        "rank": null
+      }
+    ],
+    "top": [
+      {
+        "row_id": 68352,
+        "title": "Prince Rabbit",
+        "cosine": 0.6917,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 266293,
+        "title": "Covenants (Borderlands, #1)",
+        "cosine": 0.6603,
+        "same_author": true,
+        "in_qrel": false
+      },
+      {
+        "row_id": 265232,
+        "title": "Rabbit Legacy (Rabbit, #2)",
+        "cosine": 0.5862,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 229729,
+        "title": "The King's Frog Hunter",
+        "cosine": 0.5721,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 318641,
+        "title": "The Rabbit and the Dragon King: Based on a Korean Folk Tale",
+        "cosine": 0.5653,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 301775,
+        "title": "The Royal Rabbits Of London",
+        "cosine": 0.5546,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 77454,
+        "title": "Shadows Past (Borderlands, #3)",
+        "cosine": 0.552,
+        "same_author": true,
+        "in_qrel": false
+      },
+      {
+        "row_id": 73829,
+        "title": "Brer Rabbit's a Rascal",
+        "cosine": 0.5367,
+        "same_author": false,
+        "in_qrel": false
+      }
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "A-test-0364",
+    "row_id": 279870,
+    "title": "The Trail of the Lonesome Pine",
+    "author": "john fox jr.",
+    "self_cosine": 1.000169277191162,
+    "n_relevant": 11,
+    "relevant": [
+      {
+        "row_id": 507506,
+        "title": "Hunter's Horn",
+        "cosine": 0.537,
+        "same_author": false,
+        "rank": 32
+      },
+      {
+        "row_id": 375331,
+        "title": "The Kentuckians (Kentuckians, #1)",
+        "cosine": 0.4882,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 1218,
+        "title": "Lost Mountain: A Year in the Vanishing Wilderness Radical Strip Mining and the Devastation of Appalachia",
+        "cosine": 0.4526,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 457693,
+        "title": "River of Earth",
+        "cosine": 0.4317,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 311534,
+        "title": "A Quaker Book of Wisdom: Life Lessons In Simplicity, Service, And Common Sense",
+        "cosine": 0.3716,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 312097,
+        "title": "Something's Rising: Appalachians Fighting Mountaintop Removal",
+        "cosine": 0.3578,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 495110,
+        "title": "The Unquiet Earth",
+        "cosine": 0.3442,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 174532,
+        "title": "The Money Changers",
+        "cosine": 0.1895,
+        "same_author": false,
+        "rank": null
+      }
+    ],
+    "top": [
+      {
+        "row_id": 314932,
+        "title": "The Trees",
+        "cosine": 0.6243,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 265749,
+        "title": "Wilderness Trail of Love (American Wilderness #1)",
+        "cosine": 0.6182,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 312037,
+        "title": "The Trail of the Ragged Fox",
+        "cosine": 0.5824,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 307461,
+        "title": "The Oregon Trail Romance Collection: 9 Stories of Life on the Trail into the Western Frontier",
+        "cosine": 0.5753,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 9801,
+        "title": "The Appalachian Trail Reader",
+        "cosine": 0.5752,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 316797,
+        "title": "The Frontiersman",
+        "cosine": 0.5686,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 45299,
+        "title": "Two Frontiers",
+        "cosine": 0.5625,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 147900,
+        "title": "The Adirondacks: A History of America's First Wilderness",
+        "cosine": 0.5622,
+        "same_author": false,
+        "in_qrel": false
+      }
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "A-test-0403",
+    "row_id": 390921,
+    "title": "One Vacant Chair",
+    "author": "joe coomer",
+    "self_cosine": 0.999932050704956,
+    "n_relevant": 7,
+    "relevant": [
+      {
+        "row_id": 27258,
+        "title": "Shadows of a Down East Summer (Antique Print, #5)",
+        "cosine": 0.406,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 391269,
+        "title": "Consumption",
+        "cosine": 0.3486,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 80908,
+        "title": "Tool and Die (Home Repair is Homicide, #8)",
+        "cosine": 0.3257,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 290448,
+        "title": "Housewrights",
+        "cosine": 0.2895,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 290520,
+        "title": "Chalktown",
+        "cosine": 0.2312,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 16133,
+        "title": "Angel's Rest",
+        "cosine": 0.174,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 304498,
+        "title": "Essential Yoga: An Illustrated Guide to over 100 Yoga Poses and Meditation",
+        "cosine": 0.1199,
+        "same_author": false,
+        "rank": null
+      }
+    ],
+    "top": [
+      {
+        "row_id": 496878,
+        "title": "My Grandpa's Chair",
+        "cosine": 0.6039,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 465032,
+        "title": "The Victorian Cemetery",
+        "cosine": 0.5645,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 425923,
+        "title": "In the Driver's Seat",
+        "cosine": 0.5629,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 186404,
+        "title": "The Faded Photo",
+        "cosine": 0.5559,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 274170,
+        "title": "Mansions of the Dead",
+        "cosine": 0.555,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 262436,
+        "title": "Keeper: One House, Three Generations, and a Journey into Alzheimer's",
+        "cosine": 0.5524,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 74199,
+        "title": "Inside the Victorian Home: A Portrait of Domestic Life in Victorian England",
+        "cosine": 0.5511,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 287790,
+        "title": "Cooking With The Dead (A Millerfield Village Cozy Murder Mysteries, #2)",
+        "cosine": 0.5506,
+        "same_author": false,
+        "in_qrel": false
+      }
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "A-test-0436",
+    "row_id": 344126,
+    "title": "Dark Origins (Level 26, #1)",
+    "author": "anthony e. zuiker, duane swierczynski",
+    "self_cosine": 1.000285267829895,
+    "n_relevant": 1,
+    "relevant": [
+      {
+        "row_id": 28156,
+        "title": "Mixed Blood (Cape Town #1)",
+        "cosine": 0.3826,
+        "same_author": false,
+        "rank": null
+      }
+    ],
+    "top": [
+      {
+        "row_id": 298380,
+        "title": "In The Minds Of Murderers",
+        "cosine": 0.6568,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 93260,
+        "title": "The Evil Within",
+        "cosine": 0.6167,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 507456,
+        "title": "Murder And Mayhem: An A - Z Of The World's Most Notorious Killers",
+        "cosine": 0.5996,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 251679,
+        "title": "Extreme Evil: Taking Crime to the Next Level",
+        "cosine": 0.5971,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 267131,
+        "title": "American Monsters Vol. 11: 12 Horrific American Serial Killers",
+        "cosine": 0.5911,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 344460,
+        "title": "Evil Minds: Understanding and Responding to Violent Predators",
+        "cosine": 0.5901,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 98309,
+        "title": "The World's 20 Worst Crimes: True Stories of 20 Killers and Their 1000 Victims",
+        "cosine": 0.5897,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 76346,
+        "title": "The Killers Among Us: Motives Behind Their Madness",
+        "cosine": 0.588,
+        "same_author": false,
+        "in_qrel": false
+      }
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "A-test-0458",
+    "row_id": 102177,
+    "title": "Untie the Strong Woman: Blessed Mother's Immaculate Love for the Wild Soul",
+    "author": "clarissa pinkola estes",
+    "self_cosine": 0.9999446868896484,
+    "n_relevant": 8,
+    "relevant": [
+      {
+        "row_id": 484042,
+        "title": "Longing for Darkness: Tara and the Black Madonna",
+        "cosine": 0.4374,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 469501,
+        "title": "At the Root of This Longing: Reconciling a Spiritual Hunger and a Feminist Thirst",
+        "cosine": 0.396,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 121034,
+        "title": "Beauty: The Invisible Embrace",
+        "cosine": 0.3629,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 356554,
+        "title": "Mystical Union",
+        "cosine": 0.2977,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 141104,
+        "title": "Among Friends",
+        "cosine": 0.2462,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 306835,
+        "title": "The Theological Origins of Modernity",
+        "cosine": 0.193,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 31062,
+        "title": "Lord Jesus Christ: Devotion to Jesus in Earliest Christianity",
+        "cosine": 0.1396,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 379880,
+        "title": "The Rabbi Who Found Messiah: The Story of Yitzhak Kaduri and His Prophecies of the Endtime",
+        "cosine": 0.1116,
+        "same_author": false,
+        "rank": null
+      }
+    ],
+    "top": [
+      {
+        "row_id": 5123,
+        "title": "Holy Mary: Getting to Know and Love Our Blessed Mother Through Her Magnificent Titltes",
+        "cosine": 0.6218,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 255765,
+        "title": "The Healing Power of the Sacred Woman: Health, Creativity, and Fertility for the Soul",
+        "cosine": 0.6214,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 279965,
+        "title": "Motherlines: Love, Longing, and Liberation",
+        "cosine": 0.6141,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 242474,
+        "title": "Women of Strength",
+        "cosine": 0.6058,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 389016,
+        "title": "Mary, Queen of Angels",
+        "cosine": 0.5968,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 326382,
+        "title": "A Year with Mary: Daily Meditations on the Mother of God",
+        "cosine": 0.5942,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 433890,
+        "title": "Known and Loved: 52 Devotions from the Psalms",
+        "cosine": 0.5894,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 435926,
+        "title": "The Love of a Godly Mother: Stories about Mom from your favorite authors",
+        "cosine": 0.5853,
+        "same_author": false,
+        "in_qrel": false
+      }
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "A-test-0463",
+    "row_id": 249337,
+    "title": "All Things Possible: My Story of Faith, Football, and the First Miracle Season",
+    "author": "kurt warner, michael silver",
+    "self_cosine": 0.9997830986976624,
+    "n_relevant": 5,
+    "relevant": [
+      {
+        "row_id": 201204,
+        "title": "Remember Why You Play",
+        "cosine": 0.4656,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 446239,
+        "title": "Hey, Wait a Minute",
+        "cosine": 0.4528,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 85029,
+        "title": "Get in the Game: 8 Elements of Perseverance That Make the Difference",
+        "cosine": 0.3476,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 363482,
+        "title": "The Express: The Ernie Davis Story",
+        "cosine": 0.2938,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 83236,
+        "title": "Carlisle Vs. Army: Jim Thorpe, Dwight Eisenhower, Pop Warner, and the Forgotten Story of Football's Greatest Battle",
+        "cosine": 0.2418,
+        "same_author": false,
+        "rank": null
+      }
+    ],
+    "top": [
+      {
+        "row_id": 326985,
+        "title": "I Feel Like Going On: Life, Game, and Glory",
+        "cosine": 0.6143,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 39953,
+        "title": "Then Zorn Said to Largent: The Best Seattle Seahawks Stories Ever Told (Best Sports Stories Ever Told the Best Sports Stories Ever T) with CD",
+        "cosine": 0.572,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 426021,
+        "title": "Miracles: A Journalist Looks at Modern-Day Experiences of God's Power",
+        "cosine": 0.5711,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 455923,
+        "title": "Home Team: Coaching the Saints and New Orleans Back to Life",
+        "cosine": 0.5615,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 133040,
+        "title": "Tales From The Packers Sidelines: A Collection Of The Greatest Stories Ever Told",
+        "cosine": 0.5489,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 247878,
+        "title": "Through My Eyes: A Quarterback's Journey, Young Reader's Edition",
+        "cosine": 0.5386,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 123040,
+        "title": "The Grand Miracle",
+        "cosine": 0.5368,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 16168,
+        "title": "The Book Of You: Discover God’s Plan and Transform Your Future",
+        "cosine": 0.5336,
+        "same_author": false,
+        "in_qrel": false
+      }
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "A-test-0472",
+    "row_id": 137387,
+    "title": "Monster Manual (Dungeons & Dragons, 5th Edition)",
+    "author": "mike mearls, jeremy crawford, robert j. schwalb, matt sernett",
+    "self_cosine": 0.9995430111885071,
+    "n_relevant": 7,
+    "relevant": [
+      {
+        "row_id": 136667,
+        "title": "Monster Manual (Dungeons & Dragons Edition 3.5)",
+        "cosine": 0.7709,
+        "same_author": false,
+        "rank": 1
+      },
+      {
+        "row_id": 295340,
+        "title": "Rules Compendium: A Game Reference for All Players (4th Edition D&D)",
+        "cosine": 0.5172,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 444480,
+        "title": "Pathfinder Roleplaying Game Core Rulebook",
+        "cosine": 0.4642,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 76527,
+        "title": "Forgotten Realms: Adventures (Advanced Dungeons & Dragons, Stock #2106)",
+        "cosine": 0.4347,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 127124,
+        "title": "Dungeon Master's Guide (Advanced Dungeons & Dragons 2nd Edition revised, Stock #2160)",
+        "cosine": 0.4326,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 135403,
+        "title": "Savage Worlds Deluxe Explorers Edition",
+        "cosine": 0.3374,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 66995,
+        "title": "Unearthed Arcana",
+        "cosine": 0.192,
+        "same_author": false,
+        "rank": null
+      }
+    ],
+    "top": [
+      {
+        "row_id": 136667,
+        "title": "Monster Manual (Dungeons & Dragons Edition 3.5)",
+        "cosine": 0.7709,
+        "same_author": false,
+        "in_qrel": true
+      },
+      {
+        "row_id": 470886,
+        "title": "Monster Manual II: Dungeons & Dragons Accessory",
+        "cosine": 0.7275,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 379236,
+        "title": "Pathfinder Roleplaying Game: Bestiary",
+        "cosine": 0.7058,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 450391,
+        "title": "Monstrous Compendium: Volume One",
+        "cosine": 0.701,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 104263,
+        "title": "Of Dice and Men: The Story of Dungeons Dragons and The People Who Play It",
+        "cosine": 0.6932,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 147512,
+        "title": "Wizards Presents: Worlds and Monsters",
+        "cosine": 0.6864,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 420419,
+        "title": "Pathfinder Chronicles: Classic Monsters Revisited",
+        "cosine": 0.683,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 457242,
+        "title": "Creature Collection",
+        "cosine": 0.668,
+        "same_author": false,
+        "in_qrel": false
+      }
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "A-test-0562",
+    "row_id": 185019,
+    "title": "Vanished (Little Boy Lost, #3)",
+    "author": "j.p. barnaby",
+    "self_cosine": 1.000398874282837,
+    "n_relevant": 7,
+    "relevant": [
+      {
+        "row_id": 35657,
+        "title": "Choices (Waiting for Forever, #1)",
+        "cosine": 0.5828,
+        "same_author": false,
+        "rank": 15
+      },
+      {
+        "row_id": 29420,
+        "title": "The Decisions We Make",
+        "cosine": 0.3581,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 518538,
+        "title": "King Perry (The Lost and Founds, #1)",
+        "cosine": 0.3417,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 223869,
+        "title": "A Life Without You (Boston Boys #1)",
+        "cosine": 0.3386,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 447081,
+        "title": "Kieran & Drew",
+        "cosine": 0.3114,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 260185,
+        "title": "Just Hit Send",
+        "cosine": 0.2875,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 375000,
+        "title": "Trust Me",
+        "cosine": 0.2591,
+        "same_author": false,
+        "rank": null
+      }
+    ],
+    "top": [
+      {
+        "row_id": 355169,
+        "title": "Abandoned (Little Boy Lost, #2)",
+        "cosine": 0.7591,
+        "same_author": true,
+        "in_qrel": false
+      },
+      {
+        "row_id": 487857,
+        "title": "Discovered (Little Boy Lost, #4)",
+        "cosine": 0.7487,
+        "same_author": true,
+        "in_qrel": false
+      },
+      {
+        "row_id": 26977,
+        "title": "Escaped (Little Boy Lost, #5)",
+        "cosine": 0.6664,
+        "same_author": true,
+        "in_qrel": false
+      },
+      {
+        "row_id": 399360,
+        "title": "The Missing Boy",
+        "cosine": 0.6482,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 11235,
+        "title": "Sacrificed (Little Boy Lost, #6)",
+        "cosine": 0.6217,
+        "same_author": true,
+        "in_qrel": false
+      },
+      {
+        "row_id": 360095,
+        "title": "The Disappearance",
+        "cosine": 0.62,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 69941,
+        "title": "Vanished (Vanished #1)",
+        "cosine": 0.6174,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 200957,
+        "title": "Bring Him Back (Ben Hope, #0.7)",
+        "cosine": 0.6111,
+        "same_author": false,
+        "in_qrel": false
+      }
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "A-test-0667",
+    "row_id": 461601,
+    "title": "What Becomes",
+    "author": "a.l. kennedy",
+    "self_cosine": 1.0003223419189453,
+    "n_relevant": 7,
+    "relevant": [
+      {
+        "row_id": 179977,
+        "title": "Death Is Not an Option",
+        "cosine": 0.5083,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 366706,
+        "title": "The Drowned Life",
+        "cosine": 0.437,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 222850,
+        "title": "Nothing Right",
+        "cosine": 0.4159,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 307792,
+        "title": "The Living Fire",
+        "cosine": 0.3527,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 135140,
+        "title": "White Egrets",
+        "cosine": 0.3269,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 375458,
+        "title": "Lisa Robertson's Magenta Soul Whip",
+        "cosine": 0.324,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 78661,
+        "title": "The Spot",
+        "cosine": 0.3001,
+        "same_author": false,
+        "rank": null
+      }
+    ],
+    "top": [
+      {
+        "row_id": 450668,
+        "title": "Now That You're Back",
+        "cosine": 0.6627,
+        "same_author": true,
+        "in_qrel": false
+      },
+      {
+        "row_id": 69895,
+        "title": "Checking Out and Other Tales",
+        "cosine": 0.6452,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 495931,
+        "title": "Vivid",
+        "cosine": 0.639,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 366775,
+        "title": "When You Got A Good Thing (Misfit Inn, #1)",
+        "cosine": 0.6276,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 269667,
+        "title": "Getting a Life: Stories",
+        "cosine": 0.6261,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 70470,
+        "title": "Indelible Acts",
+        "cosine": 0.6233,
+        "same_author": true,
+        "in_qrel": false
+      },
+      {
+        "row_id": 129068,
+        "title": "At a Time Like This",
+        "cosine": 0.6167,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 492936,
+        "title": "Catholic Guilt and the Joy of Hating Men",
+        "cosine": 0.6141,
+        "same_author": false,
+        "in_qrel": false
+      }
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "A-test-0680",
+    "row_id": 367141,
+    "title": "An Intermediate Greek-English Lexicon",
+    "author": "henry george liddell, robert scott",
+    "self_cosine": 1.0003447532653809,
+    "n_relevant": 6,
+    "relevant": [
+      {
+        "row_id": 273437,
+        "title": "A Greek-English Lexicon of the New Testament & Other Early Christian Literature",
+        "cosine": 0.5557,
+        "same_author": false,
+        "rank": 30
+      },
+      {
+        "row_id": 344172,
+        "title": "Dictionary of Word Origins: Histories of More Than 8,000 English-Language Words",
+        "cosine": 0.514,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 515544,
+        "title": "Cassell's Standard Latin Dictionary",
+        "cosine": 0.4446,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 513483,
+        "title": "Wheelock's Latin",
+        "cosine": 0.3679,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 247314,
+        "title": "501 Latin Verbs",
+        "cosine": 0.3237,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 189402,
+        "title": "The Brown-Driver-Briggs Hebrew and English Lexicon",
+        "cosine": 0.2874,
+        "same_author": false,
+        "rank": null
+      }
+    ],
+    "top": [
+      {
+        "row_id": 140352,
+        "title": "A Lexicon: Abridged from Liddell and Scott's Greek-English Lexicon",
+        "cosine": 0.7182,
+        "same_author": true,
+        "in_qrel": false
+      },
+      {
+        "row_id": 238754,
+        "title": "An Introduction to Greek",
+        "cosine": 0.7041,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 73077,
+        "title": "Classical Greek Prose: A Basic Vocabulary",
+        "cosine": 0.6713,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 263058,
+        "title": "Introduction to Attic Greek",
+        "cosine": 0.6701,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 329273,
+        "title": "A Greek Grammar",
+        "cosine": 0.6136,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 342490,
+        "title": "Theophrastus and the Greek Physiological Psychology Before Aristotle",
+        "cosine": 0.6098,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 42037,
+        "title": "Iliad, Book 1",
+        "cosine": 0.6096,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 13989,
+        "title": "Writing Greek: An Introduction to Writing in the Language of Classical Athens",
+        "cosine": 0.6095,
+        "same_author": false,
+        "in_qrel": false
+      }
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "A-test-0786",
+    "row_id": 495321,
+    "title": "A History of Illuminated Manuscripts",
+    "author": "christopher de hamel",
+    "self_cosine": 0.9997621178627014,
+    "n_relevant": 9,
+    "relevant": [
+      {
+        "row_id": 217955,
+        "title": "The Book in the Renaissance",
+        "cosine": 0.6174,
+        "same_author": false,
+        "rank": 27
+      },
+      {
+        "row_id": 145461,
+        "title": "The Library: An Illustrated History",
+        "cosine": 0.5833,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 48847,
+        "title": "Grimoires: A History of Magic Books",
+        "cosine": 0.563,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 445089,
+        "title": "Libraries in the Ancient World",
+        "cosine": 0.5364,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 387994,
+        "title": "Image on the Edge: The Margins of Medieval Art",
+        "cosine": 0.5107,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 374718,
+        "title": "The Most Beautiful Libraries in the World",
+        "cosine": 0.4899,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 324993,
+        "title": "A New Introduction to Bibliography",
+        "cosine": 0.4479,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 323828,
+        "title": "The Printing Revolution in Early Modern Europe",
+        "cosine": 0.4242,
+        "same_author": false,
+        "rank": null
+      }
+    ],
+    "top": [
+      {
+        "row_id": 348078,
+        "title": "Scribes And Illuminators",
+        "cosine": 0.7612,
+        "same_author": true,
+        "in_qrel": false
+      },
+      {
+        "row_id": 350551,
+        "title": "Bibles and Bestiaries: A Guide to Illuminated Manuscripts",
+        "cosine": 0.7283,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 99599,
+        "title": "The Book of Kells",
+        "cosine": 0.6915,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 184509,
+        "title": "An Illustrated Life of Jesus: From the National Gallery of Art Collection",
+        "cosine": 0.682,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 207404,
+        "title": "Painted Prayers: The Book of Hours in Medieval and Renaissance Art",
+        "cosine": 0.6719,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 49861,
+        "title": "Ancient Art And Ritual",
+        "cosine": 0.6647,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 128798,
+        "title": "Gospel Figures in Art",
+        "cosine": 0.664,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 66912,
+        "title": "The History of the Illustrated Book: The Western Tradition",
+        "cosine": 0.6613,
+        "same_author": false,
+        "in_qrel": false
+      }
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "A-test-0891",
+    "row_id": 368684,
+    "title": "My Family and Other Animals",
+    "author": "gerald durrell",
+    "self_cosine": 1.000901222229004,
+    "n_relevant": 10,
+    "relevant": [
+      {
+        "row_id": 430686,
+        "title": "The Dog Who Wouldn't Be",
+        "cosine": 0.4027,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 282385,
+        "title": "Throwim Way Leg: Tree-Kangaroos, Possums, and Penis Gourds",
+        "cosine": 0.3338,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 307297,
+        "title": "Bitter Lemons of Cyprus",
+        "cosine": 0.3244,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 166998,
+        "title": "Ring of Bright Water",
+        "cosine": 0.2989,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 91805,
+        "title": "Life Among the Savages",
+        "cosine": 0.2897,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 190945,
+        "title": "It Shouldn't Happen to a Vet",
+        "cosine": 0.2876,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 274,
+        "title": "Merry Hall",
+        "cosine": 0.2863,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 15986,
+        "title": "Period Piece",
+        "cosine": 0.2693,
+        "same_author": false,
+        "rank": null
+      }
+    ],
+    "top": [
+      {
+        "row_id": 49471,
+        "title": "Birds, Beasts and Relatives (Corfu Trilogy #2)",
+        "cosine": 0.7286,
+        "same_author": true,
+        "in_qrel": false
+      },
+      {
+        "row_id": 161131,
+        "title": "Fillets of Plaice",
+        "cosine": 0.6826,
+        "same_author": true,
+        "in_qrel": false
+      },
+      {
+        "row_id": 301281,
+        "title": "Animals and Their Families",
+        "cosine": 0.5929,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 48755,
+        "title": "Family Storybook Treasury with CD: Tales of Laughter, Curiosity, and Fun",
+        "cosine": 0.5862,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 370294,
+        "title": "Unnatural Creatures",
+        "cosine": 0.5809,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 240476,
+        "title": "The Picnic and Suchlike Pandemonium",
+        "cosine": 0.5792,
+        "same_author": true,
+        "in_qrel": false
+      },
+      {
+        "row_id": 498426,
+        "title": "The Tarantula in My Purse: and 172 Other Wild Pets",
+        "cosine": 0.5785,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 507430,
+        "title": "The Family Tree: And Other Stories",
+        "cosine": 0.5733,
+        "same_author": false,
+        "in_qrel": false
+      }
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "A-test-0938",
+    "row_id": 443416,
+    "title": "Deadly Grace",
+    "author": "taylor smith",
+    "self_cosine": 0.999579906463623,
+    "n_relevant": 11,
+    "relevant": [
+      {
+        "row_id": 178523,
+        "title": "One Hot Mess (A Chrissy McMullen Mystery, #5)",
+        "cosine": 0.4076,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 164885,
+        "title": "Lies That Bind (Maeve Conlon, #2)",
+        "cosine": 0.3747,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 144341,
+        "title": "The Sholes Key (Evans and Blackwell Mystery #1)",
+        "cosine": 0.3513,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 288640,
+        "title": "Heart of Ice (Louis Kincaid, #11)",
+        "cosine": 0.3424,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 3469,
+        "title": "Chosen (Line of Descent #1)",
+        "cosine": 0.2918,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 105138,
+        "title": "Sweet Home Alabama",
+        "cosine": 0.2716,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 408738,
+        "title": "Destiny Unleashed",
+        "cosine": 0.266,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 353261,
+        "title": "The Houdini Girl",
+        "cosine": 0.2586,
+        "same_author": false,
+        "rank": null
+      }
+    ],
+    "top": [
+      {
+        "row_id": 224453,
+        "title": "Tall, Dark and Deadly (FBI #1)",
+        "cosine": 0.5582,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 457384,
+        "title": "Amazing Grace (The American Soldier Collection, #3)",
+        "cosine": 0.5366,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 276046,
+        "title": "Lethal Mercy",
+        "cosine": 0.5354,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 227520,
+        "title": "Deadly Force (A SCVC Taskforce Romantic Suspense Book 3)",
+        "cosine": 0.5339,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 59808,
+        "title": "The Deadly Sister",
+        "cosine": 0.5293,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 293194,
+        "title": "The Volunteer",
+        "cosine": 0.5283,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 443365,
+        "title": "Bounty",
+        "cosine": 0.5277,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 224354,
+        "title": "Deadly Accounts (Agent Nora Wexler Mysteries)",
+        "cosine": 0.5269,
+        "same_author": false,
+        "in_qrel": false
+      }
+    ]
+  },
+  {
+    "split": "test",
+    "query_id": "A-test-0949",
+    "row_id": 204347,
+    "title": "The 38 Most Common Fiction Writing Mistakes",
+    "author": "jack m. bickham",
+    "self_cosine": 1.0001925230026245,
+    "n_relevant": 11,
+    "relevant": [
+      {
+        "row_id": 28509,
+        "title": "Manuscript Makeover",
+        "cosine": 0.4428,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 385031,
+        "title": "How to Write a Damn Good Novel: A Step-by-Step No Nonsense Guide to Dramatic Storytelling",
+        "cosine": 0.425,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 478364,
+        "title": "Hooked: Write Fiction That Grabs Readers at Page One & Never Lets Them Go",
+        "cosine": 0.4001,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 73598,
+        "title": "How to Write Killer Fiction",
+        "cosine": 0.3766,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 66422,
+        "title": "On Writing Romance: How to Craft a Novel That Sells",
+        "cosine": 0.3693,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 181801,
+        "title": "Dialogue: Techniques and exercises for crafting effective dialogue",
+        "cosine": 0.355,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 444390,
+        "title": "Conflict, Action and Suspense",
+        "cosine": 0.3022,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 192068,
+        "title": "Plot",
+        "cosine": 0.2942,
+        "same_author": false,
+        "rank": null
+      }
+    ],
+    "top": [
+      {
+        "row_id": 32350,
+        "title": "50 Mistakes of the Fledgling Fiction Writer",
+        "cosine": 0.6594,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 249744,
+        "title": "Noble's Book of Writing Blunders: And How to Avoid Them",
+        "cosine": 0.6203,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 340632,
+        "title": "ايهما انت",
+        "cosine": 0.6131,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 228431,
+        "title": "The Twenty-Nine Most Common Writing Mistakes and How to Avoid Them",
+        "cosine": 0.6046,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 138820,
+        "title": "27 Fiction Writing Blunders - And How Not To Make Them!",
+        "cosine": 0.6014,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 430793,
+        "title": "Editor-Proof Your Writing: 21 Steps to the Clear Prose Publishers and Agents Crave",
+        "cosine": 0.6001,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 353946,
+        "title": "مارتن لوثر كينغ by ليرون بينيت",
+        "cosine": 0.5947,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 265939,
+        "title": "How to Avoid 10 Writing Misteaks: The Top 10 Fatal Errors Made by Novices Writing Fiction and Non-fiction (Series for Writers Book 4)",
+        "cosine": 0.5861,
+        "same_author": false,
+        "in_qrel": false
+      }
+    ]
+  },
+  {
+    "split": "dev",
+    "query_id": "A-dev-0005",
+    "row_id": 441106,
+    "title": "The Red Hat Club Rides Again",
+    "author": "haywood smith",
+    "self_cosine": 1.0002855062484741,
+    "n_relevant": 8,
+    "relevant": [
+      {
+        "row_id": 455614,
+        "title": "The Hot Flash Club Strikes Again",
+        "cosine": 0.4538,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 316741,
+        "title": "The Tiara Club",
+        "cosine": 0.3683,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 316953,
+        "title": "Miss Julia Renews Her Vows (Miss Julia, #11)",
+        "cosine": 0.3077,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 220988,
+        "title": "Swine Not?",
+        "cosine": 0.2925,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 194084,
+        "title": "Goodbye, Earl: A Bad Girl Creek Novel",
+        "cosine": 0.2568,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 168901,
+        "title": "Puppet Parade",
+        "cosine": 0.2557,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 501395,
+        "title": "The Bad Behavior of Belle Cantrell",
+        "cosine": 0.2382,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 128488,
+        "title": "Ready to Fall",
+        "cosine": 0.238,
+        "same_author": false,
+        "rank": null
+      }
+    ],
+    "top": [
+      {
+        "row_id": 156943,
+        "title": "The Red Hat Society's Acting Their Age",
+        "cosine": 0.6491,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 274340,
+        "title": "Red Hat",
+        "cosine": 0.5975,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 437417,
+        "title": "Red's Hot Honky-Tonk Bar",
+        "cosine": 0.5618,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 250721,
+        "title": "Club Red",
+        "cosine": 0.5524,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 140732,
+        "title": "Red Caps: New Fairy Tales for Out of the Ordinary Readers",
+        "cosine": 0.5471,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 488322,
+        "title": "Cars and Girls",
+        "cosine": 0.544,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 350871,
+        "title": "The Red Hat Society Cookbook",
+        "cosine": 0.5418,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 121561,
+        "title": "Very Little Red Riding Hood",
+        "cosine": 0.532,
+        "same_author": false,
+        "in_qrel": false
+      }
+    ]
+  },
+  {
+    "split": "dev",
+    "query_id": "A-dev-0029",
+    "row_id": 136902,
+    "title": "Superconductivity: A Very Short Introduction",
+    "author": "stephen j. blundell",
+    "self_cosine": 1.000391960144043,
+    "n_relevant": 7,
+    "relevant": [
+      {
+        "row_id": 136409,
+        "title": "Particle Physics: A Very Short Introduction",
+        "cosine": 0.5264,
+        "same_author": false,
+        "rank": 8
+      },
+      {
+        "row_id": 245519,
+        "title": "Galaxies: A Very Short Introduction",
+        "cosine": 0.4196,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 209941,
+        "title": "Four Laws That Drive the Universe",
+        "cosine": 0.3464,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 94715,
+        "title": "Relativity: A Very Short Introduction",
+        "cosine": 0.3122,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 70328,
+        "title": "The Soviet Union: A Very Short Introduction",
+        "cosine": 0.2442,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 121716,
+        "title": "Clausewitz: A Very Short Introduction",
+        "cosine": 0.1354,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 424547,
+        "title": "British Politics: A Very Short Introduction",
+        "cosine": 0.1014,
+        "same_author": false,
+        "rank": null
+      }
+    ],
+    "top": [
+      {
+        "row_id": 381842,
+        "title": "Superconductivity",
+        "cosine": 0.6415,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 32645,
+        "title": "The Physicists: The History of a Scientific Community in Modern America, Revised Edition",
+        "cosine": 0.615,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 314554,
+        "title": "Nothing: A Very Short Introduction",
+        "cosine": 0.5725,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 378076,
+        "title": "Physics: An Illustrated History of the Foundations of Science (Ponderables 100 Breakthroughs That Changed History Who Did What When)",
+        "cosine": 0.545,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 396817,
+        "title": "The Search for Superstrings, Symmetry, and the Theory of Everything",
+        "cosine": 0.5445,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 221601,
+        "title": "Beyond Einstein: The Cosmic Quest for the Theory of the Universe",
+        "cosine": 0.541,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 137258,
+        "title": "A Matter of Degrees: What Temperature Reveals abt Past Future Our Species PlanetUniverse",
+        "cosine": 0.5375,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 136409,
+        "title": "Particle Physics: A Very Short Introduction",
+        "cosine": 0.5264,
+        "same_author": false,
+        "in_qrel": true
+      }
+    ]
+  },
+  {
+    "split": "dev",
+    "query_id": "A-dev-0091",
+    "row_id": 211298,
+    "title": "Paws, Preening and a Pumpkin Patch (Wolves of Stone Ridge #31)",
+    "author": "charlie richards",
+    "self_cosine": 1.0000841617584229,
+    "n_relevant": 9,
+    "relevant": [
+      {
+        "row_id": 207418,
+        "title": "Hidden Wolf (Tassie Wolves #1)",
+        "cosine": 0.5013,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 114805,
+        "title": "To Enchant an Eagle (Banded Brothers #3)",
+        "cosine": 0.4834,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 18659,
+        "title": "Alpha Mate (Pack Rules #2)",
+        "cosine": 0.3772,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 170751,
+        "title": "The Defeat of Lawson (Lost Shifters #30)",
+        "cosine": 0.3441,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 27067,
+        "title": "Should Have Put a Leash on It (Blood Moon Pack Alliance, #4)",
+        "cosine": 0.3107,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 269512,
+        "title": "Nolan (Whitedell Pride, #3)",
+        "cosine": 0.2993,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 160627,
+        "title": "Running after David (Bird of Prey, #2)",
+        "cosine": 0.2909,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 182600,
+        "title": "NOT A BOOK: Saving Sean (Christian's Coven, #11)",
+        "cosine": 0.2644,
+        "same_author": false,
+        "rank": null
+      }
+    ],
+    "top": [
+      {
+        "row_id": 505639,
+        "title": "A Bear Walks Into a Bar",
+        "cosine": 0.6843,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 368477,
+        "title": "Bear Me Away (The Jamesburg Shifters, #5)",
+        "cosine": 0.6518,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 53093,
+        "title": "Bare Knuckle Bear (Ultimate Shifting Championship, #1)",
+        "cosine": 0.6513,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 144174,
+        "title": "Bear Claw (Shifter Chronicles, #2)",
+        "cosine": 0.6494,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 335010,
+        "title": "Karl (Guardian Bears, #3)",
+        "cosine": 0.6459,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 235388,
+        "title": "Bare Knuckle Kodiak (Ultimate Shifting Championship, #4)",
+        "cosine": 0.6422,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 14682,
+        "title": "Bear Run (Pine Ridge #1)",
+        "cosine": 0.6398,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 403428,
+        "title": "A Wolf's Desires (Shifters of the Claiming Kind #6)",
+        "cosine": 0.636,
+        "same_author": false,
+        "in_qrel": false
+      }
+    ]
+  },
+  {
+    "split": "dev",
+    "query_id": "A-dev-0111",
+    "row_id": 500633,
+    "title": "For The Sender: Love Letters From Vietnam",
+    "author": "alex woodard",
+    "self_cosine": 0.9996269345283508,
+    "n_relevant": 7,
+    "relevant": [
+      {
+        "row_id": 485200,
+        "title": "American Boys: The True Story of the Lost 74 of the Vietnam War",
+        "cosine": 0.4087,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 373234,
+        "title": "The Fox & the Snowman",
+        "cosine": 0.266,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 359275,
+        "title": "Tangle Wood: A Captivating Colouring Book with Hidden Jewels",
+        "cosine": 0.1974,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 437158,
+        "title": "Floodpath: The Deadliest Man-Made Disaster of 20th-Century America and the Making of Modern Los Angeles",
+        "cosine": 0.1775,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 232612,
+        "title": "The Botanical Hand Lettering Workbook: Draw Whimsical and Decorative Styles and Scripts",
+        "cosine": 0.1621,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 212963,
+        "title": "Gangster Warlords: Drug Dollars, Killing Fields, and the New Politics of Latin America",
+        "cosine": 0.1268,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 447803,
+        "title": "Eleven Floors, Part I",
+        "cosine": 0.1112,
+        "same_author": false,
+        "rank": null
+      }
+    ],
+    "top": [
+      {
+        "row_id": 70208,
+        "title": "Dead Letter",
+        "cosine": 0.5939,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 131282,
+        "title": "One Soldier: From Letters to Love",
+        "cosine": 0.5713,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 58063,
+        "title": "Ryan's Letters",
+        "cosine": 0.563,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 234051,
+        "title": "Letters from an American Soldier",
+        "cosine": 0.5488,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 208775,
+        "title": "The Love of an Unknown Soldier: Found in a Dug Out",
+        "cosine": 0.5402,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 377350,
+        "title": "A Northern Light",
+        "cosine": 0.5394,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 228289,
+        "title": "Send No Flowers",
+        "cosine": 0.5391,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 83954,
+        "title": "Winter's Journey",
+        "cosine": 0.5384,
+        "same_author": false,
+        "in_qrel": false
+      }
+    ]
+  },
+  {
+    "split": "dev",
+    "query_id": "A-dev-0195",
+    "row_id": 116374,
+    "title": "Riding the Storm (The Chattanooga Supernaturals Book 2)",
+    "author": "candace blevins",
+    "self_cosine": 1.000413417816162,
+    "n_relevant": 7,
+    "relevant": [
+      {
+        "row_id": 39376,
+        "title": "Nightfall: A Vampire Queen Crossover Novel (Vampire Queen #11)",
+        "cosine": 0.4563,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 45741,
+        "title": "Being Amber (New Atlanta #1)",
+        "cosine": 0.3845,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 399648,
+        "title": "Sackmaster (Necessary Roughness, #1)",
+        "cosine": 0.3776,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 376308,
+        "title": "Negotiations (House of Theoden, #3)",
+        "cosine": 0.3664,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 503737,
+        "title": "Cinnamon (Blood Nation, #3)",
+        "cosine": 0.343,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 31939,
+        "title": "In His Cuffs (Mastered, #4)",
+        "cosine": 0.3421,
+        "same_author": false,
+        "rank": null
+      },
+      {
+        "row_id": 37222,
+        "title": "Pam-Ann",
+        "cosine": 0.1659,
+        "same_author": false,
+        "rank": null
+      }
+    ],
+    "top": [
+      {
+        "row_id": 218087,
+        "title": "Safeword Storm Clouds",
+        "cosine": 0.6971,
+        "same_author": true,
+        "in_qrel": false
+      },
+      {
+        "row_id": 481040,
+        "title": "Riding the Storm (ACRO, #1)",
+        "cosine": 0.6686,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 412794,
+        "title": "Thunderstorm",
+        "cosine": 0.5994,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 330273,
+        "title": "Stormrise (Storm Chronicles #1)",
+        "cosine": 0.5983,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 50913,
+        "title": "Storm Season",
+        "cosine": 0.5964,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 337250,
+        "title": "Hunted and on the Run (DeWitt's Pack #11)",
+        "cosine": 0.5901,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 429702,
+        "title": "When the Storm Breaks",
+        "cosine": 0.5816,
+        "same_author": false,
+        "in_qrel": false
+      },
+      {
+        "row_id": 153599,
+        "title": "Storm's Faeries (Supernatural Bonds, #2)",
+        "cosine": 0.5806,
+        "same_author": false,
+        "in_qrel": false
+      }
+    ]
+  }
+]

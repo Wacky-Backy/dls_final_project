@@ -157,7 +157,7 @@ def evaluate_dense(args):
         "query_split": args.split,
         "query_count": len(queries),
         "model": MODEL_NAME,
-        "representation": "title_description",
+        "representation": args.representation,
         "embedding_dimension": int(emb.shape[1]),
         "index_type": args.index_type,
         "hyperparameters": args.hyperparameters,
@@ -199,7 +199,7 @@ def evaluate_bm25(args):
         "query_split": args.split,
         "query_count": len(queries),
         "model": "sqlite-fts5-bm25",
-        "representation": "title_description",
+        "representation": args.representation,
         "embedding_dimension": 0,
         "index_type": "BM25",
         "hyperparameters": "porter unicode61, OR of 40 content words",
@@ -268,7 +268,7 @@ def measure_latency(args):
         "query_split": "dev",
         "query_count": len(queries),
         "model": MODEL_NAME,
-        "representation": "title_description",
+        "representation": args.representation,
         "embedding_dimension": int(emb.shape[1]),
         "index_type": args.index_type,
         "hyperparameters": args.hyperparameters,
@@ -300,6 +300,7 @@ def main():
     parser.add_argument("--index-type", default="IndexFlatIP")
     parser.add_argument("--experiment-id", default="")
     parser.add_argument("--hyperparameters", default="")
+    parser.add_argument("--representation", default="title_description")
     parser.add_argument("--ef", type=int, default=0)
     parser.add_argument("--nprobe", type=int, default=0)
     parser.add_argument("--limit", type=int, default=0)

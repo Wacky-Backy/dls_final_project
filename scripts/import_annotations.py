@@ -11,7 +11,11 @@ from src.paths import EVAL, RESULTS
 from src.resultsio import append_result, write_json
 
 
-def precision_at_k(grades, ranked, k, threshold=2):
+# Precision@5: релевантна оценка 2 или 3. 0 и 1 — промах. U в расчёт не берётся.
+RELEVANCE_THRESHOLD = 2
+
+
+def precision_at_k(grades, ranked, k, threshold=RELEVANCE_THRESHOLD):
     top = ranked[:k]
     if len(top) < k:
         return None
@@ -19,6 +23,16 @@ def precision_at_k(grades, ranked, k, threshold=2):
         return None
     hit = sum(1 for item in top if grades[item] >= threshold)
     return hit / k
+
+
+def parse_grade(raw):
+    text = (raw or "").strip()
+    if text == "" or text.lower() in {"u", "undetermined"}:
+        return None
+    value = int(text)
+    if value not in (0, 1, 2, 3):
+        raise ValueError(text)
+    return value
 
 
 def main():
@@ -32,10 +46,10 @@ def main():
     with pool.open(encoding="utf-8", newline="") as handle:
         for row in csv.DictReader(handle):
             total += 1
-            raw = (row.get("relevance") or "").strip()
-            if raw == "":
+            grade = parse_grade(row.get("relevance"))
+            if grade is None:
                 continue
-            grades[row["query_id"]][row["candidate_id"]] = int(raw)
+            grades[row["query_id"]][row["candidate_id"]] = grade
             labeled += 1
     if labeled == 0:
         print("Track B is waiting for manual labels. No metrics were computed.")
@@ -76,7 +90,7 @@ def main():
                 "quality_ndcg_10": mean_metric(nd10),
                 "quality_precision_5": mean_metric(p5),
                 "status": "ok" if labeled == total else "partial_labels",
-                "note": "Precision@5 treats grades 2 and 3 as relevant. nDCG uses grades 0-3. Unlabeled method lists are skipped. The pool is not the full corpus.",
+                "note": "Precision@5: порог оценки 2. nDCG использует 0–3. U и пустые строки не считаются оценкой. Списки, где не размечены top-10, пропускаются. Пул — не весь корпус. Это не экспертная разметка, пока файл не заполнен человеком или отдельно помеченной моделью.",
             }
             append_result(record)
             summary["methods"][f"{method}_{split}"] = record

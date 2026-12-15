@@ -109,15 +109,16 @@ def bench(con, device):
     return report
 
 
-def encode_full(con, device, batch_size, fp16, force=False):
+def encode_full(con, device, batch_size, fp16, force=False, kind="a"):
     digest = corpus_fingerprint_rows(
         con.execute("SELECT book_id, work_id FROM books ORDER BY row_id")
     )
-    key, payload = config_key("a", fp16, digest)
+    key, payload = config_key(kind, fp16, digest)
     n = con.execute("SELECT count(*) FROM books").fetchone()[0]
-    emb_path = ART / "emb_384.npy"
-    meta_path = ART / "emb_384.meta.json"
-    progress_path = ART / "emb_384.progress.json"
+    stem = "emb_384_tags" if kind == "b" else "emb_384"
+    emb_path = ART / f"{stem}.npy"
+    meta_path = ART / f"{stem}.meta.json"
+    progress_path = ART / f"{stem}.progress.json"
     if meta_path.exists() and not force:
         old = json.loads(meta_path.read_text(encoding="utf-8"))
         if old.get("key") != key:
@@ -141,7 +142,7 @@ def encode_full(con, device, batch_size, fp16, force=False):
     started = time.perf_counter()
     encoded = 0
     while done < n:
-        ids, texts = fetch_texts(con, "a", limit=chunk, offset=done)
+        ids, texts = fetch_texts(con, kind, limit=chunk, offset=done)
         if not ids:
             break
         if ids[0] != done:
@@ -182,6 +183,7 @@ def main():
     parser.add_argument("--batch-size", type=int, default=0)
     parser.add_argument("--fp16", action="store_true")
     parser.add_argument("--fp32", action="store_true")
+    parser.add_argument("--kind", choices=["a", "b"], default="a")
     args = parser.parse_args()
     ensure_dirs()
     db = corpus_db()
@@ -206,8 +208,8 @@ def main():
         fp16 = False
     if device != "cuda":
         fp16 = False
-    log(f"device={device} batch={batch} fp16={fp16}")
-    encode_full(con, device, batch, fp16, force=args.force)
+    log(f"device={device} batch={batch} fp16={fp16} kind={args.kind}")
+    encode_full(con, device, batch, fp16, force=args.force, kind=args.kind)
 
 
 if __name__ == "__main__":

@@ -108,6 +108,42 @@ def test_faiss_matches_numpy():
     assert np.allclose(scores[0], [score for _, score in numpy_hits], atol=1e-5)
 
 
+def test_parse_track_b_grade():
+    from scripts.import_annotations import parse_grade, precision_at_k
+
+    assert parse_grade("") is None
+    assert parse_grade("U") is None
+    assert parse_grade("undetermined") is None
+    assert parse_grade("2") == 2
+    assert precision_at_k({"a": 3, "b": 1, "c": 2, "d": 0, "e": 2}, ["a", "b", "c", "d", "e"], 5) == 0.6
+
+
+def test_saved_faiss_roundtrip(tmp_path):
+    faiss = pytest_faiss()
+    if faiss is None:
+        return
+    rng = np.random.default_rng(2)
+    docs = l2_normalize(rng.normal(size=(12, 8)).astype(np.float32))
+    path = tmp_path / "flat.faiss"
+    index = faiss.IndexFlatIP(8)
+    index.add(np.ascontiguousarray(docs))
+    faiss.write_index(index, str(path))
+    loaded = faiss.read_index(str(path))
+    assert loaded.ntotal == 12
+    assert loaded.d == 8
+    rec = loaded.reconstruct(3)
+    assert np.allclose(rec, docs[3], atol=1e-6)
+
+
+def test_pca_query_matches_index_dim():
+    rng = np.random.default_rng(3)
+    docs = rng.normal(size=(30, 16)).astype(np.float32)
+    bundle = fit_pca(docs, n_components=6, seed=3)
+    query = project(docs[:1], bundle["mean"], bundle["components"][:4])
+    assert query.shape == (1, 4)
+    assert abs(float(np.linalg.norm(query)) - 1) < 1e-4
+
+
 def pytest_faiss():
     try:
         import faiss

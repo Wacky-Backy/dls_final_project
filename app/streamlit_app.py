@@ -1,6 +1,7 @@
 import html
 import sqlite3
 import sys
+import time
 from pathlib import Path
 from urllib.parse import quote
 
@@ -12,6 +13,7 @@ sys.path.insert(0, str(ROOT))
 
 from src.embeddings import encode_batch, load_encoder
 from src.indexing import open_index, set_search_params
+from src.optimization import load_pca, project
 from src.paths import ART, FIGURES, RESULTS, corpus_db
 from src.retrieval import faiss_search, filter_hits
 from src.textutil import clean_user_query, cover_img_html
@@ -130,6 +132,30 @@ def card(row, score):
     return "".join(bits)
 
 
+@st.cache_resource
+def load_pca_bundle():
+    path = ART / "pca_384.npz"
+    if not path.exists():
+        return None
+    return load_pca(path)
+
+
+def vector_for_index(model, text, index):
+    started = time.perf_counter()
+    vector = encode_batch(model, [text], 1)[0]
+    encode_ms = (time.perf_counter() - started) * 1000
+    dim = int(index.d)
+    project_ms = 0.0
+    if vector.shape[-1] != dim:
+        bundle = load_pca_bundle()
+        if bundle is None or bundle["components"].shape[0] < dim:
+            raise RuntimeError(f"для индекса размерности {dim} нет PCA")
+        t0 = time.perf_counter()
+        vector = project(vector.reshape(1, -1), bundle["mean"], bundle["components"][:dim])[0]
+        project_ms = (time.perf_counter() - t0) * 1000
+    return vector, encode_ms, project_ms
+
+
 def search_vectors(index, vector, k, works, exclude_row=None, exclude_work=None):
     hits = faiss_search(index, vector, k + 25)
     return filter_hits(
@@ -201,6 +227,7 @@ def main():
         st.warning(f"В открытом каталоге {n_books:,} книг. По заданию их должно быть не меньше 500 000.")
     default = next((p for p in indexes if p.name.startswith("hnsw")), indexes[0])
     names = [p.name for p in indexes]
+    choice = st.selectbox("Индекс", names, index=names.index(default.name))
     tab_discover, tab_similar, tab_lab = st.tabs(["Подбор", "Похожие книги", "Лаборатория"])
 
     with tab_discover:
@@ -217,7 +244,6 @@ def main():
             placeholder="An atmospheric detective story set in an isolated hotel.",
         )
         k = st.slider("Сколько книг", 5, 20, 10)
-        choice = st.selectbox("Индекс", names, index=names.index(default.name))
         if st.button("Найти книги", type="primary"):
             text = clean_user_query(query)
             if not text:
@@ -225,10 +251,18 @@ def main():
             else:
                 index = load_search_index(str(ART / "indexes" / choice), 128 if "hnsw" in choice else 0)
                 model = load_model()
-                vector = encode_batch(model, [text], 1)[0]
+                vector, encode_ms, project_ms = vector_for_index(model, text, index)
+                t0 = time.perf_counter()
                 hits = search_vectors(index, vector, k, load_works())
+                search_ms = (time.perf_counter() - t0) * 1000
                 rows = lookup(con, [row for row, _ in hits])
                 scores = {row: score for row, score in hits}
+                st.caption(
+                    f"Кодирование {encode_ms:.1f} мс"
+                    + (f", PCA {project_ms:.1f} мс" if project_ms else "")
+                    + f", поиск по индексу {search_ms:.1f} мс. "
+                    "Поиск по индексу — не всё время ответа."
+                )
                 if not rows:
                     st.write("Ничего не нашлось.")
                 grid = st.columns(2)
@@ -249,10 +283,13 @@ def main():
                 picked = options[labels.index(selected)]
         k2 = st.slider("Похожие книги", 5, 20, 10, key="simk")
         if st.button("Найти похожие") and picked is not None:
-            index = load_search_index(str(default), 128 if "hnsw" in default.name else 0)
+            index = load_search_index(str(ART / "indexes" / choice), 128 if "hnsw" in choice else 0)
+            t0 = time.perf_counter()
             vector = np.asarray(index.reconstruct(int(picked["row_id"])), dtype=np.float32)
             origin = con.execute("SELECT work_id FROM books WHERE row_id=?", (int(picked["row_id"]),)).fetchone()
             hits = search_vectors(index, vector, k2, load_works(), exclude_row=int(picked["row_id"]), exclude_work=origin["work_id"])
+            search_ms = (time.perf_counter() - t0) * 1000
+            st.caption(f"Поиск по индексу {search_ms:.1f} мс. Вектор взят из индекса, без повторного кодирования текста.")
             rows = lookup(con, [row for row, _ in hits])
             scores = {row: score for row, score in hits}
             grid = st.columns(2)
