@@ -118,6 +118,36 @@ def test_parse_track_b_grade():
     assert precision_at_k({"a": 3, "b": 1, "c": 2, "d": 0, "e": 2}, ["a", "b", "c", "d", "e"], 5) == 0.6
 
 
+def test_weighted_kappa_and_m01_rule():
+    from scripts.human_llm_agreement import human_grade_for_agreement, quadratic_weighted_kappa
+
+    assert quadratic_weighted_kappa([0, 1, 2, 3], [0, 1, 2, 3]) == 1.0
+    assert quadratic_weighted_kappa([0, 0, 0, 0], [0, 0, 0, 0]) is None
+    kappa = quadratic_weighted_kappa([0, 1, 2, 3], [0, 1, 3, 2])
+    assert abs(kappa - 0.8) < 1e-12
+    m01 = human_grade_for_agreement({"query_id": "M01", "candidate_id": "1", "relevance": ""})
+    assert m01["used"] == 0 and m01["stored"] == "" and m01["m01_included_by_instruction"]
+    undecided = human_grade_for_agreement({"query_id": "M05", "candidate_id": "1", "relevance": "U"})
+    assert undecided["numeric"] is False and undecided["used"] == "U"
+
+
+def test_agreement_keeps_u_out_of_kappa():
+    from scripts.human_llm_agreement import build_report
+
+    human = [
+        {"query_id": "M01", "candidate_id": "1", "relevance": "", "annotation_comment": "x"},
+        {"query_id": "M05", "candidate_id": "2", "relevance": "U", "annotation_comment": "y"},
+        {"query_id": "M08", "candidate_id": "3", "relevance": "0", "annotation_comment": "z"},
+    ]
+    grades = {("M01", "1"): 0, ("M05", "2"): 1, ("M08", "3"): "U"}
+    report = build_report(human, grades, {key: "" for key in grades})
+    assert report["n_listed"] == 3
+    assert report["n_numeric"] == 1
+    assert report["n_u_separate"] == 2
+    assert report["numeric_pairs"][0]["human_used"] == 0
+    assert report["exact_agreement"] == 1.0
+
+
 def test_saved_faiss_roundtrip(tmp_path):
     faiss = pytest_faiss()
     if faiss is None:

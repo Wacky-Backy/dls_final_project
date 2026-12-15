@@ -293,6 +293,88 @@ def plot_scalability():
     return _save(fig, "scalability.png")
 
 
+def plot_track_b():
+    path = RESULTS / "track_b_metrics.json"
+    if not path.exists():
+        return None
+    summary = json.loads(path.read_text(encoding="utf-8"))
+    if summary.get("label_source") != "llm_gpt6":
+        return None
+    order = [
+        "bm25", "exact", "hnsw", "pca64", "pca128", "pca320",
+        "tags", "bge", "hybrid_minilm", "hybrid_bge",
+    ]
+    labels = {
+        "bm25": "BM25",
+        "exact": "MiniLM",
+        "hnsw": "HNSW",
+        "pca64": "PCA-64",
+        "pca128": "PCA-128",
+        "pca320": "PCA-320",
+        "tags": "теги",
+        "bge": "BGE",
+        "hybrid_minilm": "гибрид MiniLM",
+        "hybrid_bge": "гибрид BGE",
+    }
+    common = summary.get("common") or {}
+    def metric(name, split, key):
+        row = common.get(f"{name}_{split}") or {}
+        value = row.get(key)
+        if value is None or value == "":
+            return None
+        return float(value)
+
+    methods = [
+        name for name in order
+        if metric(name, "test", "quality_ndcg_10") is not None
+        and metric(name, "dev", "quality_ndcg_10") is not None
+    ]
+    if not methods:
+        return None
+    fig, axes = plt.subplots(1, 2, figsize=(11.4, 4.4))
+    x = np.arange(len(methods))
+    width = 0.36
+    for ax, key, title in (
+        (axes[0], "quality_ndcg_10", "nDCG@10, оценки LLM"),
+        (axes[1], "quality_precision_5", "Precision@5, порог 2, оценки LLM"),
+    ):
+        dev = [metric(name, "dev", key) for name in methods]
+        test = [metric(name, "test", key) for name in methods]
+        ax.bar(x - width / 2, dev, width=width, label="dev", color="#6e625c")
+        ax.bar(x + width / 2, test, width=width, label="test", color="#c4a574")
+        ax.set_xticks(x)
+        ax.set_xticklabels([labels[name] for name in methods], rotation=40, ha="right")
+        ax.set_title(title)
+        ax.legend()
+    return _save(fig, "track_b_llm.png")
+
+
+def plot_agreement():
+    path = RESULTS / "human_llm_agreement.json"
+    if not path.exists():
+        return None
+    report = json.loads(path.read_text(encoding="utf-8"))
+    matrix = report.get("confusion")
+    if not matrix or len(matrix) != 4:
+        return None
+    fig, ax = plt.subplots(figsize=(5.2, 4.6))
+    values = np.array(matrix, dtype=float)
+    image = ax.imshow(values, cmap="YlOrBr")
+    fig.colorbar(image, ax=ax, fraction=0.046)
+    ax.set_xticks(range(4))
+    ax.set_yticks(range(4))
+    ax.set_xticklabels(["0", "1", "2", "3"])
+    ax.set_yticklabels(["0", "1", "2", "3"])
+    ax.set_xlabel("LLM")
+    ax.set_ylabel("человек")
+    for i in range(4):
+        for j in range(4):
+            ax.text(j, i, str(int(values[i, j])), ha="center", va="center")
+    n = report.get("n_numeric")
+    ax.set_title(f"Расхождения, числовые пары: {n}")
+    return _save(fig, "human_llm_agreement.png")
+
+
 def render_all(stats=None, analysis=None, records=None, quant=None):
     made = []
     if stats:
@@ -308,6 +390,8 @@ def render_all(stats=None, analysis=None, records=None, quant=None):
         plot_index_files(),
         plot_scalability(),
         plot_pareto(),
+        plot_track_b(),
+        plot_agreement(),
     ])
     if quant:
         made.append(plot_quant_latency(quant))

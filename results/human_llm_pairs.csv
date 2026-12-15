@@ -1,0 +1,26 @@
+query_id,candidate_id,human_stored,human_used,llm,abs_diff,group,human_comment,llm_comment
+M01,6561471,,0,0,0,numeric,AI-assisted example: suggested relevance 0; exclude from human agreement.,Путеводитель по прогулкам в Лондоне.
+M02,16065625,3,3,1,2,numeric,Human rating based on AI-translated and condensed metadata.,Жуткий дом оккультиста в детском приключении.
+M03,18375658,1,1,0,1,numeric,Human rating based on AI-translated and condensed metadata.,Разножанровые рассказы о необычных явлениях.
+M04,23496430,2,2,0,2,numeric,Human rating based on AI-translated and condensed metadata.,Подростковая увлечённость литературным героем.
+M06,27843627,1,1,1,0,numeric,Human rating based on AI-translated and condensed metadata.,Магические романы в разных местах.
+M07,26025966,1,1,1,0,numeric,Human rating based on AI-translated and condensed metadata.,"Похищение литературных материалов, финальный срыв неясен."
+M09,32165114,0,0,0,0,numeric,Human rating based on AI-translated and condensed metadata.,Поэзия и воспоминания.
+M10,24874291,1,1,0,1,numeric,Human rating based on AI-translated and condensed metadata.,Ссора уже сложившейся пары.
+M11,1956944,0,0,0,0,numeric,Human rating based on AI-translated and condensed metadata.,Политика и мирные переговоры.
+M12,18570069,3,3,0,3,numeric,Human rating based on AI-translated and condensed metadata.,Избранные составляют элитную группу.
+M13,17247550,1,1,1,0,numeric,Human rating based on AI-translated and condensed metadata.,Чёрная комедия с физической лабораторией.
+M14,24874517,1,1,0,1,numeric,Human rating based on AI-translated and condensed metadata.,Детские воспоминания о зиме.
+M16,18515763,2,2,1,1,numeric,Human rating based on AI-translated and condensed metadata.,Сыщица-любительница расследует удушение вне книжной среды.
+M17,410177,1,1,1,0,numeric,Human rating based on AI-translated and condensed metadata.,Разные истории космооперы.
+M18,241045,1,1,1,0,numeric,Human rating based on AI-translated and condensed metadata.,Женские свидетельства о войне разных жанров.
+M19,13510327,2,2,3,1,numeric,Human rating based on AI-translated and condensed metadata.,Режим стирает личности и переписывает коллективную память.
+M20,254499,1,1,1,0,numeric,Human rating based on AI-translated and condensed metadata.,Интервью о природе разума.
+M21,47151,1,1,2,1,numeric,Human rating based on AI-translated and condensed metadata.,Славянские волшебные сказки в сборнике вместо романа.
+M22,1265121,0,0,0,0,numeric,Human rating based on AI-translated and condensed metadata.,Философские эссе.
+M23,23510541,0,0,1,1,numeric,Human rating based on AI-translated and condensed metadata.,"Изнанка школьной жизни, взросление неясно."
+M24,11750254,3,3,2,1,numeric,Human rating based on AI-translated and condensed metadata.,"Потепление затапливает Англию, один город не выделен."
+M25,34613302,0,0,0,0,numeric,Human rating based on AI-translated and condensed metadata.,Берлин здесь фамилия детектива.
+M05,31020358,U,U,1,,u,Human rating based on AI-translated and condensed metadata.,Личные уроки ошибок без явного нового старта.
+M08,11940620,0,0,U,,u,Human rating based on AI-translated and condensed metadata.,Даны сведения о переиздании без фабулы.
+M15,7801197,U,U,2,,u,Human rating based on AI-translated and condensed metadata.,"Паранойя размывает реальность, статус рассказчика неясен."

@@ -1,0 +1,336 @@
+{
+  "label_source_llm": "llm_gpt6",
+  "llm_judge": "OpenAI GPT-6 (Codex), 2026-12-15. Ревизия, seed и температура не указаны.",
+  "human_instruction": "Человек сам выбирал оценку по переведённым и сокращённым с помощью ИИ метаданным книг. Поля title, description и thematic_tags в CSV не переписывались.",
+  "n_listed": 25,
+  "n_numeric": 22,
+  "n_u_separate": 3,
+  "m01": {
+    "query_id": "M01",
+    "candidate_id": "6561471",
+    "stored_relevance": "",
+    "used_as": 0,
+    "llm": 0,
+    "reason": "Ячейка пустая. Комментарий предлагает 0 и просит исключить пару. Инструкция расчёта включает её как 0. В CSV ноль не записан."
+  },
+  "weights": "quadratic, ((i-j)/(k-1))^2, classes 0,1,2,3",
+  "exact_agreement": 0.5,
+  "weighted_kappa": 0.352941176470588,
+  "mae": 0.6818181818181818,
+  "within_one": 0.8636363636363636,
+  "within_one_includes_exact": true,
+  "confusion_rows": "human",
+  "confusion_columns": "llm",
+  "confusion_labels": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "confusion": [
+    [
+      5,
+      1,
+      0,
+      0
+    ],
+    [
+      3,
+      6,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      0
+    ]
+  ],
+  "u_pairs": [
+    {
+      "query_id": "M05",
+      "candidate_id": "31020358",
+      "human_stored": "U",
+      "human_used": "U",
+      "llm": 1,
+      "human_comment": "Human rating based on AI-translated and condensed metadata.",
+      "llm_comment": "Личные уроки ошибок без явного нового старта.",
+      "m01_included_by_instruction": false,
+      "abs_diff": null
+    },
+    {
+      "query_id": "M08",
+      "candidate_id": "11940620",
+      "human_stored": "0",
+      "human_used": 0,
+      "llm": "U",
+      "human_comment": "Human rating based on AI-translated and condensed metadata.",
+      "llm_comment": "Даны сведения о переиздании без фабулы.",
+      "m01_included_by_instruction": false,
+      "abs_diff": null
+    },
+    {
+      "query_id": "M15",
+      "candidate_id": "7801197",
+      "human_stored": "U",
+      "human_used": "U",
+      "llm": 2,
+      "human_comment": "Human rating based on AI-translated and condensed metadata.",
+      "llm_comment": "Паранойя размывает реальность, статус рассказчика неясен.",
+      "m01_included_by_instruction": false,
+      "abs_diff": null
+    }
+  ],
+  "numeric_pairs": [
+    {
+      "query_id": "M01",
+      "candidate_id": "6561471",
+      "human_stored": "",
+      "human_used": 0,
+      "llm": 0,
+      "human_comment": "AI-assisted example: suggested relevance 0; exclude from human agreement.",
+      "llm_comment": "Путеводитель по прогулкам в Лондоне.",
+      "m01_included_by_instruction": true,
+      "abs_diff": 0
+    },
+    {
+      "query_id": "M02",
+      "candidate_id": "16065625",
+      "human_stored": "3",
+      "human_used": 3,
+      "llm": 1,
+      "human_comment": "Human rating based on AI-translated and condensed metadata.",
+      "llm_comment": "Жуткий дом оккультиста в детском приключении.",
+      "m01_included_by_instruction": false,
+      "abs_diff": 2
+    },
+    {
+      "query_id": "M03",
+      "candidate_id": "18375658",
+      "human_stored": "1",
+      "human_used": 1,
+      "llm": 0,
+      "human_comment": "Human rating based on AI-translated and condensed metadata.",
+      "llm_comment": "Разножанровые рассказы о необычных явлениях.",
+      "m01_included_by_instruction": false,
+      "abs_diff": 1
+    },
+    {
+      "query_id": "M04",
+      "candidate_id": "23496430",
+      "human_stored": "2",
+      "human_used": 2,
+      "llm": 0,
+      "human_comment": "Human rating based on AI-translated and condensed metadata.",
+      "llm_comment": "Подростковая увлечённость литературным героем.",
+      "m01_included_by_instruction": false,
+      "abs_diff": 2
+    },
+    {
+      "query_id": "M06",
+      "candidate_id": "27843627",
+      "human_stored": "1",
+      "human_used": 1,
+      "llm": 1,
+      "human_comment": "Human rating based on AI-translated and condensed metadata.",
+      "llm_comment": "Магические романы в разных местах.",
+      "m01_included_by_instruction": false,
+      "abs_diff": 0
+    },
+    {
+      "query_id": "M07",
+      "candidate_id": "26025966",
+      "human_stored": "1",
+      "human_used": 1,
+      "llm": 1,
+      "human_comment": "Human rating based on AI-translated and condensed metadata.",
+      "llm_comment": "Похищение литературных материалов, финальный срыв неясен.",
+      "m01_included_by_instruction": false,
+      "abs_diff": 0
+    },
+    {
+      "query_id": "M09",
+      "candidate_id": "32165114",
+      "human_stored": "0",
+      "human_used": 0,
+      "llm": 0,
+      "human_comment": "Human rating based on AI-translated and condensed metadata.",
+      "llm_comment": "Поэзия и воспоминания.",
+      "m01_included_by_instruction": false,
+      "abs_diff": 0
+    },
+    {
+      "query_id": "M10",
+      "candidate_id": "24874291",
+      "human_stored": "1",
+      "human_used": 1,
+      "llm": 0,
+      "human_comment": "Human rating based on AI-translated and condensed metadata.",
+      "llm_comment": "Ссора уже сложившейся пары.",
+      "m01_included_by_instruction": false,
+      "abs_diff": 1
+    },
+    {
+      "query_id": "M11",
+      "candidate_id": "1956944",
+      "human_stored": "0",
+      "human_used": 0,
+      "llm": 0,
+      "human_comment": "Human rating based on AI-translated and condensed metadata.",
+      "llm_comment": "Политика и мирные переговоры.",
+      "m01_included_by_instruction": false,
+      "abs_diff": 0
+    },
+    {
+      "query_id": "M12",
+      "candidate_id": "18570069",
+      "human_stored": "3",
+      "human_used": 3,
+      "llm": 0,
+      "human_comment": "Human rating based on AI-translated and condensed metadata.",
+      "llm_comment": "Избранные составляют элитную группу.",
+      "m01_included_by_instruction": false,
+      "abs_diff": 3
+    },
+    {
+      "query_id": "M13",
+      "candidate_id": "17247550",
+      "human_stored": "1",
+      "human_used": 1,
+      "llm": 1,
+      "human_comment": "Human rating based on AI-translated and condensed metadata.",
+      "llm_comment": "Чёрная комедия с физической лабораторией.",
+      "m01_included_by_instruction": false,
+      "abs_diff": 0
+    },
+    {
+      "query_id": "M14",
+      "candidate_id": "24874517",
+      "human_stored": "1",
+      "human_used": 1,
+      "llm": 0,
+      "human_comment": "Human rating based on AI-translated and condensed metadata.",
+      "llm_comment": "Детские воспоминания о зиме.",
+      "m01_included_by_instruction": false,
+      "abs_diff": 1
+    },
+    {
+      "query_id": "M16",
+      "candidate_id": "18515763",
+      "human_stored": "2",
+      "human_used": 2,
+      "llm": 1,
+      "human_comment": "Human rating based on AI-translated and condensed metadata.",
+      "llm_comment": "Сыщица-любительница расследует удушение вне книжной среды.",
+      "m01_included_by_instruction": false,
+      "abs_diff": 1
+    },
+    {
+      "query_id": "M17",
+      "candidate_id": "410177",
+      "human_stored": "1",
+      "human_used": 1,
+      "llm": 1,
+      "human_comment": "Human rating based on AI-translated and condensed metadata.",
+      "llm_comment": "Разные истории космооперы.",
+      "m01_included_by_instruction": false,
+      "abs_diff": 0
+    },
+    {
+      "query_id": "M18",
+      "candidate_id": "241045",
+      "human_stored": "1",
+      "human_used": 1,
+      "llm": 1,
+      "human_comment": "Human rating based on AI-translated and condensed metadata.",
+      "llm_comment": "Женские свидетельства о войне разных жанров.",
+      "m01_included_by_instruction": false,
+      "abs_diff": 0
+    },
+    {
+      "query_id": "M19",
+      "candidate_id": "13510327",
+      "human_stored": "2",
+      "human_used": 2,
+      "llm": 3,
+      "human_comment": "Human rating based on AI-translated and condensed metadata.",
+      "llm_comment": "Режим стирает личности и переписывает коллективную память.",
+      "m01_included_by_instruction": false,
+      "abs_diff": 1
+    },
+    {
+      "query_id": "M20",
+      "candidate_id": "254499",
+      "human_stored": "1",
+      "human_used": 1,
+      "llm": 1,
+      "human_comment": "Human rating based on AI-translated and condensed metadata.",
+      "llm_comment": "Интервью о природе разума.",
+      "m01_included_by_instruction": false,
+      "abs_diff": 0
+    },
+    {
+      "query_id": "M21",
+      "candidate_id": "47151",
+      "human_stored": "1",
+      "human_used": 1,
+      "llm": 2,
+      "human_comment": "Human rating based on AI-translated and condensed metadata.",
+      "llm_comment": "Славянские волшебные сказки в сборнике вместо романа.",
+      "m01_included_by_instruction": false,
+      "abs_diff": 1
+    },
+    {
+      "query_id": "M22",
+      "candidate_id": "1265121",
+      "human_stored": "0",
+      "human_used": 0,
+      "llm": 0,
+      "human_comment": "Human rating based on AI-translated and condensed metadata.",
+      "llm_comment": "Философские эссе.",
+      "m01_included_by_instruction": false,
+      "abs_diff": 0
+    },
+    {
+      "query_id": "M23",
+      "candidate_id": "23510541",
+      "human_stored": "0",
+      "human_used": 0,
+      "llm": 1,
+      "human_comment": "Human rating based on AI-translated and condensed metadata.",
+      "llm_comment": "Изнанка школьной жизни, взросление неясно.",
+      "m01_included_by_instruction": false,
+      "abs_diff": 1
+    },
+    {
+      "query_id": "M24",
+      "candidate_id": "11750254",
+      "human_stored": "3",
+      "human_used": 3,
+      "llm": 2,
+      "human_comment": "Human rating based on AI-translated and condensed metadata.",
+      "llm_comment": "Потепление затапливает Англию, один город не выделен.",
+      "m01_included_by_instruction": false,
+      "abs_diff": 1
+    },
+    {
+      "query_id": "M25",
+      "candidate_id": "34613302",
+      "human_stored": "0",
+      "human_used": 0,
+      "llm": 0,
+      "human_comment": "Human rating based on AI-translated and condensed metadata.",
+      "llm_comment": "Берлин здесь фамилия детектива.",
+      "m01_included_by_instruction": false,
+      "abs_diff": 0
+    }
+  ],
+  "u_not_imputed_as_zero": true
+}

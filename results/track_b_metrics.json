@@ -1,0 +1,744 @@
+{
+  "label_source": "llm_gpt6",
+  "judge": "OpenAI GPT-6 (Codex), 2026-12-15",
+  "human_grades_not_used": true,
+  "labeled_rows": 1215,
+  "pool_rows": 1229,
+  "extra_rows": 428,
+  "u_cells": 14,
+  "methods": {
+    "bm25_dev": {
+      "experiment_id": "trackB_bm25_dev",
+      "query_split": "dev",
+      "query_count": 9,
+      "index_type": "bm25",
+      "track": "B",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.48640719088892165,
+      "quality_ndcg_10": 0.555953082387244,
+      "quality_precision_5": 0.37777777777777777,
+      "status": "partial_labels",
+      "skipped_queries": [
+        {
+          "query_id": "M11",
+          "reason": "unlabeled:25243049:U"
+        }
+      ],
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Своё покрытие метода. Пропущено запросов: 1. Порог Precision@5 равен 2. Это не сравнение на общей выборке."
+    },
+    "bm25_test": {
+      "experiment_id": "trackB_bm25_test",
+      "query_split": "test",
+      "query_count": 18,
+      "index_type": "bm25",
+      "track": "B",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.40078188976240503,
+      "quality_ndcg_10": 0.43517573102302787,
+      "quality_precision_5": 0.3111111111111111,
+      "status": "ok",
+      "skipped_queries": [],
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Своё покрытие метода. Пропущено запросов: 0. Порог Precision@5 равен 2. Это не сравнение на общей выборке."
+    },
+    "exact_dev": {
+      "experiment_id": "trackB_exact_dev",
+      "query_split": "dev",
+      "query_count": 10,
+      "index_type": "exact",
+      "track": "B",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.32166616857454866,
+      "quality_ndcg_10": 0.35756568481899287,
+      "quality_precision_5": 0.18,
+      "status": "ok",
+      "skipped_queries": [],
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Своё покрытие метода. Пропущено запросов: 0. Порог Precision@5 равен 2. Это не сравнение на общей выборке."
+    },
+    "exact_test": {
+      "experiment_id": "trackB_exact_test",
+      "query_split": "test",
+      "query_count": 16,
+      "index_type": "exact",
+      "track": "B",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.30856216584026974,
+      "quality_ndcg_10": 0.34254731965489593,
+      "quality_precision_5": 0.28750000000000003,
+      "status": "partial_labels",
+      "skipped_queries": [
+        {
+          "query_id": "M07",
+          "reason": "unlabeled:15774431:U,18364973:U"
+        },
+        {
+          "query_id": "M27",
+          "reason": "unlabeled:17170309:U"
+        }
+      ],
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Своё покрытие метода. Пропущено запросов: 2. Порог Precision@5 равен 2. Это не сравнение на общей выборке."
+    },
+    "hnsw_dev": {
+      "experiment_id": "trackB_hnsw_dev",
+      "query_split": "dev",
+      "query_count": 10,
+      "index_type": "hnsw",
+      "track": "B",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.3175609841294496,
+      "quality_ndcg_10": 0.3541737680335914,
+      "quality_precision_5": 0.18,
+      "status": "ok",
+      "skipped_queries": [],
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Своё покрытие метода. Пропущено запросов: 0. Порог Precision@5 равен 2. Это не сравнение на общей выборке."
+    },
+    "hnsw_test": {
+      "experiment_id": "trackB_hnsw_test",
+      "query_split": "test",
+      "query_count": 16,
+      "index_type": "hnsw",
+      "track": "B",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.3081211281749958,
+      "quality_ndcg_10": 0.33691170785055774,
+      "quality_precision_5": 0.28750000000000003,
+      "status": "partial_labels",
+      "skipped_queries": [
+        {
+          "query_id": "M07",
+          "reason": "unlabeled:15774431:U,18364973:U,20588803:U"
+        },
+        {
+          "query_id": "M27",
+          "reason": "unlabeled:17170309:U"
+        }
+      ],
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Своё покрытие метода. Пропущено запросов: 2. Порог Precision@5 равен 2. Это не сравнение на общей выборке."
+    },
+    "pca128_dev": {
+      "experiment_id": "trackB_pca128_dev",
+      "query_split": "dev",
+      "query_count": 9,
+      "index_type": "pca128",
+      "track": "B",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.3076915276406093,
+      "quality_ndcg_10": 0.3427228083532289,
+      "quality_precision_5": 0.1111111111111111,
+      "status": "partial_labels",
+      "skipped_queries": [
+        {
+          "query_id": "M08",
+          "reason": "unlabeled:11940620:U"
+        }
+      ],
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Своё покрытие метода. Пропущено запросов: 1. Порог Precision@5 равен 2. Это не сравнение на общей выборке."
+    },
+    "pca128_test": {
+      "experiment_id": "trackB_pca128_test",
+      "query_split": "test",
+      "query_count": 15,
+      "index_type": "pca128",
+      "track": "B",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.25059472512348663,
+      "quality_ndcg_10": 0.2893138600517953,
+      "quality_precision_5": 0.22666666666666666,
+      "status": "partial_labels",
+      "skipped_queries": [
+        {
+          "query_id": "M04",
+          "reason": "unlabeled:5200:U"
+        },
+        {
+          "query_id": "M07",
+          "reason": "unlabeled:15774431:U,33652258:U"
+        },
+        {
+          "query_id": "M27",
+          "reason": "unlabeled:17170309:U"
+        }
+      ],
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Своё покрытие метода. Пропущено запросов: 3. Порог Precision@5 равен 2. Это не сравнение на общей выборке."
+    },
+    "pca64_dev": {
+      "experiment_id": "trackB_pca64_dev",
+      "query_split": "dev",
+      "query_count": 7,
+      "index_type": "pca64",
+      "track": "B",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.271306203844242,
+      "quality_ndcg_10": 0.2955425504755132,
+      "quality_precision_5": 0.1142857142857143,
+      "status": "partial_labels",
+      "skipped_queries": [
+        {
+          "query_id": "M03",
+          "reason": "unlabeled:15829045:U"
+        },
+        {
+          "query_id": "M08",
+          "reason": "unlabeled:35130558:U"
+        },
+        {
+          "query_id": "M23",
+          "reason": "unlabeled:6473559:U"
+        }
+      ],
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Своё покрытие метода. Пропущено запросов: 3. Порог Precision@5 равен 2. Это не сравнение на общей выборке."
+    },
+    "pca64_test": {
+      "experiment_id": "trackB_pca64_test",
+      "query_split": "test",
+      "query_count": 17,
+      "index_type": "pca64",
+      "track": "B",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.22331778858914958,
+      "quality_ndcg_10": 0.256818990584025,
+      "quality_precision_5": 0.14117647058823532,
+      "status": "partial_labels",
+      "skipped_queries": [
+        {
+          "query_id": "M07",
+          "reason": "unlabeled:15774431:U,31142695:U,18793008:U,23736977:U"
+        }
+      ],
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Своё покрытие метода. Пропущено запросов: 1. Порог Precision@5 равен 2. Это не сравнение на общей выборке."
+    },
+    "tags_dev": {
+      "experiment_id": "trackB_tags_dev",
+      "query_split": "dev",
+      "query_count": 10,
+      "index_type": "tags",
+      "track": "B",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.3928822689767838,
+      "quality_ndcg_10": 0.39328226743950345,
+      "quality_precision_5": 0.30000000000000004,
+      "status": "ok",
+      "skipped_queries": [],
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Своё покрытие метода. Пропущено запросов: 0. Порог Precision@5 равен 2. Это не сравнение на общей выборке."
+    },
+    "tags_test": {
+      "experiment_id": "trackB_tags_test",
+      "query_split": "test",
+      "query_count": 17,
+      "index_type": "tags",
+      "track": "B",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.33153044385049724,
+      "quality_ndcg_10": 0.36629845188181437,
+      "quality_precision_5": 0.28235294117647064,
+      "status": "partial_labels",
+      "skipped_queries": [
+        {
+          "query_id": "M27",
+          "reason": "unlabeled:17170309:U"
+        }
+      ],
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Своё покрытие метода. Пропущено запросов: 1. Порог Precision@5 равен 2. Это не сравнение на общей выборке."
+    },
+    "bge_dev": {
+      "experiment_id": "trackB_bge_dev",
+      "query_split": "dev",
+      "query_count": 10,
+      "index_type": "bge",
+      "track": "B",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.5278939799875721,
+      "quality_ndcg_10": 0.598433323122277,
+      "quality_precision_5": 0.4000000000000001,
+      "status": "ok",
+      "skipped_queries": [],
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Своё покрытие метода. Пропущено запросов: 0. Порог Precision@5 равен 2. Это не сравнение на общей выборке."
+    },
+    "bge_test": {
+      "experiment_id": "trackB_bge_test",
+      "query_split": "test",
+      "query_count": 18,
+      "index_type": "bge",
+      "track": "B",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.47680916104196314,
+      "quality_ndcg_10": 0.5132724643660428,
+      "quality_precision_5": 0.4111111111111112,
+      "status": "ok",
+      "skipped_queries": [],
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Своё покрытие метода. Пропущено запросов: 0. Порог Precision@5 равен 2. Это не сравнение на общей выборке."
+    },
+    "hybrid_minilm_dev": {
+      "experiment_id": "trackB_hybrid_minilm_dev",
+      "query_split": "dev",
+      "query_count": 10,
+      "index_type": "hybrid_minilm",
+      "track": "B",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.4204375525441306,
+      "quality_ndcg_10": 0.4710798140954998,
+      "quality_precision_5": 0.32,
+      "status": "ok",
+      "skipped_queries": [],
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Своё покрытие метода. Пропущено запросов: 0. Порог Precision@5 равен 2. Это не сравнение на общей выборке."
+    },
+    "hybrid_minilm_test": {
+      "experiment_id": "trackB_hybrid_minilm_test",
+      "query_split": "test",
+      "query_count": 17,
+      "index_type": "hybrid_minilm",
+      "track": "B",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.35396230761767367,
+      "quality_ndcg_10": 0.39091190349726995,
+      "quality_precision_5": 0.34117647058823536,
+      "status": "partial_labels",
+      "skipped_queries": [
+        {
+          "query_id": "M27",
+          "reason": "unlabeled:17170309:U"
+        }
+      ],
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Своё покрытие метода. Пропущено запросов: 1. Порог Precision@5 равен 2. Это не сравнение на общей выборке."
+    },
+    "hybrid_bge_dev": {
+      "experiment_id": "trackB_hybrid_bge_dev",
+      "query_split": "dev",
+      "query_count": 10,
+      "index_type": "hybrid_bge",
+      "track": "B",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.6075016836808149,
+      "quality_ndcg_10": 0.6469746846500863,
+      "quality_precision_5": 0.54,
+      "status": "ok",
+      "skipped_queries": [],
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Своё покрытие метода. Пропущено запросов: 0. Порог Precision@5 равен 2. Это не сравнение на общей выборке."
+    },
+    "hybrid_bge_test": {
+      "experiment_id": "trackB_hybrid_bge_test",
+      "query_split": "test",
+      "query_count": 18,
+      "index_type": "hybrid_bge",
+      "track": "B",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.5057422100843036,
+      "quality_ndcg_10": 0.5404632713434725,
+      "quality_precision_5": 0.4222222222222223,
+      "status": "ok",
+      "skipped_queries": [],
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Своё покрытие метода. Пропущено запросов: 0. Порог Precision@5 равен 2. Это не сравнение на общей выборке."
+    },
+    "pca320_dev": {
+      "experiment_id": "trackB_pca320_dev",
+      "query_split": "dev",
+      "query_count": 10,
+      "index_type": "pca320",
+      "track": "B",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.3286476651844775,
+      "quality_ndcg_10": 0.3696666040388339,
+      "quality_precision_5": 0.2,
+      "status": "ok",
+      "skipped_queries": [],
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Своё покрытие метода. Пропущено запросов: 0. Порог Precision@5 равен 2. Это не сравнение на общей выборке."
+    },
+    "pca320_test": {
+      "experiment_id": "trackB_pca320_test",
+      "query_split": "test",
+      "query_count": 16,
+      "index_type": "pca320",
+      "track": "B",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.26770788652871014,
+      "quality_ndcg_10": 0.2963299262689687,
+      "quality_precision_5": 0.23750000000000002,
+      "status": "partial_labels",
+      "skipped_queries": [
+        {
+          "query_id": "M07",
+          "reason": "unlabeled:15774431:U"
+        },
+        {
+          "query_id": "M27",
+          "reason": "unlabeled:17170309:U"
+        }
+      ],
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Своё покрытие метода. Пропущено запросов: 2. Порог Precision@5 равен 2. Это не сравнение на общей выборке."
+    }
+  },
+  "common": {
+    "dev": {
+      "queries": 6,
+      "query_ids": [
+        "M05",
+        "M14",
+        "M17",
+        "M20",
+        "M26",
+        "M28"
+      ],
+      "methods": [
+        "bm25",
+        "exact",
+        "hnsw",
+        "pca128",
+        "pca64",
+        "tags",
+        "bge",
+        "hybrid_minilm",
+        "hybrid_bge",
+        "pca320"
+      ],
+      "dropped": [
+        {
+          "query_id": "M03",
+          "methods": {
+            "pca64": "unlabeled:15829045:U"
+          }
+        },
+        {
+          "query_id": "M08",
+          "methods": {
+            "pca128": "unlabeled:11940620:U",
+            "pca64": "unlabeled:35130558:U"
+          }
+        },
+        {
+          "query_id": "M11",
+          "methods": {
+            "bm25": "unlabeled:25243049:U"
+          }
+        },
+        {
+          "query_id": "M23",
+          "methods": {
+            "pca64": "unlabeled:6473559:U"
+          }
+        }
+      ]
+    },
+    "bm25_dev": {
+      "experiment_id": "trackB_common_bm25_dev",
+      "query_split": "dev",
+      "query_count": 6,
+      "index_type": "bm25",
+      "track": "B-common",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.47218392589634245,
+      "quality_ndcg_10": 0.5610452582879722,
+      "quality_precision_5": 0.3333333333333333,
+      "status": "ok",
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Одна и та же выборка запросов для всех методов этого split. Идеальный DCG берёт все числовые оценки запроса."
+    },
+    "exact_dev": {
+      "experiment_id": "trackB_common_exact_dev",
+      "query_split": "dev",
+      "query_count": 6,
+      "index_type": "exact",
+      "track": "B-common",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.3642144123655266,
+      "quality_ndcg_10": 0.3890919634333078,
+      "quality_precision_5": 0.13333333333333333,
+      "status": "ok",
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Одна и та же выборка запросов для всех методов этого split. Идеальный DCG берёт все числовые оценки запроса."
+    },
+    "hnsw_dev": {
+      "experiment_id": "trackB_common_hnsw_dev",
+      "query_split": "dev",
+      "query_count": 6,
+      "index_type": "hnsw",
+      "track": "B-common",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.3573724382903614,
+      "quality_ndcg_10": 0.3834387687909721,
+      "quality_precision_5": 0.13333333333333333,
+      "status": "ok",
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Одна и та же выборка запросов для всех методов этого split. Идеальный DCG берёт все числовые оценки запроса."
+    },
+    "pca128_dev": {
+      "experiment_id": "trackB_common_pca128_dev",
+      "query_split": "dev",
+      "query_count": 6,
+      "index_type": "pca128",
+      "track": "B-common",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.33517686152049014,
+      "quality_ndcg_10": 0.37424266250290983,
+      "quality_precision_5": 0.06666666666666667,
+      "status": "ok",
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Одна и та же выборка запросов для всех методов этого split. Идеальный DCG берёт все числовые оценки запроса."
+    },
+    "pca64_dev": {
+      "experiment_id": "trackB_common_pca64_dev",
+      "query_split": "dev",
+      "query_count": 6,
+      "index_type": "pca64",
+      "track": "B-common",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.30093322215749346,
+      "quality_ndcg_10": 0.32995825824720665,
+      "quality_precision_5": 0.13333333333333333,
+      "status": "ok",
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Одна и та же выборка запросов для всех методов этого split. Идеальный DCG берёт все числовые оценки запроса."
+    },
+    "tags_dev": {
+      "experiment_id": "trackB_common_tags_dev",
+      "query_split": "dev",
+      "query_count": 6,
+      "index_type": "tags",
+      "track": "B-common",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.38859828522752826,
+      "quality_ndcg_10": 0.38779228297555174,
+      "quality_precision_5": 0.16666666666666666,
+      "status": "ok",
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Одна и та же выборка запросов для всех методов этого split. Идеальный DCG берёт все числовые оценки запроса."
+    },
+    "bge_dev": {
+      "experiment_id": "trackB_common_bge_dev",
+      "query_split": "dev",
+      "query_count": 6,
+      "index_type": "bge",
+      "track": "B-common",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.5500038592627237,
+      "quality_ndcg_10": 0.634617627956532,
+      "quality_precision_5": 0.3333333333333333,
+      "status": "ok",
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Одна и та же выборка запросов для всех методов этого split. Идеальный DCG берёт все числовые оценки запроса."
+    },
+    "hybrid_minilm_dev": {
+      "experiment_id": "trackB_common_hybrid_minilm_dev",
+      "query_split": "dev",
+      "query_count": 6,
+      "index_type": "hybrid_minilm",
+      "track": "B-common",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.42121288014438196,
+      "quality_ndcg_10": 0.4822323772526797,
+      "quality_precision_5": 0.19999999999999998,
+      "status": "ok",
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Одна и та же выборка запросов для всех методов этого split. Идеальный DCG берёт все числовые оценки запроса."
+    },
+    "hybrid_bge_dev": {
+      "experiment_id": "trackB_common_hybrid_bge_dev",
+      "query_split": "dev",
+      "query_count": 6,
+      "index_type": "hybrid_bge",
+      "track": "B-common",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.6474584158098015,
+      "quality_ndcg_10": 0.6696664572938701,
+      "quality_precision_5": 0.5,
+      "status": "ok",
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Одна и та же выборка запросов для всех методов этого split. Идеальный DCG берёт все числовые оценки запроса."
+    },
+    "pca320_dev": {
+      "experiment_id": "trackB_common_pca320_dev",
+      "query_split": "dev",
+      "query_count": 6,
+      "index_type": "pca320",
+      "track": "B-common",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.3471766957487841,
+      "quality_ndcg_10": 0.3767338837342167,
+      "quality_precision_5": 0.13333333333333333,
+      "status": "ok",
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Одна и та же выборка запросов для всех методов этого split. Идеальный DCG берёт все числовые оценки запроса."
+    },
+    "test": {
+      "queries": 15,
+      "query_ids": [
+        "M01",
+        "M02",
+        "M06",
+        "M09",
+        "M10",
+        "M12",
+        "M13",
+        "M15",
+        "M16",
+        "M18",
+        "M19",
+        "M21",
+        "M22",
+        "M24",
+        "M25"
+      ],
+      "methods": [
+        "bm25",
+        "exact",
+        "hnsw",
+        "pca128",
+        "pca64",
+        "tags",
+        "bge",
+        "hybrid_minilm",
+        "hybrid_bge",
+        "pca320"
+      ],
+      "dropped": [
+        {
+          "query_id": "M04",
+          "methods": {
+            "pca128": "unlabeled:5200:U"
+          }
+        },
+        {
+          "query_id": "M07",
+          "methods": {
+            "exact": "unlabeled:15774431:U,18364973:U",
+            "hnsw": "unlabeled:15774431:U,18364973:U,20588803:U",
+            "pca128": "unlabeled:15774431:U,33652258:U",
+            "pca64": "unlabeled:15774431:U,31142695:U,18793008:U,23736977:U",
+            "pca320": "unlabeled:15774431:U"
+          }
+        },
+        {
+          "query_id": "M27",
+          "methods": {
+            "exact": "unlabeled:17170309:U",
+            "hnsw": "unlabeled:17170309:U",
+            "pca128": "unlabeled:17170309:U",
+            "tags": "unlabeled:17170309:U",
+            "hybrid_minilm": "unlabeled:17170309:U",
+            "pca320": "unlabeled:17170309:U"
+          }
+        }
+      ]
+    },
+    "bm25_test": {
+      "experiment_id": "trackB_common_bm25_test",
+      "query_split": "test",
+      "query_count": 15,
+      "index_type": "bm25",
+      "track": "B-common",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.3910152574309297,
+      "quality_ndcg_10": 0.4299626584144889,
+      "quality_precision_5": 0.30666666666666664,
+      "status": "ok",
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Одна и та же выборка запросов для всех методов этого split. Идеальный DCG берёт все числовые оценки запроса."
+    },
+    "exact_test": {
+      "experiment_id": "trackB_common_exact_test",
+      "query_split": "test",
+      "query_count": 15,
+      "index_type": "exact",
+      "track": "B-common",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.3043253812255771,
+      "quality_ndcg_10": 0.3391726805777309,
+      "quality_precision_5": 0.29333333333333333,
+      "status": "ok",
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Одна и та же выборка запросов для всех методов этого split. Идеальный DCG берёт все числовые оценки запроса."
+    },
+    "hnsw_test": {
+      "experiment_id": "trackB_common_hnsw_test",
+      "query_split": "test",
+      "query_count": 15,
+      "index_type": "hnsw",
+      "track": "B-common",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.30385494104928495,
+      "quality_ndcg_10": 0.33316136131977014,
+      "quality_precision_5": 0.29333333333333333,
+      "status": "ok",
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Одна и та же выборка запросов для всех методов этого split. Идеальный DCG берёт все числовые оценки запроса."
+    },
+    "pca128_test": {
+      "experiment_id": "trackB_common_pca128_test",
+      "query_split": "test",
+      "query_count": 15,
+      "index_type": "pca128",
+      "track": "B-common",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.25059472512348663,
+      "quality_ndcg_10": 0.2893138600517953,
+      "quality_precision_5": 0.22666666666666666,
+      "status": "ok",
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Одна и та же выборка запросов для всех методов этого split. Идеальный DCG берёт все числовые оценки запроса."
+    },
+    "pca64_test": {
+      "experiment_id": "trackB_common_pca64_test",
+      "query_split": "test",
+      "query_count": 15,
+      "index_type": "pca64",
+      "track": "B-common",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.22727934377955272,
+      "quality_ndcg_10": 0.2581022235215506,
+      "quality_precision_5": 0.16000000000000003,
+      "status": "ok",
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Одна и та же выборка запросов для всех методов этого split. Идеальный DCG берёт все числовые оценки запроса."
+    },
+    "tags_test": {
+      "experiment_id": "trackB_common_tags_test",
+      "query_split": "test",
+      "query_count": 15,
+      "index_type": "tags",
+      "track": "B-common",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.3300488221206676,
+      "quality_ndcg_10": 0.37744113432195353,
+      "quality_precision_5": 0.3066666666666667,
+      "status": "ok",
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Одна и та же выборка запросов для всех методов этого split. Идеальный DCG берёт все числовые оценки запроса."
+    },
+    "bge_test": {
+      "experiment_id": "trackB_common_bge_test",
+      "query_split": "test",
+      "query_count": 15,
+      "index_type": "bge",
+      "track": "B-common",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.435689932680204,
+      "quality_ndcg_10": 0.4786811348658853,
+      "quality_precision_5": 0.38666666666666677,
+      "status": "ok",
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Одна и та же выборка запросов для всех методов этого split. Идеальный DCG берёт все числовые оценки запроса."
+    },
+    "hybrid_minilm_test": {
+      "experiment_id": "trackB_common_hybrid_minilm_test",
+      "query_split": "test",
+      "query_count": 15,
+      "index_type": "hybrid_minilm",
+      "track": "B-common",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.3594051977966224,
+      "quality_ndcg_10": 0.38870394024949384,
+      "quality_precision_5": 0.36000000000000004,
+      "status": "ok",
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Одна и та же выборка запросов для всех методов этого split. Идеальный DCG берёт все числовые оценки запроса."
+    },
+    "hybrid_bge_test": {
+      "experiment_id": "trackB_common_hybrid_bge_test",
+      "query_split": "test",
+      "query_count": 15,
+      "index_type": "hybrid_bge",
+      "track": "B-common",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.459447592424292,
+      "quality_ndcg_10": 0.4991094471956222,
+      "quality_precision_5": 0.41333333333333344,
+      "status": "ok",
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Одна и та же выборка запросов для всех методов этого split. Идеальный DCG берёт все числовые оценки запроса."
+    },
+    "pca320_test": {
+      "experiment_id": "trackB_common_pca320_test",
+      "query_split": "test",
+      "query_count": 15,
+      "index_type": "pca320",
+      "track": "B-common",
+      "label_source": "llm_gpt6",
+      "quality_ndcg_5": 0.2662485251308984,
+      "quality_ndcg_10": 0.2956896373992982,
+      "quality_precision_5": 0.25333333333333335,
+      "status": "ok",
+      "note": "Оценки LLM (OpenAI GPT-6), не человека. U нулём не заменяется. Одна и та же выборка запросов для всех методов этого split. Идеальный DCG берёт все числовые оценки запроса."
+    }
+  },
+  "excluded_from_common": [],
+  "rule": "U и пустые не являются оценкой и нулём не заменяются. Сравнение методов — только на запросах, где у каждого метода размечены его top-10. Идеальный DCG берёт все числовые оценки запроса. Отдельные строки methods/* считаются по своему покрытию и могут быть на разных запросах. Это оценки LLM, не человека."
+}
