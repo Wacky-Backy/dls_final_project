@@ -206,18 +206,44 @@ def inject_css():
     st.markdown(
         """
         <style>
-        .stApp {background: #1a1416; color: #f4efe6;}
-        h1, h2, h3 {font-family: Georgia, 'Iowan Old Style', serif; font-weight: 500;}
-        .slogan {color: #c4a574; font-size: 1.15rem; margin-top: -0.6rem; margin-bottom: 1.2rem;}
-        .book-card {display: flex; gap: 16px; background: #261c1f; border: 1px solid #3a2c2f;
+        .stApp, [data-testid="stAppViewContainer"], [data-testid="stHeader"] {
+            background: #1a1416; color: #f7f1e6;
+        }
+        h1, h2, h3 {font-family: Georgia, 'Iowan Old Style', serif; font-weight: 500; color: #f7f1e6;}
+        [data-testid="stWidgetLabel"] p,
+        [data-testid="stWidgetLabel"] label,
+        [data-testid="stMarkdownContainer"] p,
+        [data-testid="stCaptionContainer"],
+        [data-testid="stCaptionContainer"] p,
+        [data-baseweb="tab"] {color: #f7f1e6;}
+        [data-baseweb="tab"][aria-selected="true"] {color: #e6d3b3;}
+        .stTextArea textarea, .stTextInput input, [data-baseweb="select"] > div {
+            background-color: #2a2224; color: #f7f1e6; border-color: #6e5648;
+        }
+        .stTextArea textarea::placeholder, .stTextInput input::placeholder {color: #cbbba8;}
+        [data-baseweb="popover"], [data-baseweb="menu"], [role="listbox"] {
+            background-color: #2a2224; color: #f7f1e6;
+        }
+        [data-baseweb="popover"] li, [role="option"] {color: #f7f1e6; background-color: #2a2224;}
+        [role="option"]:hover, [data-baseweb="popover"] li:hover {background-color: #3a2c2f;}
+        .stSlider [data-testid="stTickBarMin"], .stSlider [data-testid="stTickBarMax"] {color: #f7f1e6;}
+        button[data-testid="stBaseButton-secondary"], .stButton button {
+            background-color: #3a2c2f; color: #f7f1e6; border: 1px solid #6e5648;
+        }
+        button[data-testid="stBaseButton-primary"] {
+            background-color: #c4a574; color: #1a1416; border: 1px solid #c4a574;
+        }
+        code {color: #f7f1e6; background: #3a2c2f;}
+        .slogan {color: #e6d3b3; font-size: 1.15rem; margin-top: -0.6rem; margin-bottom: 1.2rem;}
+        .book-card {display: flex; gap: 16px; background: #261c1f; border: 1px solid #4a383c;
                     border-radius: 16px; padding: 16px; min-height: 230px; margin-bottom: 14px;}
-        .cover {width: 96px; height: 140px; object-fit: cover; border-radius: 6px; background: #281c1f;}
+        .cover {width: 96px; height: 140px; object-fit: cover; border-radius: 6px; background: #3a2c2f;}
         .book-body h3 {margin: 0 0 4px 0; font-size: 1.15rem; color: #f7f1e6;}
-        .by {color: #c4a574; margin: 0 0 8px 0;}
+        .by {color: #e6d3b3; margin: 0 0 8px 0;}
         .tags span {display: inline-block; margin: 0 6px 6px 0; padding: 2px 8px;
-                    border-radius: 999px; background: #3a2a28; color: #f0e2cc; font-size: 0.82rem;}
-        .desc {color: #e7dfd4; font-size: 0.92rem;}
-        .meta {color: #b7aa9e; font-size: 0.85rem;}
+                    border-radius: 999px; background: #4a383c; color: #f7f1e6; font-size: 0.82rem;}
+        .desc {color: #f4efe6; font-size: 0.92rem;}
+        .meta {color: #e6d3b3; font-size: 0.85rem;}
         a {color: #e6d3b3;}
         </style>
         """,
