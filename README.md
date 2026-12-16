@@ -46,7 +46,7 @@ Streamlit откроет браузер. Во вкладке «Подбор» з
 
 Из дампа оставлена одна редакция на произведение и взята стратифицированная выборка 520 000 книг, seed 42.
 
-Дамп скачивает `scripts/download_data.py`: оба gzip попадают в `data/raw`, размер сверяется с числами выше. Дальше собираются каталог, эмбеддинги и индексы. Кодирование 520 тысяч книг лучше запускать с видеокартой.
+Дамп скачивает `scripts/download_data.py`: оба gzip попадают в `data/raw`, размер сверяется с числами выше. Каталог собирает `scripts/prepare_corpus.py`. Эмбеддинги считает `scripts/encode_corpus.py`: модель `sentence-transformers/all-MiniLM-L6-v2` берётся с Hugging Face, векторы пишутся в `artifacts/emb_384.npy`. Индексы собирает `scripts/build_indexes.py`. Кодирование 520 тысяч книг лучше запускать с видеокартой.
 
 ```bash
 python scripts/download_data.py
