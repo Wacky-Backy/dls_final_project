@@ -16,7 +16,7 @@ from src.embeddings import encode_batch, format_query, load_encoder
 from src.indexing import open_index, set_search_params
 from src.optimization import load_pca, project
 from src.paths import ART, FIGURES, RESULTS, corpus_db
-from src.retrieval import faiss_search, filter_hits
+from src.retrieval import blend_with_rating, faiss_search, filter_hits
 from src.textutil import clean_user_query, cover_img_html
 
 SVG = (
@@ -171,14 +171,28 @@ def vector_for_index(text, index, index_name):
 
 
 def search_vectors(index, vector, k, works, exclude_row=None, exclude_work=None):
-    hits = faiss_search(index, vector, k + 25)
+    pool = max(int(k) * 4, 40)
+    hits = faiss_search(index, vector, pool + 25)
     return filter_hits(
         hits,
-        k,
+        pool,
         exclude_rows={exclude_row} if exclude_row is not None else None,
         work_of_row=works,
         exclude_works={exclude_work} if exclude_work else None,
     )
+
+
+def with_rating(con, hits, k):
+    rows = lookup(con, [row for row, _ in hits])
+    by_id = {int(row["row_id"]): row for row in rows}
+
+    def rating_of(row):
+        rec = by_id.get(row)
+        if rec is None or rec["average_rating"] is None:
+            return None, 0
+        return rec["average_rating"], rec["ratings_count"]
+
+    return blend_with_rating(hits, rating_of)[: int(k)]
 
 
 def title_hits(con, text):
@@ -292,7 +306,7 @@ def main():
                 index = load_search_index(str(ART / "indexes" / choice), 128 if "hnsw" in choice else 0)
                 vector, encode_ms, project_ms = vector_for_index(text, index, choice)
                 t0 = time.perf_counter()
-                hits = search_vectors(index, vector, k, load_works())
+                hits = with_rating(con, search_vectors(index, vector, k, load_works()), k)
                 search_ms = (time.perf_counter() - t0) * 1000
                 rows = lookup(con, [row for row, _ in hits])
                 scores = {row: score for row, score in hits}
@@ -300,7 +314,8 @@ def main():
                     f"Кодирование {encode_ms:.1f} мс"
                     + (f", PCA {project_ms:.1f} мс" if project_ms else "")
                     + f", поиск по индексу {search_ms:.1f} мс. "
-                    "Поиск по индексу — не всё время ответа."
+                    "Поиск по индексу — не всё время ответа. "
+                    "Порядок задаёт близость текста, оценка Goodreads только сдвигает близкие книги."
                 )
                 if not rows:
                     st.write("Ничего не нашлось.")
@@ -334,9 +349,16 @@ def main():
                 hits = []
                 search_ms = 0.0
             else:
-                hits = search_vectors(index, vector, k2, load_works(), exclude_row=int(picked["row_id"]), exclude_work=origin["work_id"])
+                hits = with_rating(
+                    con,
+                    search_vectors(index, vector, k2, load_works(), exclude_row=int(picked["row_id"]), exclude_work=origin["work_id"]),
+                    k2,
+                )
                 search_ms = (time.perf_counter() - t0) * 1000
-            st.caption(f"Поиск по индексу {search_ms:.1f} мс. Вектор взят из индекса, без повторного кодирования текста.")
+            st.caption(
+                f"Поиск по индексу {search_ms:.1f} мс. Вектор взят из индекса, без повторного кодирования текста. "
+                "Порядок задаёт близость текста, оценка Goodreads только сдвигает близкие книги."
+            )
             rows = lookup(con, [row for row, _ in hits])
             scores = {row: score for row, score in hits}
             grid = st.columns(2)

@@ -109,6 +109,22 @@ def filter_hits(hits, k, exclude_rows=None, work_of_row=None, exclude_works=None
     return kept
 
 
+def blend_with_rating(hits, rating_of_row, beta=0.03, prior=3.5, prior_count=20.0):
+    """Косинус остаётся основой. Оценка чуть сдвигает близкие книги."""
+    scored = []
+    for row, cosine in hits:
+        rating, count = rating_of_row(int(row))
+        n = max(float(count or 0), 0.0)
+        if rating is None:
+            adjusted = prior
+        else:
+            adjusted = (n * float(rating) + prior_count * prior) / (n + prior_count)
+        centered = (adjusted - prior) / 1.5
+        scored.append((int(row), float(cosine), float(cosine) + beta * centered))
+    scored.sort(key=lambda item: item[2], reverse=True)
+    return [(row, cosine) for row, cosine, _ in scored]
+
+
 def faiss_search(index, query, k):
     q = np.asarray(query, dtype=np.float32)
     if q.ndim == 1:

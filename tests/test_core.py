@@ -2,7 +2,7 @@ import numpy as np
 
 from src.evaluation import ann_recall_at_k, mrr_at_k, ndcg_at_k, recall_at_k
 from src.optimization import fit_pca, load_pca, project, save_pca
-from src.retrieval import exact_ip_topk, filter_hits, l2_normalize
+from src.retrieval import blend_with_rating, exact_ip_topk, filter_hits, l2_normalize
 from src.textutil import (
     assign_tier,
     build_text,
@@ -32,6 +32,20 @@ def test_exact_topk_hand_example():
     hits = exact_ip_topk(docs, query, 2)
     assert [row for row, _ in hits] == [0, 1]
     assert hits[0][1] > hits[1][1]
+
+
+def test_rating_rerank_only_nudges_close_books():
+    def info(row):
+        return {
+            0: (3.0, 1000),
+            1: (4.9, 1000),
+            2: (5.0, 5000),
+            3: (5.0, 2),
+        }[row]
+
+    hits = [(0, 0.80), (1, 0.79), (2, 0.50), (3, 0.785)]
+    order = [row for row, _ in blend_with_rating(hits, info)]
+    assert order == [1, 0, 3, 2]
 
 
 def test_exclude_self_and_same_work():
