@@ -6,13 +6,6 @@
 
 Интерфейс на Streamlit. Каталог, эмбеддинги и индексы в git не лежат: файлы большие, дамп Goodreads в репозиторий не входит.
 
-Если на машине уже есть эти четыре файла, приложение поднимается сразу:
-
-- `data/corpus/books.sqlite`
-- `artifacts/emb_384.npy`
-- `artifacts/work_ids.npy`
-- `artifacts/indexes/hnsw_m32.faiss`
-
 ```bash
 python -m venv .venv
 ```
