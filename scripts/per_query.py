@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Метрики по каждому запросу и парный bootstrap. Среднее без интервала не называется значимым."""
+"""Метрики по каждому запросу и парный bootstrap."""
 
 import argparse
 import json
@@ -118,7 +118,6 @@ def bootstrap(left, right, metric, n_boot, seed):
     idx = rng.integers(0, len(a), size=(n_boot, len(a)))
     delta = a - b
     means = delta[idx].mean(axis=1)
-    # Доля выборок, в которых знак среднего не совпадает со знаком наблюдаемой разницы.
     observed = float(delta.mean())
     if observed == 0:
         tail = 1.0

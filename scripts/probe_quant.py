@@ -46,7 +46,6 @@ def main():
     module = fresh._first_module().auto_model
     report["types_after"] = type_names(module)
     after = raw_encode(fresh, texts)
-    # Отдельная FP32-копия, чтобы сравнить не с уже изменённым объектом.
     other = load_encoder("cpu", fp16=False)
     fp32 = raw_encode(other, texts)
     bn = before / np.maximum(np.linalg.norm(before, axis=1, keepdims=True), 1e-12)

@@ -1,8 +1,5 @@
 #!/usr/bin/env python3
-"""Парный bootstrap Track B на уже посчитанной общей выборке.
-
-Оценки — LLM. Порог и состав методов не подбираются. experiments.jsonl не дописывается.
-"""
+"""Парный bootstrap Track B на уже посчитанной общей выборке."""
 
 import json
 import sys

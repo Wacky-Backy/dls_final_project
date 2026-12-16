@@ -233,7 +233,6 @@ def main():
         }
         return out, examples
 
-    # Полный test нужен, чтобы сверить число с уже записанным прогоном. Dev — та же проверка.
     test_stats, test_examples = pack(test, "test", True)
     dev_stats, dev_examples = pack(dev, "dev", True)
     report["test"] = test_stats
@@ -272,7 +271,6 @@ def main():
         "similar_tag_jaccard_mean": float(np.mean(rel_j)) if rel_j else None,
     }
 
-    # Текст запроса в оценке — сохранённый text_a, тот же, из которого считался эмбеддинг.
     sample_q = test[int(picked_first(test))]
     text = con.execute("SELECT title, text_a, text_b FROM books WHERE row_id=?", (int(sample_q["row_id"]),)).fetchone()
     report["text_check"] = {

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Длины text_a и text_b. Нужны, чтобы сравнить представления, а не корпуса."""
+"""Длины text_a и text_b."""
 
 import sqlite3
 import sys

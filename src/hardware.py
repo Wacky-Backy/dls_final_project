@@ -35,7 +35,6 @@ def snapshot():
 
 
 def rss_mb():
-    # RSS процесса в мегабайтах (1024**2). Это рабочий набор, не размер файла индекса.
     return psutil.Process().memory_info().rss / (1024 ** 2)
 
 

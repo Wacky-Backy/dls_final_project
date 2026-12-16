@@ -40,7 +40,7 @@ def load_pca(path):
 
 
 def quantize_transformer(model):
-    """Динамический INT8 только для Linear. Если слои не заменились, это не INT8."""
+    """Динамический INT8 для Linear."""
     import torch
 
     linear = torch.nn.Linear

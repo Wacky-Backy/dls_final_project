@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Рисует графики из уже записанных json и csv. Новых прогонов нет."""
+"""Рисует графики из уже записанных json и csv."""
 
 import json
 import sys

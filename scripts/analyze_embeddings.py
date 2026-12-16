@@ -44,7 +44,6 @@ def main():
     random_cos = pair_dots(emb, left, right)
 
     con = sqlite3.connect(corpus_db())
-    # similar.src_row / dst_row are already corpus row ids.
     rel_rows = con.execute(
         "SELECT src_row, dst_row FROM similar WHERE src_row != dst_row LIMIT 80000"
     ).fetchall()

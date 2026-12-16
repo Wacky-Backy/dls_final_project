@@ -220,7 +220,7 @@ def topk_ip(queries, corpus, k, exclude=None):
 
 
 class IVFIndex:
-    """Инвертированный файл по L2-нормированным векторам. Скалярное произведение — это косинус."""
+    """Инвертированный файл по L2-нормированным векторам."""
 
     def __init__(self, nlist=1024, seed=42):
         self.nlist = int(nlist)

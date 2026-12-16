@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Пул кандидатов трека B для оценки. Оценки не заполняются."""
+"""Пул кандидатов трека B для оценки."""
 
 import csv
 import json
@@ -118,7 +118,6 @@ def main():
                 writer.writerow(row)
             if shuffled:
                 sample_rows.append(shuffled[int(rng.integers(0, len(shuffled)))])
-    # Ещё несколько пар, чтобы человек мог сверить 20–30 карточек, не видя метод.
     extra = max(0, 25 - len(sample_rows))
     if extra and sample_rows:
         sample_rows = sample_rows[:25]

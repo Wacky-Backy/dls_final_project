@@ -104,7 +104,6 @@ def main():
             s = time.perf_counter()
             encode_batch(fp32, [single], 1)
             int8_lat.append(time.perf_counter() - s)
-        # модель уже INT8, для второй серии заново грузим FP32
         fresh = load_encoder("cpu", fp16=False)
         for _ in range(30):
             s = time.perf_counter()
@@ -156,7 +155,6 @@ def main():
     except Exception:
         report["traceback"] = traceback.format_exc()
         print(report["traceback"])
-    # Исторический quantization.json не перезаписывается: тот прогон не заменил Linear.
     (RESULTS / "quantization_rerun.json").write_text(json.dumps(report, indent=2, default=str), encoding="utf-8")
     print(report["status"])
 

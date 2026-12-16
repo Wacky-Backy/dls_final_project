@@ -1,10 +1,5 @@
 #!/usr/bin/env python3
-"""INT8 кодировщика запроса через ONNX Runtime. Корпус и индекс остаются FP32.
-
-PyTorch 2.12 на этой машине больше не заменяет Linear в quantize_dynamic,
-поэтому прошлый прогон не был INT8. Этот скрипт экспортирует модель и
-квантует веса MatMul. Исторический results/quantization.json не перезаписывается.
-"""
+"""INT8 кодировщика запроса через ONNX Runtime."""
 
 import json
 import sys
