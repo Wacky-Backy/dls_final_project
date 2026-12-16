@@ -27,3 +27,4 @@ results/runs/
 *.faiss
 *.index
 .streamlit/secrets.toml
+docs/zashchita.md
