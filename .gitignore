@@ -28,3 +28,4 @@ results/runs/
 *.index
 .streamlit/secrets.toml
 docs/zashchita.md
+
