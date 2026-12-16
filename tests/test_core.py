@@ -34,18 +34,29 @@ def test_exact_topk_hand_example():
     assert hits[0][1] > hits[1][1]
 
 
-def test_rating_rerank_only_nudges_close_books():
+def test_more_reviews_beat_a_small_cosine_lead():
     def info(row):
         return {
-            0: (3.0, 1000),
-            1: (4.9, 1000),
-            2: (5.0, 5000),
-            3: (5.0, 2),
+            0: (3.75, 30),
+            1: (3.99, 165),
+            2: (4.50, 2),
         }[row]
 
-    hits = [(0, 0.80), (1, 0.79), (2, 0.50), (3, 0.785)]
-    order = [row for row, _ in blend_with_rating(hits, info)]
-    assert order == [1, 0, 3, 2]
+    ranked = blend_with_rating([(0, 0.708), (1, 0.686), (2, 0.660)], info)
+    assert [row for row, _ in ranked] == [1, 0, 2]
+    assert [score for _, score in ranked] == [0.686, 0.708, 0.660]
+
+
+def test_rating_cannot_rescue_a_weak_match():
+    def info(row):
+        return {0: (3.8, 400), 1: (4.9, 5000), 2: (0.0, 0)}[row]
+
+    far = blend_with_rating([(0, 0.70), (1, 0.45)], info)
+    assert [row for row, _ in far] == [0, 1]
+    same_stars = blend_with_rating([(0, 0.60), (1, 0.56)], lambda row: {0: (4.6, 8), 1: (4.6, 800)}[row])
+    assert [row for row, _ in same_stars] == [1, 0]
+    unrated = blend_with_rating([(2, 0.55), (0, 0.58)], lambda row: {2: (0.0, 0), 0: (2.4, 1500)}[row])
+    assert [row for row, _ in unrated] == [2, 0]
 
 
 def test_exclude_self_and_same_work():

@@ -1,3 +1,4 @@
+import math
 import re
 import sqlite3
 
@@ -109,18 +110,22 @@ def filter_hits(hits, k, exclude_rows=None, work_of_row=None, exclude_works=None
     return kept
 
 
-def blend_with_rating(hits, rating_of_row, beta=0.03, prior=3.5, prior_count=20.0):
-    """Косинус остаётся основой. Оценка чуть сдвигает близкие книги."""
+def blend_with_rating(
+    hits, rating_of_row, beta=0.10, prior=3.9, prior_count=40.0, count_weight=0.012
+):
+    """Косинус остаётся основой. Оценка и число отзывов поднимают близкий матч."""
     scored = []
     for row, cosine in hits:
         rating, count = rating_of_row(int(row))
         n = max(float(count or 0), 0.0)
-        if rating is None:
+        if rating is None or n <= 0 or float(rating) <= 0:
             adjusted = prior
+            n_eff = 0.0
         else:
             adjusted = (n * float(rating) + prior_count * prior) / (n + prior_count)
-        centered = (adjusted - prior) / 1.5
-        scored.append((int(row), float(cosine), float(cosine) + beta * centered))
+            n_eff = min(n, 5000.0)
+        count_term = count_weight * math.log1p(n_eff)
+        scored.append((int(row), float(cosine), float(cosine) + beta * (adjusted - prior) + count_term))
     scored.sort(key=lambda item: item[2], reverse=True)
     return [(row, cosine) for row, cosine, _ in scored]
 

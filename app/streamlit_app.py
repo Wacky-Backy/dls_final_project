@@ -171,7 +171,7 @@ def vector_for_index(text, index, index_name):
 
 
 def search_vectors(index, vector, k, works, exclude_row=None, exclude_work=None):
-    pool = max(int(k) * 4, 40)
+    pool = min(max(int(k) * 8, 80), 120)
     hits = faiss_search(index, vector, pool + 25)
     return filter_hits(
         hits,
@@ -315,7 +315,7 @@ def main():
                     + (f", PCA {project_ms:.1f} мс" if project_ms else "")
                     + f", поиск по индексу {search_ms:.1f} мс. "
                     "Поиск по индексу — не всё время ответа. "
-                    "Порядок задаёт близость текста, оценка Goodreads только сдвигает близкие книги."
+                    "Порядок задаёт близость текста. Высокая оценка при большом числе отзывов поднимает книгу с меньшим сходством."
                 )
                 if not rows:
                     st.write("Ничего не нашлось.")
@@ -357,7 +357,7 @@ def main():
                 search_ms = (time.perf_counter() - t0) * 1000
             st.caption(
                 f"Поиск по индексу {search_ms:.1f} мс. Вектор взят из индекса, без повторного кодирования текста. "
-                "Порядок задаёт близость текста, оценка Goodreads только сдвигает близкие книги."
+                "Порядок задаёт близость текста. Высокая оценка при большом числе отзывов поднимает книгу с меньшим сходством."
             )
             rows = lookup(con, [row for row, _ in hits])
             scores = {row: score for row, score in hits}
